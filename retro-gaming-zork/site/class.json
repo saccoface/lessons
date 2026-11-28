@@ -7,8 +7,18 @@
  "series": {
   "id": "retro-gaming",
   "title": "Voice-Powered Video Games (5 classes)",
-  "summary": "Classic games, rebuilt with your voice. Every session starts with a game you play out loud, then gives you the tools to build your own with Deepgram. Part 1: Zork I (1980) and a text adventure of your own. Part 2: Unscanned, a stealth game where every character is a live voice agent.",
-  "part": 1
+  "summary": "Fifty years of games, one class per era. Every session starts with a classic you play out loud, then gives you the tools to build your own with Deepgram. 1970s: Zork (written at MIT in 1977). 1980s: Leisure Suit Larry (1987). 1990s: Total Distortion (1995). 2000s to today: Godot, the free game engine (started 2007), where you design and build a voice-powered game of your own.",
+  "part": 1,
+  "comingSoon": [
+   {
+    "title": "Leisure Suit Larry (1987)",
+    "summary": "The 1980s: Sierra's pixel-art adventures, where you walked around and typed to talk. Play it out loud, then build characters you can actually talk to."
+   },
+   {
+    "title": "Total Distortion (1995)",
+    "summary": "The 1990s CD-ROM era: video, real music and rendered worlds. Play it, then see how voice agents answer things a filmed actor never could."
+   }
+  ]
  },
  "summary": "Invent and build your own Zork-style text adventure. A voice story coach interviews you about your plot and turns it into a game that works; the code sits beside you to read and change; and you play it, and Zork itself, by voice.",
  "detail": "Zork I (1980) is the text adventure that started it all, and Microsoft released it under the MIT licence in 2025, so you start by playing it, right at the top of this page, by voice. Then you make your own. A story coach (a Deepgram Voice Agent: Flux listens, Claude asks, a Flux voice speaks) interviews you about your setting, hero, villain, places, puzzles and ending, and builds a small game that it checks can actually be won. Your whole game is one readable file in a code panel beside you. You never have to touch it, but if you want to code, change any line and press Run. Then play it out loud.",

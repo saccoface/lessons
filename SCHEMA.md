@@ -89,6 +89,7 @@ Rules:
 | `drawing` | A booth game: a Deepgram voice agent describes a secret drawing in plain shapes, the visitor draws it with a mouse, guesses, and sees it beside the real one on a wall of drawings. |
 | `retro` | Play a classic text adventure (Zork I) by voice: Deepgram Flux listens with the game's words as keyterms, a Flux voice narrates, and the original game runs in the browser. |
 | `gamecoach` | A voice game design coach (Deepgram Voice Agent): a story interview or a build walkthrough for the attendee's own voice game, writing design.md and a Godot characters.gd as they talk. |
+| `godot` | Learn the Godot engine by building a small 2D game by voice: a Deepgram Voice Agent guide walks nine steps (one Godot idea each), writes main.gd into a code panel, and runs it in the real Godot 4.3 engine on the page. |
 | `santa` | Call Santa: an elf guide (Deepgram Voice Agent, sped up) walks a grown-up through building a Santa phone line in their own Vapi account with their own Deepgram key: family details, music, one-button assistant + free number, and Santa's Mailbag of call recordings and wish lists. |
 | `demoboard` | A live demo sign-up board for a demo night: everyone on the page sees the same list, anyone can add a demo that uses Deepgram or Pipecat, and organizers can confirm, mark maybe, done or remove. Names live in the site database, never here. |
 | `null` | Slides and written steps only. |
