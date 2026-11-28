@@ -6,17 +6,30 @@
  "owner": "Dana Sacco",
  "series": {
   "id": "retro-gaming",
-  "title": "Voice-Powered Video Games (5 classes)",
-  "summary": "Fifty years of games, one class per era. Every session starts with a classic you play out loud, then gives you the tools to build your own with Deepgram. 1970s: Zork (written at MIT in 1977). 1980s: Leisure Suit Larry (1987). 1990s: Total Distortion (1995). 2000s to today: Godot, the free game engine (started 2007), where you design and build a voice-powered game of your own.",
+  "title": "Voice-Powered Video Games (6 classes)",
+  "summary": "Fifty years of games, one class per type of game. Each class shows you how that kind of game works, gives an example to play out loud, and helps you build your own with Deepgram. 1970s–80s: text adventures and graphic text adventures (example: Zork). 1990s: multimedia games (example: Total Distortion). Dialogue and choice-driven RPGs (example: Disco Elysium). 2010s: detective interrogation and inspection sims (example: a Papers, Please remake). Now: audio games and voice-native games. Plus Godot, the free game engine (2007), where you build a voice-powered game of your own.",
   "part": 1,
   "comingSoon": [
    {
-    "title": "Leisure Suit Larry (1987)",
-    "summary": "The 1980s: Sierra's pixel-art adventures, where you walked around and typed to talk. Play it out loud, then build characters you can actually talk to."
+    "title": "Multimedia games (1990s)",
+    "summary": "Video characters and hub-style menus. Example: Total Distortion (1995). Build your own multimedia game you talk to."
    },
    {
-    "title": "Total Distortion (1995)",
-    "summary": "The 1990s CD-ROM era: video, real music and rendered worlds. Play it, then see how voice agents answer things a filmed actor never could."
+    "title": "Dialogue and choice-driven RPGs",
+    "summary": "Numbered dialogue choices are a perfect fit for voice: say what your character says in your own words, and the AI matches it to an option or improvises. Example: Disco Elysium (2019)."
+   },
+   {
+    "title": "Detective interrogation and inspection job sims",
+    "summary": "The whole job is talking. Example: our remake of Papers, Please (2013)."
+   },
+   {
+    "title": "Audio games and voice-native games",
+    "summary": "What's happening now: games you play with no screen, and characters that are AI you talk to."
+   },
+   {
+    "title": "Make your game playable for visually impaired players",
+    "summary": "An at-home bonus. Any type of game in the series can work without sight if it's built right.",
+    "bonus": true
    }
   ]
  },

@@ -6,7 +6,7 @@
  "owner": "Dana Sacco",
  "series": {
   "id": "retro-gaming",
-  "title": "Voice-Powered Video Games (5 classes)",
+  "title": "Voice-Powered Video Games (6 classes)",
   "summary": "",
   "part": 4
  },
@@ -33,12 +33,6 @@
  },
  "slides": [],
  "flow": [
-  {
-   "type": "game",
-   "game": "unscanned",
-   "title": "Play first: a game made in Godot",
-   "note": "An example of what Godot can do: Unscanned, a voice game made in Godot that runs right here in your browser. Play for a few minutes: click the game, allow the microphone, hold F to find Maya, then walk up to people, press E and talk out loud. Then meet the engine that made it."
-  },
   {
    "type": "steps",
    "title": "Meet Godot",
@@ -80,16 +74,10 @@
      "check": "You can name a Godot game and say what kind of game it is."
     },
     {
-     "id": "unscanned-example",
-     "title": "The example at the top of this page: Unscanned",
-     "instruction": "Unscanned is a Godot 4.3 game. It's set in San Francisco in 2071, where humanoid robots keep humans as pets and you've just escaped. You move with the keyboard, but you get through the city by talking out loud: every person you meet is a live Deepgram voice character, and what you say changes what happens.\n\nA few things it shows about Godot:\n- **No art files.** Every building, person and light is drawn by code, so the whole game is a few scripts.\n- **It runs in your browser.** Godot exported the same project for the web, which is why you could play it at the top of this page without installing anything.\n- **Godot talks to other services.** The voices come from Deepgram over the internet, from inside the game.\n\nNext: the ways you can add voice to a Godot game, including a real phone call.",
-     "check": "You can say what kind of game Unscanned is and one thing it shows about Godot."
-    },
-    {
      "id": "voice-in-godot",
      "title": "Adding voice to a Godot game",
-     "instruction": "Godot can open a WebSocket or make a web request from inside a game, so it can talk to voice services like Deepgram while you play. There are a few ways to use that, from simple to ambitious:\n- **Listen for words.** Deepgram Flux turns the player's speech into text as they talk, and your game reacts to certain words: shout \"freeze\" and the enemy stops. That's the voice power you'll build at the end of this class.\n- **Give the game a voice.** Text-to-speech reads lines out loud: a narrator, a hero who talks, a computer that warns you. One function call per line.\n- **Characters you can actually talk to.** A Deepgram Voice Agent listens, thinks with a language model, and answers in a voice. Each character is a prompt (who they are and what they know), a voice, and **function calls**: when the character decides something, like trusting you or calling the guards, it calls a function in your game and the game changes.\n- **Leave the game entirely: a phone call.** A voice agent can live on a real phone number, so part of the game happens on the player's own phone.\n\n**How Unscanned uses voice:** every person in the city is a voice agent. Hidden humans whisper clues, robots question you and decide whether you sound like a machine, and you have to talk your way past them. And there's a payphone: the game gives you a real number to call on your own phone. The **Ferryman** answers (a phone agent with a Deepgram voice), tests whether you're human, asks your favorite song, and reads you a boat number. You type that number into the payphone in the game to unlock your escape, and if you win, your song plays at the end. The game and the phone call are connected through a small server that both of them talk to.\n\nOne rule for every approach: your Deepgram key never goes inside a game you share. Players' games talk to a small server you run, and the server holds the key.",
-     "check": "You can name two ways to add voice to a Godot game, and explain how the Unscanned phone call connects back to the game."
+     "instruction": "Godot can open a WebSocket or make a web request from inside a game, so it can talk to voice services like Deepgram while you play. There are a few ways to use that, from simple to ambitious:\n- **Listen for words.** Deepgram Flux turns the player's speech into text as they talk, and your game reacts to certain words: shout \"freeze\" and the enemy stops. That's the voice power you'll build at the end of this class.\n- **Give the game a voice.** Text-to-speech reads lines out loud: a narrator, a hero who talks, a computer that warns you. One function call per line.\n- **Characters you can actually talk to.** A Deepgram Voice Agent listens, thinks with a language model, and answers in a voice. Each character is a prompt (who they are and what they know), a voice, and **function calls**: when the character decides something, like trusting you or calling the guards, it calls a function in your game and the game changes.\n- **Leave the game entirely: a phone call.** A voice agent can live on a real phone number, so part of the game happens on the player's own phone.\n\nFor example, Unscanned, a voice game made in Godot for this series, puts a voice agent in every character and has one of them answer a real phone number; the call and the game stay in sync through a small server they both talk to.\n\nOne rule for every approach: your Deepgram key never goes inside a game you share. Players' games talk to a small server you run, and the server holds the key.",
+     "check": "You can name two ways to add voice to a Godot game."
     }
    ]
   },
@@ -178,7 +166,7 @@
     {
      "id": "real-voice",
      "title": "Give it a real voice",
-     "instruction": "In the editor, your game can talk to Deepgram directly, the way Unscanned does. Start from the Unscanned project (download it: https://dgeventhub.com/unscanned/unscanned-starter.zip): `voice.gd` holds the microphone, the Voice Agent WebSocket, playback and `say()`. Copy it into your project, put your key in a `.env` file, and replace `Lab.say(...)` with your voice node's `say(...)`.\n\nNever put a key inside a game you export for the web: anyone could read it. For the web, use a small server that holds the key, like Unscanned's `web/server.mjs`.",
+     "instruction": "In the editor, your game can talk to Deepgram directly. Grab `voice.gd` from the starter project (download it: https://dgeventhub.com/unscanned/unscanned-starter.zip): it holds the microphone, the Voice Agent WebSocket, playback and `say()`. Copy it into your project, put your key in a `.env` file, and replace `Lab.say(...)` with your voice node's `say(...)`.\n\nNever put a key inside a game you export for the web: anyone could read it. For the web, use a small server that holds the key, like the starter project's `web/server.mjs`.",
      "check": "You know where the key lives for a desktop game and for a web game."
     }
    ]
