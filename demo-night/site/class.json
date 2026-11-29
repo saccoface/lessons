@@ -66,14 +66,12 @@
       "kicker": "THE DEMO BOARD",
       "title": "Sign up to demo, and ask questions",
       "bullets": [
-        "The demo board is on tonight’s lesson page, right under these slides",
-        "Want to demo? Scroll to “Add your demo,” fill in the short form, then press “Add me to the board”",
-        "Deepgram and Pipecat projects go first. Other voice projects go after, if there’s time",
-        "Got a question for someone? Find their demo on the board and press “Send a question”",
-        "Type it, or press 🎤 to say it out loud. Your Moose key turns your voice into text",
-        "Ask anytime, during a demo or after. I’ll read the questions out when the demo ends"
+        "The demo board is on tonight’s lesson page, right after these slides",
+        "Want to demo? Sign up right on the board: press “Add me to the board,” put in your name, and you’re on the list",
+        "Deepgram and Pipecat projects go first. Other voice projects go after (it has to involve voice)",
+        "Got a question for someone? Find their demo on the board and press “Send a question.” When they finish presenting, they’ll sit down and answer it there. No questions during the demos: we’re tight on time"
       ],
-      "note": "Show the board on screen while you explain this. Saying a question out loud needs the Moose key from slide 2; typing works without it."
+      "note": "Dana, Nov 28: questions only on the board, answered by the presenter after they sit down. Show the board on screen while you explain this."
     },
     {
       "n": 5,
