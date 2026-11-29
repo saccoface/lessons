@@ -15,11 +15,7 @@
   "minutes": 180,
   "setupMinutes": 30,
   "runner": "demoboard",
-  "prereqs": [
-    "Nothing to bring but yourself",
-    "Demoing? Your laptop with the project running, and a charger",
-    "Deepgram and Pipecat demos go first; other voice projects go after, if there’s time"
-  ],
+  "prereqs": [],
   "links": {
     "starterRepo": null,
     "deck": null
@@ -141,8 +137,8 @@
   ],
   "sections": [],
   "troubleshooting": [
-    "Your name doesn’t show up: wait a few seconds, or refresh the page.",
-    "“Already on the board”: someone added the same name and project. Ask Dana to edit it.",
-    "Need a screen, a mic or a phone line for your demo? Tell Dana before the demos start."
+    "Your name doesn’t show up: refresh the page.",
+    "Any problems with the board: talk to Dana.",
+    "Need extra AV help: talk to Dana."
   ]
 }
