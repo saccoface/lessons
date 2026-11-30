@@ -51,21 +51,22 @@
   },
   {
    "n": 3,
-   "kicker": "PICK YOUR STATION",
-   "title": "Do you have a voice agent yet?",
+   "kicker": "WHAT YOU CAN ADD",
+   "title": "What can your phone agent do?",
    "bullets": [
-    "No voice agent yet? Sit up front with Dana and build your first phone agent. You'll have one in about 30 minutes.",
-    "Already have one? Level it up:",
-    "Vapi: sit in the middle of the room",
-    "n8n: sit in the back of the room",
-    "Someone will be at both stations to help you through it.",
-    "The guide is right below these slides."
+    "Book it: check your calendar and book the meeting",
+    "Log it: add a row to a sheet, a page in Notion, a lead in HubSpot",
+    "Tell someone: post to Slack or Discord, send a text, email the customer",
+    "Hand it off: transfer to a human, take a voicemail, pass the call to another agent",
+    "Look it up: answer from your own files, check an order, find the caller in your CRM",
+    "Just for fun: add a song to the party playlist, turn the lights purple",
+    "Not just English: Deepgram Flux Multilingual hears 10 languages"
    ],
-   "note": "Ask the room out loud: who has a voice agent yet? If not, come up front with Dana and build your first phone agent, about 30 minutes or a little more. Already have one? Vapi in the middle, n8n in the back, and someone at each station will help. The step-by-step guide is right below the slides."
+   "note": "The big picture before the menus. Ask the room which one they'd want first. All of this happens DURING the call, and the agent tells the caller what actually happened. Vapi does a lot of it on its own; n8n reaches everything else. Other languages: Flux Multilingual (flux-general-multi) covers English, Spanish, French, German, Hindi, Russian, Portuguese, Japanese, Italian and Dutch."
   },
   {
    "n": 4,
-   "kicker": "STATION 2 · PRESENTED BY VITALI, VAPI",
+   "kicker": "VAPI · STATION 2",
    "title": "Everything you can do in Vapi",
    "bullets": [
     "Composer: describe what you want in plain English and it builds it",
@@ -81,11 +82,11 @@
     "Call logs, recordings, transcripts, Boards and alerts",
     "Text too: chat assistants, inbound SMS and a widget for your website"
    ],
-   "note": "VITALI'S SLIDE: hand the mic to Vitali from Vapi to present this one. Don't read it all. This is the menu: point at two or three things people get excited about (Composer, Google Calendar, Squads, Simulations). Pattern for any tool: Integrations to connect Google or Slack, Tools then Create Tool, attach it on your assistant's Tools tab, Publish. Or just ask Composer. Vapi Workflows were retired in August, so don't send anyone looking for them."
+   "note": "Don't read it all. This is the menu: point at two or three things people get excited about (Composer, Google Calendar, Squads, Simulations). Pattern for any tool: Integrations to connect Google or Slack, Tools then Create Tool, attach it on your assistant's Tools tab, Publish. Or just ask Composer. Vapi Workflows were retired in August, so don't send anyone looking for them."
   },
   {
    "n": 5,
-   "kicker": "STATION 3",
+   "kicker": "n8n · STATION 3",
    "title": "Everything you can do with n8n",
    "bullets": [
     "2,000+ apps you connect by dragging boxes on a canvas",
@@ -101,11 +102,11 @@
     "Deepgram, Vapi and anything else with an API: the HTTP Request node",
     "Free n8n Cloud trial with no credit card, or self-host it free"
    ],
-   "note": "The difference from Station 2: Vapi tools do one thing during the call. n8n can do many things in a row, branch on what the caller said, wait, and keep working after the call ends. Next slide shows what that looks like."
+   "note": "The difference from Vapi: Vapi tools do one thing during the call. n8n can do many things in a row, branch on what the caller said, wait, and keep working after the call ends. Next slide shows what that looks like."
   },
   {
    "n": 6,
-   "kicker": "STATION 3",
+   "kicker": "n8n · EXAMPLE",
    "title": "What an n8n workflow looks like",
    "bullets": [
     "A support hotline: the caller says their name and company",
@@ -115,25 +116,11 @@
     "The agent reads back the ticket number before they hang up",
     "Later, a second workflow: when the engineer marks it done in Asana, Gmail emails the customer"
    ],
-   "note": "Walk the picture with the phone conversation on the right. Two tools, one n8n webhook: a Switch sends each tool to its own path, the same way n8n's own Vapi booking templates work. The phone part is still Vapi with Deepgram listening and speaking. HubSpot plus Asana plus an email when it's fixed is the part Vapi can't do alone. You won't build all of this tonight: the Station 3 steps start with one webhook.",
+   "note": "Walk the picture with the phone conversation on the right. Two tools, one n8n webhook: a Switch sends each tool to its own path, the same way n8n's own Vapi booking templates work. The phone part is still Vapi with Deepgram listening and speaking. HubSpot plus Asana plus an email when it's fixed is the part Vapi can't do alone. Nobody builds all of this tonight: the Station 3 steps start with one webhook. The karaoke example is on the Station 3 page.",
    "image": "/lesson-shots/phone-agent-tools/n8n-workflow.png"
   },
   {
    "n": 7,
-   "kicker": "STATION 3",
-   "title": "Just for fun: karaoke night",
-   "bullets": [
-    "Guests call your agent to sign up for a song",
-    "The agent asks their name and what they want to sing",
-    "addSong: n8n searches YouTube for the karaoke version",
-    "Adds it to the \"Karaoke night\" playlist playing on your TV",
-    "Counts the queue, and the agent says \"You're number 4. Watch the TV.\""
-   ],
-   "note": "The fun one. One tool, one webhook. The search step uses the HTTP Request node with the YouTube search API (the YouTube node has Playlist Item: Add but no plain search). Log in to n8n with the Google account that owns the playlist. Heads-up if anyone builds it for real: a TV that's already playing the playlist may need it reopened to show new songs.",
-   "image": "/lesson-shots/phone-agent-tools/karaoke-workflow.png"
-  },
-  {
-   "n": 8,
    "kicker": "VAPI + n8n",
    "title": "Start in Vapi, move to n8n",
    "bullets": [
@@ -147,111 +134,22 @@
    "note": "This answers the question everyone asks: do I have to pick one? No. Station 2 people can walk over to Station 3 later and keep the same agent. There's no official Vapi node in n8n; the webhook is how Vapi's own docs connect them."
   },
   {
+   "n": 8,
+   "kicker": "HOW TONIGHT WORKS",
+   "title": "Three stations, at your own pace",
+   "bullets": [
+    "No phone agent yet? Station 1, up front with Dana: your first phone agent in about 30 minutes",
+    "Already have one? Station 2, Vapi, in the middle: Composer and built-in tools",
+    "Want more apps? Station 3, n8n, in the back: workflows that reach almost anything",
+    "Each station has its own page below these slides: a short video, then every click with screenshots",
+    "Headphones on, go at your own pace, switch stations whenever you like",
+    "Stuck? Raise your hand, or ask the Moose in the corner of the page",
+    "Keys are passwords: never paste one in a chat or a screenshot"
+   ],
+   "note": "Last slide before building. Ask the room out loud: who has a voice agent yet? Send them to their station and point at the station buttons under the slides. Then stop talking and let them build."
+  },
+  {
    "n": 9,
-   "kicker": "THE RECIPE",
-   "title": "Ears, brain, mouth",
-   "bullets": [
-    "Ears: Deepgram Flux (knows when you've finished talking)",
-    "Brain: Claude Haiku (fast, so no awkward pauses)",
-    "Mouth: a Deepgram Flux voice",
-    "Vapi is the phone: the number, the call, the plumbing",
-    "Not just English: Flux Multilingual hears 10 languages (Spanish, French, German, Hindi, Japanese and more), and Deepgram has voices in many languages"
-   ],
-   "note": "Same recipe as Build Your First Phone Agent. If Flux isn't in the voice list, Aura-2 is the fallback. Other languages: Flux Multilingual (flux-general-multi) covers English, Spanish, French, German, Hindi, Russian, Portuguese, Japanese, Italian and Dutch; Nova-3 Multilingual covers about 55 but without Flux's turn detection. In Vapi, pick it in the Transcriber card if it's listed, choose a voice in that language, and write the prompt in that language (or tell it which language to answer in)."
-  },
-  {
-   "n": 10,
-   "kicker": "STATION 1",
-   "title": "Your first phone agent",
-   "bullets": [
-    "Deepgram key, then paste it into Vapi",
-    "Blank assistant: Flux, Haiku, Flux",
-    "Write your own prompt and keep going, or take the Flux interview: it takes longer but writes a more thorough prompt",
-    "Talk to it in the browser, then get a free number",
-    "Done when your phone rings and it picks up"
-   ],
-   "note": "DEMO: share the Vapi dashboard. Show the three cards (Transcriber, Model, Voice), the System Prompt box, the Talk button and Phone Numbers. About two minutes, not a full walkthrough: the page has screenshots for every click."
-  },
-  {
-   "n": 11,
-   "kicker": "HOW TOOLS WORK",
-   "title": "The agent decides, the tool does",
-   "bullets": [
-    "1. The caller asks for something",
-    "2. The agent decides it needs a tool and fills in the details",
-    "3. Vapi runs the tool: your calendar, a sheet, Slack, n8n",
-    "4. The tool answers: worked or failed",
-    "5. The agent tells the caller what actually happened"
-   ],
-   "note": "This is the idea for stations 2 and 3. Step 5 is where bots lie, so it matters."
-  },
-  {
-   "n": 12,
-   "kicker": "STATION 2",
-   "title": "Vapi Composer: the cheat code",
-   "bullets": [
-    "Composer is a chat box in the Vapi dashboard that builds for you",
-    "Tell it what you want in plain English",
-    "It changes your assistant, adds tools, writes tests",
-    "Set it to ask before it changes anything",
-    "Use it a lot. It's the fastest way to learn Vapi."
-   ],
-   "note": "DEMO: open Composer in the sidebar, paste your assistant ID and ask it something from the next slide. Let the room watch it propose changes and approve them."
-  },
-  {
-   "n": 13,
-   "kicker": "STATION 2",
-   "title": "Things to ask Composer",
-   "bullets": [
-    "\"Make my agent sound more energetic and keep answers to two sentences.\"",
-    "\"I want my agent to check my calendar before booking appointments.\"",
-    "\"Add a tool that transfers the caller to my cell if they ask for a human.\"",
-    "\"If the caller goes quiet for 10 seconds, ask if they're still there, then hang up politely.\"",
-    "\"Generate a test suite for my pizza ordering agent.\"",
-    "\"Why does my agent keep interrupting people?\""
-   ],
-   "note": "Pick one or two live. The test suite one is impressive: it writes fake callers that test your agent for you."
-  },
-  {
-   "n": 14,
-   "kicker": "STATION 3",
-   "title": "What n8n adds",
-   "bullets": [
-    "Spotify: \"Add Mr. Brightside to the party playlist\" (tonight's demo)",
-    "Notion: save a caller's idea, order or bug report to your Notion database",
-    "HubSpot: turn every caller into a lead in your CRM",
-    "Shopify: \"Where's my order?\" The agent looks it up and reads back the status.",
-    "Philips Hue: \"Turn the office lights purple\"",
-    "Chain them: one call adds the song AND posts it to Discord"
-   ],
-   "note": "DEMO: call your agent and request a song. Show the requestSong tool in Vapi, then the n8n workflow: Webhook, Spotify Search Song, Add an item to a playlist, Respond to Webhook. Open the playlist so the room sees the song land."
-  },
-  {
-   "n": 15,
-   "kicker": "THE GOLDEN RULE · MOST IMPORTANT THING TONIGHT",
-   "title": "Never say it's done unless it's done",
-   "bullets": [
-    "Put this in your prompt:",
-    "\"Read the details back and get a yes before you use any tool.\"",
-    "\"Only say something is booked or sent after the tool says it worked.\"",
-    "\"If a tool fails, say so and offer to take a message.\""
-   ],
-   "note": "Say it like you said it at the start: this is the most important thing of the night. An agent that says \"booked\" when nothing was booked is worse than no agent. It comes back on the last slide."
-  },
-  {
-   "n": 16,
-   "kicker": "KEEP IT SAFE",
-   "title": "Your keys are passwords",
-   "bullets": [
-    "Never paste an API key into a chat, doc or screenshot",
-    "Never read it out loud",
-    "Use a test calendar and a test sheet, not your real ones",
-    "If a key leaks, delete it and make a new one"
-   ],
-   "note": "Quick one. Especially before anyone posts a screenshot of their workflow."
-  },
-  {
-   "n": 17,
    "kicker": "SHARE IT",
    "title": "Share what you built",
    "bullets": [
@@ -265,7 +163,7 @@
    "note": "People love show and tell more than anything, and it makes them feel special. Walk the room during the build and tap the people who finish first: before everyone leaves, put two or three of them on the big screen for a minute each (call the agent on speaker, or show the workflow). Grab a short clip of each for an X slideshow afterwards. Ask everyone else to post before they leave: a screenshot of their workflow or a short clip of the agent working. Then the Twitter bit, played for laughs: Dana has no Twitter friends, please help. The box is on the event page, right under Share what you built."
   },
   {
-   "n": 18,
+   "n": 10,
    "kicker": "NEXT UP",
    "title": "Call Santa: a Santa phone line for the kids in your life",
    "bullets": [
@@ -278,7 +176,7 @@
    "note": "Keep it light: it's a really cute one. Anyone with kids in their family or their life should come. Plug the Luma link."
   },
   {
-   "n": 19,
+   "n": 11,
    "kicker": "THANK YOU",
    "title": "Never say it's done unless it's done",
    "bullets": [
@@ -293,9 +191,9 @@
  "flow": [
   {
    "type": "slides",
-   "title": "Intro: the three stations",
+   "title": "Intro: what you can build and how the stations work",
    "from": 1,
-   "to": 19
+   "to": 11
   },
   {
    "type": "steps",
