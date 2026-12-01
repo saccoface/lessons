@@ -7,7 +7,7 @@
  "series": {
   "id": "retro-gaming",
   "title": "Voice-Powered Video Games (6 classes)",
-  "summary": "Fifty years of games, one class per type of game. Each class shows you how that kind of game works, gives an example to play out loud, and helps you build your own with Deepgram. 1970s–80s: text adventures and graphic text adventures (example: Zork). 1990s: multimedia games (example: Total Distortion). Dialogue and choice-driven RPGs (example: Disco Elysium). 2010s: detective interrogation and inspection sims (example: a Papers, Please remake). Now: audio games and voice-native games. Plus Godot, the free game engine (2007), where you build a voice-powered game of your own.",
+  "summary": "Fifty years of games, one class per type of game. Each class shows you how that kind of game works, gives an example to play out loud, and helps you build your own with Deepgram. 1970s–80s: text adventures and graphic text adventures (example: Zork). 1990s: multimedia games (example: Total Distortion). Dialogue and choice-driven RPGs (example: Disco Elysium). 2010s: detective interrogation and inspection sims (example: a Papers, Please remake). Now: audio games and voice-native games, built however you want. Plus Godot, a free game engine you can build any of them in, and games for the visually impaired, covered in the classes.",
   "part": 1,
   "comingSoon": [
    {
@@ -24,18 +24,13 @@
    },
    {
     "title": "Audio games and voice-native games",
-    "summary": "What's happening now: games you play with no screen, and characters that are AI you talk to."
-   },
-   {
-    "title": "Make your game playable for visually impaired players",
-    "summary": "An at-home bonus. Any type of game in the series can work without sight if it's built right.",
-    "bonus": true
+    "summary": "What's happening now: games made for listening and talking. No example on purpose: this one is complete freedom to build it however you want."
    }
   ]
  },
- "summary": "Invent and build your own Zork-style text adventure. A voice story coach interviews you about your plot and turns it into a game that works; the code sits beside you to read and change; and you play it, and Zork itself, by voice.",
+ "summary": "Invent and build your own Zork-style text adventure. Learn where Zork came from and how it works, then a voice story coach interviews you about your plot and turns it into a game that works, with optional talking characters in their own voices. The code sits beside you to read and change, and you play it, and Zork itself, by voice.",
  "detail": "Zork I (1980) is the text adventure that started it all, and Microsoft released it under the MIT licence in 2025, so you start by playing it, right at the top of this page, by voice. Then you make your own. A story coach (a Deepgram Voice Agent: Flux listens, Claude asks, a Flux voice speaks) interviews you about your setting, hero, villain, places, puzzles and ending, and builds a small game that it checks can actually be won. Your whole game is one readable file in a code panel beside you. You never have to touch it, but if you want to code, change any line and press Run. Then play it out loud.",
- "outcome": "Your own text adventure: a plot you invented, turned into a playable game you can win, read, edit and play by voice, and a game.js file to take home.",
+ "outcome": "Your own text adventure: a plot you invented, turned into a playable game you can win, read, edit and play by voice (with characters who speak in their own Deepgram voices, if you want them), and a game.js file to take home.",
  "artifact": "game.js: your adventure as one readable file, plus a game that runs in your browser on your own Deepgram key.",
  "audience": "Mixed technical and non-technical",
  "type": "Workshop",
@@ -54,7 +49,137 @@
   "starterRepo": null,
   "deck": null
  },
- "slides": [],
+ "slides": [
+  {
+   "n": 1,
+   "kicker": "ZORK · 1977–1980",
+   "title": "Zork: the game you talk to in sentences",
+   "bullets": [
+    "No pictures, no joystick: just words, and a computer that understood them.",
+    "Every game starts West of House, beside a small mailbox.",
+    "You type (today, say) what to do; the game answers in prose."
+   ],
+   "note": "You've just played it. Ask the room: who got past the mailbox? Who found the house's way in? Everything they just did was typed into a mainframe by students in 1977.",
+   "image": "/slides/retro-gaming-zork/01-zork.svg"
+  },
+  {
+   "n": 2,
+   "kicker": "HISTORY",
+   "title": "From an MIT mainframe to your browser",
+   "bullets": [
+    "1976: Colossal Cave Adventure, the first text adventure (Will Crowther; expanded by Don Woods in 1977).",
+    "1977: Tim Anderson, Marc Blank, Bruce Daniels and Dave Lebling write Zork on MIT's PDP-10.",
+    "1979: they start Infocom to sell it.",
+    "1980: Zork I for home computers, cut into three games to fit in memory.",
+    "1980s: Infocom ships dozens of interactive fiction games; Activision buys it, then closes it.",
+    "2025: Microsoft releases Zork I–III under the MIT licence.",
+    "Today: the original runs in your browser, played out loud."
+   ],
+   "note": "Fun fact: \"zork\" was MIT slang for an unfinished program. They meant to rename it (it was briefly called Dungeon), but the name stuck.",
+   "image": "/slides/retro-gaming-zork/02-timeline.svg"
+  },
+  {
+   "n": 3,
+   "kicker": "HOW ZORK WORKS · 1",
+   "title": "The parser: sentences, not keys",
+   "bullets": [
+    "Most games of the time understood two words. Zork understood whole sentences.",
+    "\"kill the troll with the sword\" becomes verb: attack, object: troll, with: sword.",
+    "It drops the little words, matches the rest to things in the room, and asks when it is unsure."
+   ],
+   "note": "This is why Zork works so well by voice: it already expected people to talk to it in sentences. Deepgram turns your speech into the sentence; Zork's own parser does the rest.",
+   "image": "/slides/retro-gaming-zork/03-parser.svg"
+  },
+  {
+   "n": 4,
+   "kicker": "HOW ZORK WORKS · 2",
+   "title": "A world made of data, run by a tiny machine",
+   "bullets": [
+    "The world is rooms, exits, objects and rules. Puzzles are rules that open a shut exit.",
+    "Infocom wrote games once in ZIL, compiled them to a small story file (zork1.z3, 87 KB).",
+    "A Z-machine interpreter on each computer ran it: Apple II, Commodore 64, IBM PC, and now your browser."
+   ],
+   "note": "Your own game in the studio works the same way: game.js is plain data (rooms, items, puzzles) and a small engine runs it.",
+   "image": "/slides/retro-gaming-zork/04-world.svg"
+  },
+  {
+   "n": 5,
+   "kicker": "ZORK, OUT LOUD",
+   "title": "How the voice version works",
+   "bullets": [
+    "You speak → Deepgram Flux speech-to-text (/v2/listen).",
+    "Plain rules turn \"go north and open the window\" into Zork commands. No AI rewrites the game.",
+    "Zork I runs in your tab → a Flux voice reads the reply (/v2/speak).",
+    "Keyterms, turn detection and barge-in are what make it feel natural."
+   ],
+   "note": "Two Deepgram calls wrapped around a game from 1980, on each person's own key. Nothing runs on a server.",
+   "image": "/slides/retro-gaming-zork/05-voice-zork.svg"
+  },
+  {
+   "n": 6,
+   "kicker": "DEEPGRAM WAY 1",
+   "title": "Flux listens: your words, your game's words",
+   "bullets": [
+    "Flux is speech-to-text that knows when you have finished talking (EndOfTurn).",
+    "Keyterms tell it which words to listen hardest for: troll, grue, leaflet.",
+    "In your game, your room and item names become keyterms automatically.",
+    "Odd names (your villain, your made-up places) are exactly what keyterms are for."
+   ],
+   "note": "If someone's made-up name keeps getting misheard, add it as another word for the item (words: […]) and it becomes a keyterm too.",
+   "image": "/slides/retro-gaming-zork/06-listen.svg"
+  },
+  {
+   "n": 7,
+   "kicker": "DEEPGRAM WAY 2",
+   "title": "A Flux voice narrates",
+   "bullets": [
+    "Text-to-speech that streams: the game text goes sentence by sentence, so audio starts fast.",
+    "The voice menu picks the narrator. The voice sets the mood.",
+    "Say \"repeat\" to hear it again, \"stop\" to hush it, or just talk over it."
+   ],
+   "note": "Have people try two or three narrator voices on the same room and pick the one that fits their story.",
+   "image": "/slides/retro-gaming-zork/07-narrate.svg"
+  },
+  {
+   "n": 8,
+   "kicker": "DEEPGRAM WAY 3 · OPTIONAL",
+   "title": "Give every character their own voice",
+   "bullets": [
+    "The narrator reads the world; each character answers in a Flux voice of their own.",
+    "In game.js, a character is an item with talk: '…' and voice: 'flux-<name>-en'.",
+    "Tell the coach \"I want talking characters\" and it picks who talks, what they say, and a voice.",
+    "Or add voice: to any character in the code and press Run."
+   ],
+   "note": "Optional. The starter game's lighthouse keeper already has a voice: press Example, Run, go to the hut and say \"talk to the keeper\". A talk line that gives a clue makes a character worth talking to.",
+   "image": "/slides/retro-gaming-zork/08-characters.svg"
+  },
+  {
+   "n": 9,
+   "kicker": "DEEPGRAM WAY 4",
+   "title": "The Voice Agent: a whole conversation",
+   "bullets": [
+    "One connection: Flux listens, Claude thinks, a Flux voice speaks.",
+    "Your story coach is a Voice Agent. Its function calls (start_game, add_room, add_item, add_puzzle, finish_game) build your game.",
+    "Take-home challenge: give one character its own Voice Agent, with a persona prompt and functions like open_bridge(), so players can bargain in their own words."
+   ],
+   "note": "Talking characters in class are fixed lines in their own voice. A Voice Agent per character is the next step: a character you can actually hold a conversation with.",
+   "image": "/slides/retro-gaming-zork/09-voice-agent.svg"
+  },
+  {
+   "n": 10,
+   "kicker": "YOUR TURN",
+   "title": "Build your own: four ways Deepgram helps",
+   "bullets": [
+    "1. Play Zork by voice (Flux listens, a Flux voice narrates).",
+    "2. Plan your story with the coach (Voice Agent).",
+    "3. Optional: talking characters, a Flux voice each.",
+    "4. Play, change the code, download game.js.",
+    "Going further: a character that talks back, or a game with no screen at all for blind and low-vision players."
+   ],
+   "note": "Hand over to the studio. Remind people the talking-characters step only happens if they ask the coach for it.",
+   "image": "/slides/retro-gaming-zork/10-your-turn.svg"
+  }
+ ],
  "flow": [
   {
    "type": "game",
@@ -63,9 +188,21 @@
    "note": "Before you build anything, play the original. Paste your Deepgram key, press Start Zork, then Talk, and say what you want to do: \"open the mailbox\", \"read the leaflet\", \"go north\". Stuck? Press Hint. Ten minutes is plenty: notice the places, the things you pick up, and the problems you solve with them."
   },
   {
+   "type": "slides",
+   "title": "How Zork works",
+   "from": 1,
+   "to": 5
+  },
+  {
+   "type": "slides",
+   "title": "Four ways to use Deepgram in your game",
+   "from": 6,
+   "to": 10
+  },
+  {
    "type": "runner",
    "title": "Your game studio",
-   "note": "Now make your own. Your key carries over. Talk your story through with the coach until it builds your game, then play it. The code panel on the right is your game: read it, change it, press Run. (The Play Zork tab is still there if you want another look.)"
+   "note": "Now make your own. Your key carries over. Talk your story through with the coach until it builds your game, then play it. Want characters who talk in their own voices? Tell the coach \"I want talking characters\". The code panel on the right is your game: read it, change it, press Run. (The Play Zork tab is still there if you want another look.)"
   }
  ],
  "sections": [
@@ -100,7 +237,37 @@
    ]
   },
   {
-   "title": "3 · Build and play",
+   "title": "3 · Optional: talking characters",
+   "summary": "Give the people in your story their own Deepgram Flux voices. Skip this if you just want a narrator.",
+   "steps": [
+    {
+     "id": "ask-for-characters",
+     "title": "Ask the coach for talking characters",
+     "instruction": "While you plan, say \"I want talking characters\" (or answer yes when the coach asks). It helps you choose one to three characters, what each says when the player talks to them, and a Flux voice for each, different from the narrator. A line that hints at a puzzle makes a character worth talking to.",
+     "check": "The coach has named each character's voice back to you."
+    },
+    {
+     "id": "hear-them",
+     "title": "Talk to them",
+     "instruction": "Press ▶ Run, walk to a character and say \"talk to the keeper\" (use your character's name). The narrator describes the room; the character answers in their own voice. Say \"repeat\" to hear them again.",
+     "check": "You heard two different voices: the narrator and a character."
+    },
+    {
+     "id": "change-voice",
+     "title": "Change a voice in the code",
+     "instruction": "In the code panel, find the character under items and change its voice line, for example:\n```\nkeeper: { name: 'old keeper', take: false,\n  talk: '\"Hungry,\" he mumbles.',\n  voice: 'flux-kit-en' },\n```\nAny name from the voice menu works as flux-<name>-en. Press ▶ Run and talk to them again. Or ask the coach: \"give the keeper a different voice\".",
+     "check": "The character speaks in the new voice."
+    },
+    {
+     "id": "talk-back",
+     "title": "Going further: a character that talks back",
+     "instruction": "Take-home idea. Today a character says one fixed line. Give one character its own Deepgram Voice Agent instead: a prompt with its personality and what it wants, plus a function such as open_bridge() it calls when the player wins it over. Then players can bargain with it in their own words.",
+     "check": "You have a plan for one character you would make into a full conversation."
+    }
+   ]
+  },
+  {
+   "title": "4 · Build and play",
    "summary": "Play it, find what feels wrong, change it.",
    "steps": [
     {
@@ -130,6 +297,7 @@
   "The coach says it could not connect: your Deepgram key needs Voice Agent access and some credit. Check the key was pasted whole.",
   "The coach is slow to build: it adds each room, item and puzzle separately, so a game takes a minute or so. Watch the Building… line count up.",
   "Red lines under the code: that is the game telling you what is broken and on which line, usually a missing comma or quote, or a name that does not match.",
-  "My game was replaced: Example replaces your game with the starter. Download yours first; your latest code is also kept in this browser."
+  "My game was replaced: Example replaces your game with the starter. Download yours first; your latest code is also kept in this browser.",
+  "A character speaks in the narrator's voice: it needs both talk: '…' and voice: 'flux-<name>-en' in game.js, with a name from the voice menu. The line under the code says if the voice name is wrong."
  ]
 }
