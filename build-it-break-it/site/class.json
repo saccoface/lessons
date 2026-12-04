@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "id": "build-it-break-it",
+  "title": "Build It, Break It: test your voice bot with simulated callers",
+  "icon": "🔨",
+  "owner": "Dana Sacco",
+  "summary": "Build your first Pipecat voice bot, then let DeepEval's simulated callers attack it: people who interrupt, people calling from a noisy street. Read the scorecard to see where it broke, fix ONE thing, and run the same callers again to prove the fix worked.",
+  "detail": "Working in pairs, you start a Pipecat bot on your laptop with Deepgram listening and speaking. DeepEval's voice simulator connects to it and plays callers with real voices, background noise and barge-ins, then scores every call: did the bot hear right, answer right, take turns well, sound good? You pick the weakest spot, make one change (turn detection, noise filtering, keyterms or the prompt) and run round two. The room ends by comparing which fix helped most.",
+  "outcome": "A Pipecat bot you built and tested, a before and after scorecard, and a repeatable test you can run every time you change it.",
+  "artifact": "Your bot.py, your simulated-caller test file, and two scorecards (before and after your fix).",
+  "audience": "Advanced technical",
+  "type": "Workshop",
+  "difficulty": "medium",
+  "track": "community",
+  "minutes": 180,
+  "setupMinutes": 20,
+  "runner": null,
+  "prereqs": [
+    "A laptop with Python 3.10 or newer, git, and a microphone (headphones help)",
+    "A free Deepgram API key from console.deepgram.com ($200 credit, no card needed)",
+    "Your workshop Confident AI account (from the setup email; credits included)",
+    "The starter repo cloned, with its readiness check passing, before you arrive",
+    "A partner: you'll work in pairs (we'll match you at the door)"
+  ],
+  "links": {
+    "starterRepo": null,
+    "deck": null
+  },
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "WELCOME",
+      "title": "Build It, Break It",
+      "bullets": [
+        "Build a Pipecat voice bot",
+        "Break it with simulated callers",
+        "Fix one thing, prove it with a score"
+      ],
+      "note": "Hosts introduce themselves: Deepgram, Confident AI (DeepEval), Pipecat."
+    },
+    {
+      "n": 2,
+      "kicker": "TONIGHT",
+      "title": "The loop",
+      "bullets": [
+        "Build: your bot runs on your laptop",
+        "Round 1: simulated callers call it",
+        "Read the scorecard",
+        "Fix ONE thing",
+        "Round 2: same callers, before vs after"
+      ],
+      "note": "One change only, so you know what made the difference."
+    },
+    {
+      "n": 3,
+      "kicker": "THE PIECES",
+      "title": "What's in the room",
+      "bullets": [
+        "Pipecat: the open-source framework your bot runs on",
+        "Deepgram: the bot's ears and voice",
+        "DeepEval: simulated callers and the scorecard"
+      ],
+      "note": "Pipecat is Deepgram's open-source framework. DeepEval is Confident AI's open-source eval framework."
+    },
+    {
+      "n": 4,
+      "kicker": "THE CALLERS",
+      "title": "Who's calling your bot",
+      "bullets": [
+        "The calm caller: your baseline",
+        "The interrupter: talks over your bot every few turns",
+        "The street caller: traffic and sirens under every word"
+      ],
+      "note": "Same callers in both rounds, so the scores compare."
+    },
+    {
+      "n": 5,
+      "kicker": "THE FIX MENU",
+      "title": "Pick one",
+      "bullets": [
+        "Turn-taking: Flux end-of-turn settings or Smart Turn",
+        "Noise: a noise filter on the input",
+        "Hearing: keyterms for names and numbers",
+        "Answers: tighten the prompt"
+      ],
+      "note": "A helper sits at each fix station."
+    },
+    {
+      "n": 6,
+      "kicker": "RESULTS",
+      "title": "Which fix helped most?",
+      "bullets": [
+        "Post your before and after",
+        "Biggest improvement, toughest bot, smartest fix"
+      ],
+      "note": "Scores up on the big screen."
+    }
+  ],
+  "flow": [
+    {
+      "type": "slides",
+      "title": "Welcome",
+      "from": 1,
+      "to": 5
+    },
+    {
+      "type": "steps",
+      "title": "Build it, break it, fix it",
+      "note": "Work in pairs. Raise a hand at any step: there's a helper at every table."
+    },
+    {
+      "type": "slides",
+      "title": "Results",
+      "from": 6,
+      "to": 6
+    }
+  ],
+  "sections": [
+    {
+      "title": "Before you arrive",
+      "summary": "Ten minutes at home saves thirty at the venue.",
+      "steps": [
+        {
+          "id": "python",
+          "title": "Check Python",
+          "instruction": "In a terminal run:\n```\npython3 --version\n```\nYou need 3.10 or newer.",
+          "check": "It prints Python 3.10 or higher."
+        },
+        {
+          "id": "keys",
+          "title": "Get your keys",
+          "instruction": "Create a free Deepgram key at console.deepgram.com. Sign in to the Confident AI workshop account from your setup email. Keep both handy; never paste keys into chat or commit them to git.",
+          "check": "You have a Deepgram key and you're signed in to Confident AI."
+        },
+        {
+          "id": "clone",
+          "title": "Clone the starter repo and run the readiness check",
+          "instruction": "Clone the starter repo from your setup email, copy .env.example to .env, paste in your keys, install, and run its readiness check.",
+          "check": "The readiness check is all green."
+        }
+      ]
+    },
+    {
+      "title": "1. Warm up in the Playground",
+      "summary": "Ten minutes in the browser to see the pieces of a voice bot before you touch code.",
+      "steps": [
+        {
+          "id": "playground",
+          "title": "Open the Pipecat Playground",
+          "instruction": "Open https://dgeventhub.com/pipecat-playground/ and do tabs 01 to 03: say hello, watch turn-taking, swap services. Notice where speech becomes text and text becomes speech.",
+          "check": "You can point to the ears, brain and voice of your bot."
+        }
+      ]
+    },
+    {
+      "title": "2. Build it",
+      "summary": "Get the starter bot running on your laptop and talk to it.",
+      "steps": [
+        {
+          "id": "run",
+          "title": "Start your bot",
+          "instruction": "From the starter repo run:\n```\npython bot.py\n```\nIt serves a WebSocket at ws://localhost:8765, which is where the simulated callers will connect.",
+          "check": "The terminal says the bot is listening on port 8765."
+        },
+        {
+          "id": "talk",
+          "title": "Talk to it",
+          "instruction": "Open the starter's test page and have a short conversation. Give your bot a job in its prompt (a pizza line, a help desk, a booking line) and a goal a caller can reach.",
+          "check": "Your bot answers and can finish one task end to end."
+        },
+        {
+          "id": "rtvi",
+          "title": "Check it reports its turns",
+          "instruction": "Make sure the pipeline includes RTVIProcessor (the starter has it). That's how DeepEval knows when your bot stopped talking and what it said.\n```\nrtvi = RTVIProcessor()\npipeline = Pipeline([transport.input(), rtvi, stt, llm, tts, transport.output()])\n```",
+          "check": "You can find rtvi in your pipeline."
+        }
+      ]
+    },
+    {
+      "title": "3. Break it (round 1)",
+      "summary": "DeepEval's simulator calls your bot with three callers.",
+      "steps": [
+        {
+          "id": "callers",
+          "title": "Meet your callers",
+          "instruction": "Open the callers file in the starter. Each caller is a scenario, a goal and a persona. The street caller has noise, the interrupter barges in:\n```\nPersona(characteristics=\"In a hurry, calling from a busy street\",\n        background_noise=BackgroundNoiseSettings(audio=\"street.wav\", volume=0.3))\nPersona(characteristics=\"Impatient, finishes other people's sentences\",\n        interruption_behavior=InterruptionBehavior(every=(2, 3), overlap=\"adaptive\"))\n```\nEdit the scenarios so they match your bot's job.",
+          "check": "Each caller wants something your bot is supposed to handle."
+        },
+        {
+          "id": "round1",
+          "title": "Run round 1",
+          "instruction": "With your bot still running, in a second terminal run the break script from the starter. It connects to ws://localhost:8765 with DeepEval's PipecatConnector and plays all three callers.",
+          "check": "Three calls finish and you get a scorecard."
+        },
+        {
+          "id": "listen",
+          "title": "Listen to the worst call",
+          "instruction": "Open the recordings (one audio file per turn) and play the call with the lowest score.",
+          "check": "You heard the moment it went wrong."
+        }
+      ]
+    },
+    {
+      "title": "4. Read the scorecard",
+      "summary": "Decide where it broke before you change anything.",
+      "steps": [
+        {
+          "id": "diagnose",
+          "title": "Find the weakest step",
+          "instruction": "Scores run 0 to 1, higher is better. Match the low ones to a part of the bot:\n- Transcription accuracy low: the ears (noise, names, numbers)\n- Turn relevancy or goal accuracy low: the brain (prompt)\n- Response latency or turn-taking low: turn detection\n- Agent or user interruption low: barge-in handling\n- Voice naturalness or intelligibility low: the voice",
+          "check": "You and your partner agree on ONE thing to fix."
+        }
+      ]
+    },
+    {
+      "title": "5. Fix ONE thing",
+      "summary": "Pick one change from the menu. Only one, so the scores tell you what worked.",
+      "steps": [
+        {
+          "id": "fix",
+          "title": "Make your change",
+          "instruction": "Pick one:\n- Turn-taking: tune Flux end-of-turn settings or add Smart Turn\n- Noise: add a noise filter on the input\n- Hearing: add keyterms for the names and numbers your callers say\n- Answers: tighten the prompt for the goal that failed\nAsk the helper at that station if you're stuck.",
+          "check": "Your bot runs again with exactly one change."
+        },
+        {
+          "id": "round2",
+          "title": "Run round 2",
+          "instruction": "Run the same break script with the same callers.",
+          "check": "You have a second scorecard."
+        },
+        {
+          "id": "compare",
+          "title": "Compare and post",
+          "instruction": "Put the two scorecards side by side and post your before and after to the room board.",
+          "check": "You can say which score moved and why."
+        }
+      ]
+    },
+    {
+      "title": "Take it home",
+      "summary": "Keep the test; run it whenever you change your bot.",
+      "steps": [
+        {
+          "id": "keep",
+          "title": "Keep testing",
+          "instruction": "Add a caller for every bug you fix, so it can't come back. Deploy to Pipecat Cloud when you want your bot reachable from anywhere.",
+          "check": "Your repo has your bot, your callers and both scorecards."
+        }
+      ]
+    }
+  ],
+  "troubleshooting": [
+    "The simulator can't connect: is bot.py still running, and is the URL ws://localhost:8765?",
+    "Calls end early or turns overlap: check RTVIProcessor is in the pipeline.",
+    "Garbled or fast audio: the simulator's sample rate (agent_sample_rate) must match your pipeline's audio_in_sample_rate (16000 by default).",
+    "Auth errors: check the keys in .env, and that you're signed in to your Confident AI workshop account.",
+    "The bot hears itself: use headphones when you talk to it yourself."
+  ],
+  "series": {
+    "id": "pipecat-series",
+    "title": "Pipecat Series (3 one-night events)",
+    "summary": "",
+    "part": 2
+  },
+  "cohosts": [
+    "Confident AI",
+    "DeepEval",
+    "Pipecat"
+  ]
+}

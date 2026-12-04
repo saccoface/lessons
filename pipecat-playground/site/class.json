@@ -93,5 +93,23 @@
     "The bot hears itself and keeps talking: use headphones.",
     "No mic? Type in the box under your key instead.",
     "Your key is only used in that tab. It’s swapped for a 30-second token and never saved."
+  ],
+  "series": {
+    "id": "pipecat-series",
+    "title": "Pipecat Series (3 one-night events)",
+    "summary": "Build voice bots with Pipecat, the open-source framework for voice and multimodal AI. Each event is a single night that stands on its own: come to one or all of them, in any order. Try Pipecat in the browser with the Playground, or build a real Pipecat bot, attack it with simulated callers and prove your fix with a score.",
+    "part": 1,
+    "comingSoon": [
+      {
+        "title": "Pipecat night with the Pipecat team",
+        "summary": "A monthly evening with the people who build Pipecat: what's new, a hands-on build, and time to show what you made.",
+        "cohosts": [
+          "Pipecat"
+        ]
+      }
+    ]
+  },
+  "cohosts": [
+    "Pipecat"
   ]
 }
