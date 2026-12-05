@@ -37,7 +37,8 @@
     "The most important thing tonight, the golden rule: never say it's done unless it's done.",
     "Three stations. Pick the one that fits you.",
     "Show and tell before you leave: finish early and you're on the big screen."
-   ]
+   ],
+   "note": ""
   },
   {
    "n": 2,
@@ -45,7 +46,8 @@
    "title": "Who's here tonight",
    "bullets": [
     "Let me introduce everyone helping tonight"
-   ]
+   ],
+   "note": ""
   },
   {
    "n": 3,
@@ -64,7 +66,8 @@
     "Evals and Simulations: an AI caller tests your agent before real people do",
     "Call logs, recordings, transcripts, Boards and alerts",
     "Text too: chat assistants, inbound SMS and a widget for your website"
-   ]
+   ],
+   "note": ""
   },
   {
    "n": 4,
@@ -83,7 +86,8 @@
     "Logic: If, Switch, loops, Wait, schedules, and your own JavaScript or Python",
     "Deepgram, Vapi and anything else with an API: the HTTP Request node",
     "Free n8n Cloud trial with no credit card, or self-host it free"
-   ]
+   ],
+   "note": ""
   },
   {
    "n": 5,
@@ -97,6 +101,7 @@
     "The agent reads back the ticket number before they hang up",
     "Later, a second workflow: when the engineer marks it done in Asana, Gmail emails the customer"
    ],
+   "note": "",
    "image": "/lesson-shots/phone-agent-tools/n8n-workflow.png"
   },
   {
@@ -110,7 +115,8 @@
     "After the call: point Vapi's server URL at an n8n Webhook to get the full call report",
     "n8n can call people back through your Vapi agent (needs a Twilio number: free Vapi numbers only take calls)",
     "So build in Vapi first, then move to n8n when you want more"
-   ]
+   ],
+   "note": ""
   },
   {
    "n": 7,
@@ -124,7 +130,8 @@
     "Headphones on, go at your own pace, switch stations whenever you like",
     "Stuck? Raise your hand, or ask the Moose in the corner of the page",
     "Keys are passwords: never paste one in a chat or a screenshot"
-   ]
+   ],
+   "note": ""
   },
   {
    "n": 8,
@@ -137,7 +144,8 @@
     "Show and tell: finished early? Show the room your agent before you leave",
     "Get more people into voice AI: that's the whole point",
     "Dana has no Twitter friends. Leave your handle on the event page, under Share what you built, so she can add you."
-   ]
+   ],
+   "note": ""
   },
   {
    "n": 9,
@@ -149,7 +157,8 @@
     "They call a real number and a jolly Santa knows their names and their wish lists",
     "About an hour, no code",
     "Cookies and milk served"
-   ]
+   ],
+   "note": ""
   },
   {
    "n": 10,
@@ -160,7 +169,8 @@
     "Questions later? Find us in the Deepgram Discord: discord.gg/deepgram (San Francisco Bay Area channel)",
     "Follow @DeepgramAI, @Vapi_AI and @n8n_io",
     "The guide stays up on this page, so you can keep building at home."
-   ]
+   ],
+   "note": ""
   }
  ],
  "flow": [
