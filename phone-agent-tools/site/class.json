@@ -37,8 +37,7 @@
     "The most important thing tonight, the golden rule: never say it's done unless it's done.",
     "Three stations. Pick the one that fits you.",
     "Show and tell before you leave: finish early and you're on the big screen."
-   ],
-   "note": "Pizza first. Say the goal in one breath: tonight your agent stops just talking and starts doing. Then the golden rule, out loud, because it's the most important thing of the night: never say it's done unless it's done. You'll come back to it at the end. Quick show of hands: who already has a phone agent from last time? Who's brand new?"
+   ]
   },
   {
    "n": 2,
@@ -46,26 +45,10 @@
    "title": "Who's here tonight",
    "bullets": [
     "Let me introduce everyone helping tonight"
-   ],
-   "note": "Introduce whoever showed up to help and have them wave from their spot so people know where to go. Then a round of applause for everyone here to help tonight."
+   ]
   },
   {
    "n": 3,
-   "kicker": "WHAT YOU CAN ADD",
-   "title": "What can your phone agent do?",
-   "bullets": [
-    "Book it: check your calendar and book the meeting",
-    "Log it: add a row to a sheet, a page in Notion, a lead in HubSpot",
-    "Tell someone: post to Slack or Discord, send a text, email the customer",
-    "Hand it off: transfer to a human, take a voicemail, pass the call to another agent",
-    "Look it up: answer from your own files, check an order, find the caller in your CRM",
-    "Just for fun: add a song to the party playlist, turn the lights purple",
-    "Not just English: Deepgram Flux Multilingual hears 10 languages"
-   ],
-   "note": "The big picture before the menus. Ask the room which one they'd want first. All of this happens DURING the call, and the agent tells the caller what actually happened. Vapi does a lot of it on its own; n8n reaches everything else. Other languages: Flux Multilingual (flux-general-multi) covers English, Spanish, French, German, Hindi, Russian, Portuguese, Japanese, Italian and Dutch."
-  },
-  {
-   "n": 4,
    "kicker": "VAPI · STATION 2",
    "title": "Everything you can do in Vapi",
    "bullets": [
@@ -81,11 +64,10 @@
     "Evals and Simulations: an AI caller tests your agent before real people do",
     "Call logs, recordings, transcripts, Boards and alerts",
     "Text too: chat assistants, inbound SMS and a widget for your website"
-   ],
-   "note": "Don't read it all. This is the menu: point at two or three things people get excited about (Composer, Google Calendar, Squads, Simulations). Pattern for any tool: Integrations to connect Google or Slack, Tools then Create Tool, attach it on your assistant's Tools tab, Publish. Or just ask Composer. Vapi Workflows were retired in August, so don't send anyone looking for them."
+   ]
   },
   {
-   "n": 5,
+   "n": 4,
    "kicker": "n8n · STATION 3",
    "title": "Everything you can do with n8n",
    "bullets": [
@@ -101,11 +83,10 @@
     "Logic: If, Switch, loops, Wait, schedules, and your own JavaScript or Python",
     "Deepgram, Vapi and anything else with an API: the HTTP Request node",
     "Free n8n Cloud trial with no credit card, or self-host it free"
-   ],
-   "note": "The difference from Vapi: Vapi tools do one thing during the call. n8n can do many things in a row, branch on what the caller said, wait, and keep working after the call ends. Next slide shows what that looks like."
+   ]
   },
   {
-   "n": 6,
+   "n": 5,
    "kicker": "n8n · EXAMPLE",
    "title": "What an n8n workflow looks like",
    "bullets": [
@@ -116,11 +97,10 @@
     "The agent reads back the ticket number before they hang up",
     "Later, a second workflow: when the engineer marks it done in Asana, Gmail emails the customer"
    ],
-   "note": "Walk the picture with the phone conversation on the right. Two tools, one n8n webhook: a Switch sends each tool to its own path, the same way n8n's own Vapi booking templates work. The phone part is still Vapi with Deepgram listening and speaking. HubSpot plus Asana plus an email when it's fixed is the part Vapi can't do alone. Nobody builds all of this tonight: the Station 3 steps start with one webhook. The karaoke example is on the Station 3 page.",
    "image": "/lesson-shots/phone-agent-tools/n8n-workflow.png"
   },
   {
-   "n": 7,
+   "n": 6,
    "kicker": "VAPI + n8n",
    "title": "Start in Vapi, move to n8n",
    "bullets": [
@@ -130,11 +110,10 @@
     "After the call: point Vapi's server URL at an n8n Webhook to get the full call report",
     "n8n can call people back through your Vapi agent (needs a Twilio number: free Vapi numbers only take calls)",
     "So build in Vapi first, then move to n8n when you want more"
-   ],
-   "note": "This answers the question everyone asks: do I have to pick one? No. Station 2 people can walk over to Station 3 later and keep the same agent. There's no official Vapi node in n8n; the webhook is how Vapi's own docs connect them."
+   ]
   },
   {
-   "n": 8,
+   "n": 7,
    "kicker": "HOW TONIGHT WORKS",
    "title": "Three stations, at your own pace",
    "bullets": [
@@ -145,11 +124,10 @@
     "Headphones on, go at your own pace, switch stations whenever you like",
     "Stuck? Raise your hand, or ask the Moose in the corner of the page",
     "Keys are passwords: never paste one in a chat or a screenshot"
-   ],
-   "note": "Last slide before building. Ask the room out loud: who has a voice agent yet? Send them to their station and point at the station buttons under the slides. Then stop talking and let them build."
+   ]
   },
   {
-   "n": 9,
+   "n": 8,
    "kicker": "SHARE IT",
    "title": "Share what you built",
    "bullets": [
@@ -159,11 +137,10 @@
     "Show and tell: finished early? Show the room your agent before you leave",
     "Get more people into voice AI: that's the whole point",
     "Dana has no Twitter friends. Leave your handle on the event page, under Share what you built, so she can add you."
-   ],
-   "note": "People love show and tell more than anything, and it makes them feel special. Walk the room during the build and tap the people who finish first: before everyone leaves, put two or three of them on the big screen for a minute each (call the agent on speaker, or show the workflow). Grab a short clip of each for an X slideshow afterwards. Ask everyone else to post before they leave: a screenshot of their workflow or a short clip of the agent working. Then the Twitter bit, played for laughs: Dana has no Twitter friends, please help. The box is on the event page, right under Share what you built."
+   ]
   },
   {
-   "n": 10,
+   "n": 9,
    "kicker": "NEXT UP",
    "title": "Call Santa: a Santa phone line for the kids in your life",
    "bullets": [
@@ -172,11 +149,10 @@
     "They call a real number and a jolly Santa knows their names and their wish lists",
     "About an hour, no code",
     "Cookies and milk served"
-   ],
-   "note": "Keep it light: it's a really cute one. Anyone with kids in their family or their life should come. Plug the Luma link."
+   ]
   },
   {
-   "n": 11,
+   "n": 10,
    "kicker": "THANK YOU",
    "title": "Never say it's done unless it's done",
    "bullets": [
@@ -184,8 +160,7 @@
     "Questions later? Find us in the Deepgram Discord: discord.gg/deepgram (San Francisco Bay Area channel)",
     "Follow @DeepgramAI, @Vapi_AI and @n8n_io",
     "The guide stays up on this page, so you can keep building at home."
-   ],
-   "note": "Leave this slide up while people pack up and chat. End where you started: the golden rule. Point at the Discord for questions after tonight."
+   ]
   }
  ],
  "flow": [
@@ -193,7 +168,7 @@
    "type": "slides",
    "title": "Intro: what you can build and how the stations work",
    "from": 1,
-   "to": 11
+   "to": 10
   },
   {
    "type": "steps",
