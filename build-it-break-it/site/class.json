@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
   "id": "build-it-break-it",
-  "title": "Build It, Break It: test your voice bot with simulated callers",
+  "title": "Build It, Break It: build your dream voice bot with Pipecat, then test it with simulated callers",
   "icon": "🔨",
   "owner": "Dana Sacco",
-  "summary": "Build your first Pipecat voice bot, then let DeepEval's simulated callers attack it: people who interrupt, people calling from a noisy street. Read the scorecard to see where it broke, fix ONE thing, and run the same callers again to prove the fix worked.",
-  "detail": "Working in pairs, you start a Pipecat bot on your laptop with Deepgram listening and speaking. DeepEval's voice simulator connects to it and plays callers with real voices, background noise and barge-ins, then scores every call: did the bot hear right, answer right, take turns well, sound good? You pick the weakest spot, make one change (turn detection, noise filtering, keyterms or the prompt) and run round two. The room ends by comparing which fix helped most.",
-  "outcome": "A Pipecat bot you built and tested, a before and after scorecard, and a repeatable test you can run every time you change it.",
-  "artifact": "Your bot.py, your simulated-caller test file, and two scorecards (before and after your fix).",
-  "audience": "Advanced technical",
+  "summary": "Design your own voice bot in Bot Cat, picking every piece from everything Pipecat supports, download it and run it on your laptop. Then let DeepEval's simulated callers attack it: people who interrupt, people calling from a noisy street. Read the scorecard, fix ONE thing, and run the same callers again to prove the fix worked.",
+  "detail": "Everyone builds their own bot. Bot Cat walks you through each part of a real Pipecat bot (ears, turn-taking, brain, voice, noise filter, tools, interruptions) and writes the code as you choose, from 26 speech-to-text services, 23 AI models and 29 voices, including free ones that run on your laptop. You download it, run it, and talk to it in your browser. Then DeepEval's voice simulator calls it through its test door with real voices, background noise and barge-ins, and scores every call. You pick the weakest spot, make one change, and run round two. The Talking Moose in the corner knows every Bot Cat option and can see what you picked, so he can help when you get stuck.",
+  "outcome": "A Pipecat voice bot you designed, running on your laptop, plus a before and after scorecard and a repeatable test.",
+  "artifact": "Your bot folder (bot.py, pyproject.toml, .env, README, Pipecat Cloud files) and two scorecards.",
+  "audience": "Mixed technical and non-technical",
   "type": "Workshop",
   "difficulty": "medium",
   "track": "community",
   "minutes": 180,
   "setupMinutes": 20,
-  "runner": null,
+  "runner": "botcat",
   "prereqs": [
-    "A laptop with Python 3.10 or newer, git, and a microphone (headphones help)",
-    "A free Deepgram API key from console.deepgram.com ($200 credit, no card needed)",
-    "Your workshop Confident AI account (from the setup email; credits included)",
-    "The starter repo cloned, with its readiness check passing, before you arrive",
-    "A partner: you'll work in pairs (we'll match you at the door)"
+    "A laptop (Mac or Windows) with a microphone; headphones help",
+    "A free Deepgram API key from console.deepgram.com",
+    "uv installed (Bot Cat's last chapter has the one-line install), done at home",
+    "Optional, for a free brain on your laptop: the Ollama app with ollama pull llama3.2 run at home (about 2 GB)",
+    "Your workshop Confident AI account for the scorecards (from the setup email)"
   ],
   "links": {
     "starterRepo": null,
@@ -32,7 +32,7 @@
       "kicker": "WELCOME",
       "title": "Build It, Break It",
       "bullets": [
-        "Build a Pipecat voice bot",
+        "Design your dream voice bot in Bot Cat",
         "Break it with simulated callers",
         "Fix one thing, prove it with a score"
       ],
@@ -43,24 +43,24 @@
       "kicker": "TONIGHT",
       "title": "The loop",
       "bullets": [
-        "Build: your bot runs on your laptop",
+        "Build: design it in Bot Cat, run it on your laptop",
         "Round 1: simulated callers call it",
         "Read the scorecard",
         "Fix ONE thing",
         "Round 2: same callers, before vs after"
       ],
-      "note": "One change only, so you know what made the difference."
+      "note": "Everyone builds their own bot. One change only, so you know what made the difference."
     },
     {
       "n": 3,
       "kicker": "THE PIECES",
       "title": "What's in the room",
       "bullets": [
-        "Pipecat: the open-source framework your bot runs on",
-        "Deepgram: the bot's ears and voice",
+        "Pipecat: the open-source framework your bot runs on, now part of Deepgram",
+        "Bot Cat: pick every piece from everything Pipecat supports",
         "DeepEval: simulated callers and the scorecard"
       ],
-      "note": "Pipecat is Deepgram's open-source framework. DeepEval is Confident AI's open-source eval framework."
+      "note": "26 ears, 23 brains, 29 voices, free ones included. The Moose in the corner knows all of them."
     },
     {
       "n": 4,
@@ -78,12 +78,12 @@
       "kicker": "THE FIX MENU",
       "title": "Pick one",
       "bullets": [
-        "Turn-taking: Flux end-of-turn settings or Smart Turn",
-        "Noise: a noise filter on the input",
-        "Hearing: keyterms for names and numbers",
-        "Answers: tighten the prompt"
+        "Turn-taking: Smart Turn, Flux patience or a silence timer",
+        "Noise: RNNoise on your laptop, Krisp on Pipecat Cloud",
+        "Hearing: keyterms or different ears",
+        "Answers: tighten the prompt, or a faster brain"
       ],
-      "note": "A helper sits at each fix station."
+      "note": "Change it in Bot Cat and download again, or edit bot.py directly."
     },
     {
       "n": 6,
@@ -91,7 +91,7 @@
       "title": "Which fix helped most?",
       "bullets": [
         "Post your before and after",
-        "Biggest improvement, toughest bot, smartest fix"
+        "Biggest improvement, best worst fail, smartest fix"
       ],
       "note": "Scores up on the big screen."
     }
@@ -104,9 +104,14 @@
       "to": 5
     },
     {
+      "type": "runner",
+      "title": "Build your bot in Bot Cat",
+      "note": "Go chapter by chapter: each choice writes real Pipecat code on the right. Download it in chapter 11 and run it in chapter 12. Stuck? Click the Moose."
+    },
+    {
       "type": "steps",
-      "title": "Build it, break it, fix it",
-      "note": "Work in pairs. Raise a hand at any step: there's a helper at every table."
+      "title": "Break it, fix it",
+      "note": "Everyone works on their own bot. Raise a hand or click the Moose at any step."
     },
     {
       "type": "slides",
@@ -121,111 +126,81 @@
       "summary": "Ten minutes at home saves thirty at the venue.",
       "steps": [
         {
-          "id": "python",
-          "title": "Check Python",
-          "instruction": "In a terminal run:\n```\npython3 --version\n```\nYou need 3.10 or newer.",
-          "check": "It prints Python 3.10 or higher."
+          "id": "key",
+          "title": "Get your Deepgram key",
+          "instruction": "Create a free key at console.deepgram.com. Keep it private: never paste keys into chat or commit them to git.",
+          "check": "You have a Deepgram key."
         },
         {
-          "id": "keys",
-          "title": "Get your keys",
-          "instruction": "Create a free Deepgram key at console.deepgram.com. Sign in to the Confident AI workshop account from your setup email. Keep both handy; never paste keys into chat or commit them to git.",
-          "check": "You have a Deepgram key and you're signed in to Confident AI."
+          "id": "uv",
+          "title": "Install uv",
+          "instruction": "Mac: open Terminal and run:\n```\ncurl -LsSf https://astral.sh/uv/install.sh | sh\n```\nWindows: open PowerShell and run:\n```\npowershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\"\n```\nClose and reopen the terminal afterwards.",
+          "check": "uv --version prints a version number."
         },
         {
-          "id": "clone",
-          "title": "Clone the starter repo and run the readiness check",
-          "instruction": "Clone the starter repo from your setup email, copy .env.example to .env, paste in your keys, install, and run its readiness check.",
-          "check": "The readiness check is all green."
+          "id": "ollama",
+          "title": "Optional: a free brain on your laptop",
+          "instruction": "Install the Ollama app from ollama.com, open it, then run:\n```\nollama pull llama3.2\n```\nIt's about 2 GB, so do it at home.",
+          "check": "ollama list shows llama3.2."
         }
       ]
     },
     {
-      "title": "1. Warm up in the Playground",
-      "summary": "Ten minutes in the browser to see the pieces of a voice bot before you touch code.",
+      "title": "1. Break it (round 1)",
+      "summary": "Your bot from Bot Cat is running. Now DeepEval's simulated callers call it.",
       "steps": [
         {
-          "id": "playground",
-          "title": "Open the Pipecat Playground",
-          "instruction": "Open https://dgeventhub.com/pipecat-playground/ and do tabs 01 to 03: say hello, watch turn-taking, swap services. Notice where speech becomes text and text becomes speech.",
-          "check": "You can point to the ears, brain and voice of your bot."
-        }
-      ]
-    },
-    {
-      "title": "2. Build it",
-      "summary": "Get the starter bot running on your laptop and talk to it.",
-      "steps": [
-        {
-          "id": "run",
-          "title": "Start your bot",
-          "instruction": "From the starter repo run:\n```\npython bot.py\n```\nIt serves a WebSocket at ws://localhost:8765, which is where the simulated callers will connect.",
-          "check": "The terminal says the bot is listening on port 8765."
+          "id": "running",
+          "title": "Keep your bot running",
+          "instruction": "Leave uv run bot.py running in one terminal. Its test door is ws://localhost:7860/ws-client.",
+          "check": "localhost:7860/client still talks to you."
         },
-        {
-          "id": "talk",
-          "title": "Talk to it",
-          "instruction": "Open the starter's test page and have a short conversation. Give your bot a job in its prompt (a pizza line, a help desk, a booking line) and a goal a caller can reach.",
-          "check": "Your bot answers and can finish one task end to end."
-        },
-        {
-          "id": "rtvi",
-          "title": "Check it reports its turns",
-          "instruction": "Make sure the pipeline includes RTVIProcessor (the starter has it). That's how DeepEval knows when your bot stopped talking and what it said.\n```\nrtvi = RTVIProcessor()\npipeline = Pipeline([transport.input(), rtvi, stt, llm, tts, transport.output()])\n```",
-          "check": "You can find rtvi in your pipeline."
-        }
-      ]
-    },
-    {
-      "title": "3. Break it (round 1)",
-      "summary": "DeepEval's simulator calls your bot with three callers.",
-      "steps": [
         {
           "id": "callers",
           "title": "Meet your callers",
-          "instruction": "Open the callers file in the starter. Each caller is a scenario, a goal and a persona. The street caller has noise, the interrupter barges in:\n```\nPersona(characteristics=\"In a hurry, calling from a busy street\",\n        background_noise=BackgroundNoiseSettings(audio=\"street.wav\", volume=0.3))\nPersona(characteristics=\"Impatient, finishes other people's sentences\",\n        interruption_behavior=InterruptionBehavior(every=(2, 3), overlap=\"adaptive\"))\n```\nEdit the scenarios so they match your bot's job.",
+          "instruction": "The Confident AI team hands out the caller test. Each caller has a scenario, a goal and a persona: the calm caller, the interrupter, and the street caller with traffic noise. Make the scenarios match your bot's job.",
           "check": "Each caller wants something your bot is supposed to handle."
         },
         {
           "id": "round1",
           "title": "Run round 1",
-          "instruction": "With your bot still running, in a second terminal run the break script from the starter. It connects to ws://localhost:8765 with DeepEval's PipecatConnector and plays all three callers.",
+          "instruction": "Run the caller test against your test door, in a second terminal inside your bot's folder:\n```\nuv run --group test python break_it.py\n```\n(The exact command comes from the Confident AI team.)",
           "check": "Three calls finish and you get a scorecard."
         },
         {
           "id": "listen",
           "title": "Listen to the worst call",
-          "instruction": "Open the recordings (one audio file per turn) and play the call with the lowest score.",
+          "instruction": "Play the recording of the call with the lowest score.",
           "check": "You heard the moment it went wrong."
         }
       ]
     },
     {
-      "title": "4. Read the scorecard",
+      "title": "2. Read the scorecard",
       "summary": "Decide where it broke before you change anything.",
       "steps": [
         {
           "id": "diagnose",
-          "title": "Find the weakest step",
-          "instruction": "Scores run 0 to 1, higher is better. Match the low ones to a part of the bot:\n- Transcription accuracy low: the ears (noise, names, numbers)\n- Turn relevancy or goal accuracy low: the brain (prompt)\n- Response latency or turn-taking low: turn detection\n- Agent or user interruption low: barge-in handling\n- Voice naturalness or intelligibility low: the voice",
-          "check": "You and your partner agree on ONE thing to fix."
+          "title": "Find the weakest piece",
+          "instruction": "Scores run 0 to 1, higher is better. Transcription low: the ears (noise, names, numbers). Turn relevancy or goal low: the brain (prompt). Latency or turn-taking low: turn-taking or a slow brain. Interruption scores low: cutting in. Voice scores low: the voice.",
+          "check": "You picked ONE thing to fix."
         }
       ]
     },
     {
-      "title": "5. Fix ONE thing",
-      "summary": "Pick one change from the menu. Only one, so the scores tell you what worked.",
+      "title": "3. Fix ONE thing",
+      "summary": "Change one piece in Bot Cat (and download again) or in bot.py.",
       "steps": [
         {
           "id": "fix",
           "title": "Make your change",
-          "instruction": "Pick one:\n- Turn-taking: tune Flux end-of-turn settings or add Smart Turn\n- Noise: add a noise filter on the input\n- Hearing: add keyterms for the names and numbers your callers say\n- Answers: tighten the prompt for the goal that failed\nAsk the helper at that station if you're stuck.",
+          "instruction": "Turn-taking: switch to Smart Turn or change patience (chapter 4). Noise: add RNNoise (chapter 7). Hearing: add keyterms or try different ears (chapter 3). Answers: tighten your bot's instructions (chapter 1) or pick a faster brain (chapter 5). Stop your bot with Ctrl+C and start it again with uv run bot.py.",
           "check": "Your bot runs again with exactly one change."
         },
         {
           "id": "round2",
           "title": "Run round 2",
-          "instruction": "Run the same break script with the same callers.",
+          "instruction": "Run the same caller test with the same callers.",
           "check": "You have a second scorecard."
         },
         {
@@ -238,23 +213,24 @@
     },
     {
       "title": "Take it home",
-      "summary": "Keep the test; run it whenever you change your bot.",
+      "summary": "Your bot is yours.",
       "steps": [
         {
           "id": "keep",
-          "title": "Keep testing",
-          "instruction": "Add a caller for every bug you fix, so it can't come back. Deploy to Pipecat Cloud when you want your bot reachable from anywhere.",
-          "check": "Your repo has your bot, your callers and both scorecards."
+          "title": "Keep going",
+          "instruction": "Your folder has everything. To put your bot online, use pipecat cloud deploy (your download includes the Pipecat Cloud files, and Krisp noise cancellation is built in there). Come to the next Pipecat night to show what you built.",
+          "check": "You know where your bot folder is."
         }
       ]
     }
   ],
   "troubleshooting": [
-    "The simulator can't connect: is bot.py still running, and is the URL ws://localhost:8765?",
-    "Calls end early or turns overlap: check RTVIProcessor is in the pipeline.",
-    "Garbled or fast audio: the simulator's sample rate (agent_sample_rate) must match your pipeline's audio_in_sample_rate (16000 by default).",
-    "Auth errors: check the keys in .env, and that you're signed in to your Confident AI workshop account.",
-    "The bot hears itself: use headphones when you talk to it yourself."
+    "Stuck anywhere: click the Moose. He knows every Bot Cat option, can see what you picked, and has the fixes for the common errors.",
+    "The callers can't connect: is uv run bot.py still running, and are they using ws://localhost:7860/ws-client?",
+    "Port 7860 already in use: run uv run bot.py --port 7861 and use localhost:7861 instead.",
+    "401 or 403 in the terminal: a key in .env is wrong. 429: rate limit or no credit left.",
+    "Connection error with Ollama: open the Ollama app, and run ollama pull llama3.2 if you haven't.",
+    "The bot hears itself: use headphones."
   ],
   "series": {
     "id": "pipecat-series",
