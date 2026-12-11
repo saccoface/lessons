@@ -300,6 +300,18 @@
         "Study hall: every Tuesday from 11 AM until class. Drop in any time: snacks, decorating, upgrades, and catch-up if you missed an evening."
       ],
       "note": ""
+    },
+    {
+      "n": 21,
+      "kicker": "ONE LAST THING",
+      "title": "Had a good time? Two ways to say thanks",
+      "bullets": [
+        "1. Fill out the feedback form: the big banner at the bottom of the lesson page. Two minutes, tops.",
+        "2. Post about tonight on LinkedIn or X. Had fun? Post it. Excited to build more? Post it. Had a bad time? Post that too.",
+        "Tag tonight's hosts and @DeepgramAI. Posts are the best props you can give the people who ran tonight.",
+        "Dana has 1 follower on X. Follow @dana_voice, or leave your handle on the feedback form and she'll follow you back. Please. It's lonely over there."
+      ],
+      "note": ""
     }
   ],
   "flow": [
@@ -324,7 +336,7 @@
       "type": "slides",
       "title": "Test corner, your power options and next evening",
       "from": 14,
-      "to": 20
+      "to": 21
     }
   ],
   "sections": [],
