@@ -126,104 +126,6 @@
         "It's just an API, so it can live anywhere: a phone line, an avatar, a game, a robot, your desktop."
       ],
       "note": "Say this one in your own words."
-    },
-    {
-      "n": 10,
-      "kicker": "THE LAB",
-      "title": "dgeventhub.com/intro-voice-ai",
-      "bullets": [
-        "Open it in Chrome and paste your Deepgram key at the top.",
-        "No key yet? console.deepgram.com: free, with $200 in credit, no card needed.",
-        "Work through the tabs along the top. I'll explain each setting as we go."
-      ],
-      "note": ""
-    },
-    {
-      "n": 11,
-      "kicker": "1 · LISTEN",
-      "title": "Speech to text, live",
-      "bullets": [
-        "Press Start and talk.",
-        "Flux is built for conversation: it also says when it thinks you've finished talking, and how sure it is.",
-        "Nova-3 is built for transcription. Smart format writes numbers, dates and emails properly.",
-        "Keyterms help it spell names and jargon right."
-      ],
-      "note": ""
-    },
-    {
-      "n": 12,
-      "kicker": "2 · SPEAK",
-      "title": "Text to speech",
-      "bullets": [
-        "Type a line, pick a voice, press Speak.",
-        "Watch the time to first sound: on a call, that's how long the caller waits."
-      ],
-      "note": ""
-    },
-    {
-      "n": 13,
-      "kicker": "3 · UNDERSTAND",
-      "title": "What was said, and how it felt",
-      "bullets": [
-        "Edit the conversation and press Understand it.",
-        "You get a summary, what the caller wanted, the topics, and the mood line by line.",
-        "The mood comes from the words: change them and watch the ratings move."
-      ],
-      "note": ""
-    },
-    {
-      "n": 14,
-      "kicker": "4 · BUILD YOUR AGENT",
-      "title": "Pick a look, a voice and a brain",
-      "bullets": [
-        "Pick a look, or choose Something else and describe your own. Claude draws it in the same comic style.",
-        "Pick a voice and a brain (the LLM).",
-        "Think-Live is on: your agent says \"mhmm\", waits while you think, and shouts GRR! if you get frustrated."
-      ],
-      "note": ""
-    },
-    {
-      "n": 15,
-      "kicker": "THE INTERVIEW",
-      "title": "Your agent interviews you",
-      "bullets": [
-        "Press Start the interview. Your agent asks about itself, one question at a time.",
-        "Its name, personality and job fill in as you answer.",
-        "Press Write my prompt: your answers become its full prompt.",
-        "Press Talk to it to meet your agent. It also knows this whole lab, so ask it when you're stuck."
-      ],
-      "note": ""
-    },
-    {
-      "n": 16,
-      "kicker": "5 · TAKE IT HOME",
-      "title": "It's just code. Give it a home.",
-      "bullets": [
-        "Pop it out: a small window that floats on top of everything, tonight.",
-        "Chrome sidebar: our My Voice Agent extension, once Google approves it.",
-        "It runs on your own key, which stays in your browser."
-      ],
-      "note": ""
-    },
-    {
-      "n": 17,
-      "kicker": "WANT TO GO FURTHER?",
-      "title": "The Pipecat lane",
-      "bullets": [
-        "Pipecat is Deepgram's open-source framework for running a voice agent as your own Python program.",
-        "dgeventhub.com/bot-cat builds a bot.py for you to download and run."
-      ],
-      "note": ""
-    },
-    {
-      "n": 18,
-      "kicker": "THANK YOU",
-      "title": "Thank you for coming.",
-      "bullets": [
-        "Keep talking to your agent.",
-        "Tell me what you'd like to build next."
-      ],
-      "note": ""
     }
   ],
   "flow": [
@@ -234,13 +136,25 @@
       "to": 9
     },
     {
-      "type": "slides",
+      "type": "steps",
       "title": "The lab",
-      "from": 10,
-      "to": 18
+      "note": "Everything else happens in the lab. It explains each tab as you go, and your agent can answer questions about it."
     }
   ],
-  "sections": [],
+  "sections": [
+    {
+      "title": "Open the lab",
+      "summary": "One page in Chrome. Bring your own free Deepgram key.",
+      "steps": [
+        {
+          "id": "open-lab",
+          "title": "Open the lab",
+          "instruction": "Open https://dgeventhub.com/intro-voice-ai/ in Chrome and paste your Deepgram key at the top. No key yet? Get a free one at https://console.deepgram.com ($200 credit, no card needed).",
+          "check": "The lab is open and your key is in."
+        }
+      ]
+    }
+  ],
   "troubleshooting": [
     "No answer: check for an error under the Talk button, and that you allowed the microphone in the address bar.",
     "The agent hears itself: use headphones.",
