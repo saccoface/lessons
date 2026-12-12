@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "intro-to-voice-ai",
+  "title": "Intro to Voice AI",
+  "icon": "🎙️",
+  "owner": "Dana Sacco",
+  "summary": "What voice AI is, how it's different from other AI, and why it's the most creative way to build. Then try everything Deepgram does in a playground and build your own talking voice agent: it looks however you describe it, and you take it home to your desktop. Bring your own free Deepgram key.",
+  "detail": "A short talk on what voice AI is, how Deepgram started, and Deepgram's new LLMs, Think-Live and Think-Fast. Then a hands-on lab: hear speech become text live, make a voice speak, pull meaning out of a conversation, and build your own voice agent with its own look, personality, voice and brain. Your agent knows the whole lab, so you can ask it for help. At the end you learn that an agent is just an API that needs a home, and you take yours home to your desktop.",
+  "outcome": "Your own voice agent that you built, styled and talked to, running on your desktop.",
+  "artifact": "A talking desktop agent with your own look, voice and personality that you can keep using after the class.",
+  "audience": "Mixed technical and non-technical",
+  "type": "Workshop",
+  "difficulty": "easy",
+  "track": "community",
+  "minutes": 90,
+  "setupMinutes": 10,
+  "runner": null,
+  "prereqs": [
+    "A laptop with Chrome and a microphone (headphones help)",
+    "A free Deepgram API key from console.deepgram.com ($200 credit, no card needed)",
+    "Nothing to install"
+  ],
+  "links": {
+    "starterRepo": null,
+    "deck": null
+  },
+  "slides": [],
+  "flow": [
+    {
+      "type": "steps",
+      "title": "The lab",
+      "note": "Go tab by tab. Dana explains each setting as you go."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Try it",
+      "summary": "Open the lab at https://dgeventhub.com/intro-voice-ai/ and work through the tabs along the top.",
+      "steps": [
+        {
+          "id": "open",
+          "title": "Open the lab",
+          "instruction": "Open https://dgeventhub.com/intro-voice-ai/ in Chrome. Paste your Deepgram key in the box at the top.",
+          "check": "The key box says your key is ready."
+        },
+        {
+          "id": "listen",
+          "title": "1 · Listen",
+          "instruction": "Press Start and talk. Switch between Flux and Nova-3, move the end-of-turn slider, and add a keyterm.",
+          "check": "You've seen Flux say when it thinks you're done talking."
+        },
+        {
+          "id": "speak",
+          "title": "2 · Speak",
+          "instruction": "Type a line, pick a voice and play it. Watch the time to first sound.",
+          "check": "You've heard at least two voices."
+        },
+        {
+          "id": "understand",
+          "title": "3 · Understand",
+          "instruction": "Run the sample call, or paste your own, and read the summary, mood, topics and intents.",
+          "check": "You can say what the caller wanted."
+        },
+        {
+          "id": "build",
+          "title": "4 · Build your agent",
+          "instruction": "Pick a look or describe your own, give it a name and personality, pick a voice and a brain, press Make my agent, then Talk to it. Try the Think-Live switch.",
+          "check": "Your agent talks back and its face moves with its voice."
+        },
+        {
+          "id": "home",
+          "title": "5 · Take it home",
+          "instruction": "Pop your agent out into its own floating window, and save it.",
+          "check": "Your agent is on your desktop."
+        }
+      ]
+    }
+  ],
+  "troubleshooting": [
+    "No answer: check for an error under the Talk button, and that you allowed the microphone in the address bar.",
+    "The agent hears itself: use headphones.",
+    "Think-Fast refused: it's in early access, so pick another brain.",
+    "Stuck? Ask your agent. It knows the whole lab."
+  ]
+}
