@@ -58,14 +58,14 @@
         {
           "id": "understand",
           "title": "3 · Understand",
-          "instruction": "Run the sample call, or paste your own, and read the summary, mood, topics and intents.",
+          "instruction": "Edit the conversation and press Understand it. Read the summary, the mood line by line, the topics and intents. Change the words and watch the ratings move.",
           "check": "You can say what the caller wanted."
         },
         {
           "id": "build",
           "title": "4 · Build your agent",
-          "instruction": "Pick a look or describe your own, give it a name and personality, pick a voice and a brain, press Make my agent, then Talk to it. Try the Think-Live switch.",
-          "check": "Your agent talks back and its face moves with its voice."
+          "instruction": "Pick a look (or describe your own) and a voice, then press Start the interview. Your agent asks you about itself, and its name, personality and job fill in as you answer. Press Write my prompt to turn the interview into its full prompt, then Talk to it.",
+          "check": "Your agent talks back with its own prompt, and its face moves with its voice."
         },
         {
           "id": "home",
