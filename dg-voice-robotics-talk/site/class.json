@@ -7,13 +7,6 @@
   "cohosts": [
     "Revati Naik, Women in Robotics"
   ],
-  "series": {
-    "id": "cardboard-robot",
-    "title": "Physical AI Lab: Build a Robot Desk Assistant (4 evenings)",
-    "summary": "",
-    "part": 10,
-    "bonus": true
-  },
   "summary": "Women in Robotics x Deepgram: a talk on voice AI and robots, the Physical AI Lab that starts in January, Lala the demo robot, the advanced robots we want to build, and a candy robot challenge everyone votes on.",
   "detail": "About 40 minutes of slides with Revati Naik of Women in Robotics. It covers what Deepgram builds, how a voice agent listens, thinks and speaks, Pipecat joining Deepgram, Deepgram's new LLMs and context layer, why voice suits robots, how the Physical AI Lab robot is built and goes wireless, the rough plan for the lab nights and the robot art museum, a live demo with Lala, and the advanced builds: cup phone, Morse code duo, Pig Latin bot, What is this?, Don't Say a Bad Word, Read the code and more. Ends with the candy robot challenge vote.",
   "outcome": "Attendees understand how voice agents work, why voice suits robots, what they'd build in the Physical AI Lab, and which advanced robot they might team up on.",
