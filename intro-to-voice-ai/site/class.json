@@ -138,23 +138,10 @@
     {
       "type": "steps",
       "title": "The lab",
-      "note": "Everything else happens in the lab. It explains each tab as you go, and your agent can answer questions about it."
+      "note": "Open the lab in Chrome and paste your free Deepgram key at the top. No key yet? Get one at console.deepgram.com ($200 credit, no card needed). The lab explains each tab as you go, and your agent can answer questions about it."
     }
   ],
-  "sections": [
-    {
-      "title": "Open the lab",
-      "summary": "One page in Chrome. Bring your own free Deepgram key.",
-      "steps": [
-        {
-          "id": "open-lab",
-          "title": "Open the lab",
-          "instruction": "Open https://dgeventhub.com/intro-voice-ai/ in Chrome and paste your Deepgram key at the top. No key yet? Get a free one at https://console.deepgram.com ($200 credit, no card needed).",
-          "check": "The lab is open and your key is in."
-        }
-      ]
-    }
-  ],
+  "sections": [],
   "troubleshooting": [
     "No answer: check for an error under the Talk button, and that you allowed the microphone in the address bar.",
     "The agent hears itself: use headphones.",
