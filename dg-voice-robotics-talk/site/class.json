@@ -311,35 +311,42 @@
       "kicker": "ADVANCED BUILDS · 1 OF 2",
       "title": "Robots I want us to build",
       "bullets": [
-        "QUIET IN A LOUD ROOM · Cup phone robot: Talk into a cup and listen through it. A string runs to the robot’s cup, and its mustache mouth moves.",
-        "TWO ROBOTS · Morse code duo: One robot taps out Morse code and the other reads it aloud. People can join in.",
-        "PERSONALITY · Pig Latin bot: A robot that only speaks Pig Latin.",
-        "GAME · What is this?: The robot describes something familiar, like a teakettle, without naming it. You draw it, it goes on the wall, and people guess."
+        "TWO ROBOTS · Morse Code Telephone: Dot and Dash talk in Morse with light boards. Learn a little Morse and join their telephone game.",
+        "GAME · Benchmark the Humans: The robot benchmarks people the way we benchmark AI models.",
+        "QUIET IN A LOUD ROOM · Cup & String Phone: Talk into a cup on a string. The robot’s cup is on the other end, and its mustache mouth moves.",
+        "PERSONALITY · Pig Latin Speakers: A robot that only speaks Pig Latin. Try to keep up and answer back.",
+        "LANGUAGES · Language Tutors: Order a croissant from a robot waiter, learn three phrases, or let it translate between two people.",
+        "PIPECAT VISION · Robots That See: A snooty art critic, a gallery tour guide, or “What am I holding?”"
       ],
-      "note": "(~2.5 min) Now some ideas for the more advanced projects. Because there will be a lot of people talking in the gallery, background noise will get in the way, and these robots are interactive: you walk up and talk to them. So some of these keep the conversation between you and the robot. The cup phone robot: you talk into a cup and listen through a cup, and it isn’t an issue for anyone around you. The Morse code duo: one robot taps Morse code and the other reads it aloud. A Pig Latin bot. And What is this?, a game from my arcade: the robot has a long list of everyday things, like a teakettle, and describes what to draw without giving it away. You draw it, it goes up on the wall, and people try to guess what it is."
+      "note": ""
     },
     {
       "n": 28,
       "kicker": "ADVANCED BUILDS · 2 OF 2",
       "title": "More ideas, if you want to take one on",
       "bullets": [
-        "QUIET IN A LOUD ROOM · The robot calls you: A phone rings, you pick up the handset, and the robot talks to you.",
-        "BIG · Giant blinking eyes: A robot with huge eyes that blink.",
+        "ROAMS THE ROOM · Paparazzi Bot: A camera face on a pole that rolls around, asks “Can I take your picture?” and directs the shot.",
+        "GAME · Drawing Robot: It describes something one shape at a time without naming it. You draw it, and people guess.",
+        "PERSONALITY · Fortune Teller: It reads your future from how you answer three odd questions.",
+        "PERSONALITY · Robot Job Interview: It interviews you for a job as a robot.",
         "FOR ROBOTICS FOLKS · A musical instrument: A robot that plays an instrument, if you know robotics well enough to try.",
         "MAYBE · The big arm: We might be able to use the large robot arm in the cafe."
       ],
-      "note": "(~2.5 min) More ideas. Don’t Say a Bad Word shows off speech-to-text: a box with a hand that holds a microphone, and whatever you say shows up on the screen. If you say anything offensive, even “poop” or “darn,” a big red alarm goes off, the hand puts down the mic, and you owe a dollar to the jar. It’s a robot version of the swear jar, so a second hand could hold the jar. A robot that calls you: pick up the phone and it talks to you, which also works in a loud room. Giant blinking eyes. If anyone knows robotics well enough, a robot that plays a musical instrument. And we might be able to use the big robot arm in the cafe; I’ll show you a picture. If you want to build one of these in a group of two or three, come find me and I’ll help design it."
+      "note": ""
     },
     {
       "n": 29,
-      "kicker": "ADVANCED BUILD · HELPS DEEPGRAM",
-      "title": "Read the code",
+      "kicker": "ADVANCED BUILD · BENCHMARK THE HUMANS",
+      "title": "We benchmark AI models. This robot benchmarks you.",
       "bullets": [
-        "1 · READ · Your agent code: The robot shows a code like 7B-4Q9 and you read it out loud.",
-        "2 · SCORE · Beat the robot: Your words show up live and it scores you: “7 of 8 right.” Hard ones mix B, D, P, V and 5, 9.",
-        "3 · WHY · Real voices, real noise: Codes are hard for speech models. A loud gallery full of different voices is a realistic test."
+        "1 · CodeBench: Read tricky codes like 7B-4Q9 off a screen.",
+        "2 · TwistEval: One tongue twister, as fast as you can.",
+        "3 · UMMLU: Talk for 25 seconds without a single um.",
+        "4 · Time to First Token: Questions that get deep fast. Timed to your first word.",
+        "5 · SpellBench: Spell a tricky word out loud, letter by letter.",
+        "THE PRIZE · Your model card: Your scores on a card with a QR code, and a spot on the Top Human Models board."
       ],
-      "note": "(~1.5 min) One more idea: a robot where you read a code out loud, like a secret agent code or the robot’s serial number. Your words show up live on the screen and it scores you. Letters and numbers like B, D, P, V, 5 and 9 are some of the hardest things for speech models, because there’s no context to help. A loud gallery with lots of different voices is a realistic test, so with people’s permission, this could help Deepgram measure and improve how well we handle codes."
+      "note": ""
     },
     {
       "n": 30,
