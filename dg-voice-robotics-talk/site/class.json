@@ -348,14 +348,15 @@
     {
       "n": 30,
       "kicker": "CANDY ROBOT CHALLENGE",
-      "title": "Who made the best candy robot?",
+      "title": "Vote for your favorite candy robot!",
       "bullets": [
-        "1 · TABLE · Put it on the robot table: Bring your candy robot up and set it on the table.",
-        "2 · TOP 5 · We pick five: We’ll choose the top five and give each one a number.",
-        "3 · VOTE · Vote on your phone: Sign in at dgeventhub.com , open tonight’s live class, and vote for your favorite.",
-        "THE PRIZE · Swag + dinner pick: Deepgram swag, and you pick the food we cater at the next event you come to."
+        "1 · SNAP · Take a picture: Snap a photo of your candy robot before you eat it.",
+        "2 · UPLOAD · Scan and upload: Scan the QR, type your name, add your photo, tap My robot is done!",
+        "3 · VOTE NOW · Everyone votes: No robot? Scan the QR anyway and vote for your favorite.",
+        "THE PRIZE · Swag + dinner pick: Deepgram swag, and you pick the food at your next event.",
+        "QR code: dgeventhub.com/lessons/dg-voice-robotics-talk"
       ],
-      "note": "(~1.5 min) Everyone, come put your candy robot on this table. We’ll decide who the top five are and number them. Then go to dgeventhub.com on your phone, open tonight’s live class once you’re signed in, and vote for the best candy robot. The winner gets some Deepgram swag, and you get to pick the food we cater at the next event you attend."
+      "note": "(~1.5 min) Like I said earlier: take a picture of your candy robot and upload it with the QR code. Type your name, add the photo and tap “My robot is done.” And everybody else, even if you didn’t make one, scan this QR code right now on your phone and vote for your favorite candy robot. Vote now! The winner gets Deepgram swag, and you get to pick the food we cater at the next event you come to."
     },
     {
       "n": 31,
