@@ -398,33 +398,39 @@
   "flow": [
     {
       "type": "slides",
-      "title": "Welcome: Wi-Fi, check-in and your candy robot",
+      "title": "Welcome: room screen, thank-yous and about me",
       "from": 1,
-      "to": 3
+      "to": 4
     },
     {
       "type": "slides",
-      "title": "Deepgram, Pipecat and voice AI",
-      "from": 4,
-      "to": 14
+      "title": "Deepgram, Pipecat and why voice suits robots",
+      "from": 5,
+      "to": 13
     },
     {
       "type": "slides",
       "title": "The Physical AI Lab",
-      "from": 15,
+      "from": 14,
       "to": 22
     },
     {
       "type": "slides",
-      "title": "Women in Robotics, helpers, Lala and the advanced builds",
+      "title": "Advanced builds and the robot art show",
       "from": 23,
-      "to": 30
+      "to": 28
     },
     {
       "type": "slides",
-      "title": "Candy robot challenge",
-      "from": 31,
-      "to": 32
+      "title": "See it, hands on, and helpers",
+      "from": 29,
+      "to": 31
+    },
+    {
+      "type": "slides",
+      "title": "Candy robot challenge and one last thing",
+      "from": 32,
+      "to": 33
     }
   ],
   "sections": [],
