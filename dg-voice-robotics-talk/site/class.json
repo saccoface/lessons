@@ -29,6 +29,18 @@
   "slides": [
     {
       "n": 1,
+      "kicker": "WI-FI, CHECK-IN AND THE CANDY ROBOT CHALLENGE",
+      "title": "Get on the Wi-Fi, check in, and start your candy robot",
+      "bullets": [
+        "Wi-Fi: Deepgram Guest. The password is on the room screen.",
+        "Here late? Scan the check-in QR code.",
+        "Build Your First Robot starts Tuesday, January 12: scan the second QR code to sign up.",
+        "Candy robot challenge: build a robot out of candy with the glue gun. Any robot you want. We vote at the end."
+      ],
+      "note": "Leave this up while people arrive. The room screen on the other display shows the Wi-Fi password, both QR codes and the glue gun building candy robots the whole night."
+    },
+    {
+      "n": 2,
       "kicker": "WOMEN IN ROBOTICS × DEEPGRAM",
       "title": "Robots that talk back",
       "bullets": [
@@ -39,7 +51,7 @@
       "note": "(~1 min) Welcome, and thank you for coming. Thank you to Revati and Women in Robotics for co-hosting tonight. I’ll cover what Deepgram does, why voice matters for robotics right now, and then the robot lab we’re starting in January."
     },
     {
-      "n": 2,
+      "n": 3,
       "kicker": "WHO’S HERE",
       "title": "Thank you for being here tonight.",
       "bullets": [
@@ -52,26 +64,16 @@
       "note": "(~1 min) Before we start, thank you to Revati Naik, San Francisco Chapter Lead for Women in Robotics, for co-hosting tonight. Thank you, Ronak, for coming out. And thank you to everyone here for showing up."
     },
     {
-      "n": 3,
-      "kicker": "WI-FI, CHECK-IN AND THE CANDY ROBOT CHALLENGE",
-      "title": "Get on the Wi-Fi, check in, and start your candy robot",
-      "bullets": [
-        "Wi-Fi: Deepgram Guest. The password is on the room screen.",
-        "Here late? Scan the check-in QR code.",
-        "Build Your First Robot starts Tuesday, January 12: scan the second QR code to sign up.",
-        "Candy robot challenge: build a robot out of candy with the glue gun. Any robot you want. We vote at the end."
-      ],
-      "note": "Leave this up while people arrive. The room screen on the other display shows the Wi-Fi password, both QR codes and the glue gun building candy robots the whole night."
-    },
-    {
       "n": 4,
       "kicker": "ABOUT ME",
-      "title": "I run developer events at Deepgram.",
+      "title": "I’m Dana, Senior AI Community Engineer at Deepgram.",
       "bullets": [
-        "TUESDAYS · Labs: Hands-on builds, like the robot lab I’ll cover later",
-        "WEDNESDAYS · Partner events: Events with partner companies at 505 Howard"
+        "WHAT I DO · DevRel events: I run the developer events here in this space.",
+        "HOW I DO IT · Interactive and fun: I make every event as hands-on and fun as I can, so people keep coming back.",
+        "TONIGHT · Deepgram + robots: A bit about Deepgram and my upcoming robot lab.",
+        "HELP WANTED · I’d love a small group to help at the robot lab for a night or two. Revati’s off on vacation and I’m not an expert on everything. You still build your own robot! Talk to me after, or find my contact on dgeventhub.com."
       ],
-      "note": "(~1 min) I’m Dana, Senior AI Community Engineer at Deepgram. I run our developer events here at 505 Howard. Tuesdays are usually labs, hands-on builds like the robot lab I’ll talk about later. Wednesdays are usually events with our partners."
+      "note": "(~1.5 min) I’m Dana, Senior AI Community Engineer here at Deepgram. That’s a long way of saying I’m a DevRel who runs the events in this space. I’m a creative at heart, and I make my events as interactive and fun as possible so people keep coming back. Tonight I’m going to talk a little about Deepgram and my upcoming robotics lab. I’m hoping to find a small group of you who’d be up for signing up for a day or two to help me out at the lab, because Revati’s heading off on vacation. I’m not an expert on everything, and these classes can get overwhelming to run by myself. You can still make your own robot. In fact, we’re going to go over some of the more advanced builds we’re planning. If you’re interested, please talk to me: I have time after this for networking, and my email and contact are on dgeventhub.com. You’d be amazing. Thank you."
     },
     {
       "n": 5,
@@ -129,13 +131,13 @@
     {
       "n": 10,
       "kicker": "WHY NOW",
-      "title": "Three changes make voice-driven robots practical",
+      "title": "Three things changed that make voice-driven robots practical",
       "bullets": [
-        "01 · Voice is natural: Talking is how we already communicate, and it’s now fast enough to feel like a real conversation",
+        "01 · Voice AI got fast: Real-time speech models hear you, know when you’re done talking and answer in under a second",
         "02 · LLMs use tools: Function calling turns a spoken request into a real action",
         "03 · Hardware is cheap: A Bluetooth microcontroller costs about $7 and servos cost a few dollars"
       ],
-      "note": "(~2 min) Three things changed. Voice is the natural way we already talk, and now it’s fast enough, with turn detection and interruptions, to feel like a real conversation. Language models can call functions, which connects what you say to a physical action. And hardware is cheap: the microcontroller in the lab robot costs about seven dollars with Bluetooth built in, and servos are a few dollars each."
+      "note": "(~2 min) Three things changed. First, voice AI got fast. Real-time speech models can hear you, tell when you’ve finished talking, handle interruptions and answer in under a second, so talking to a machine finally feels like a conversation instead of a walkie-talkie. Second, language models can call functions, which connects what you say to a physical action. And third, hardware is cheap: the microcontroller in the lab robot costs about seven dollars with Bluetooth built in, and servos are a few dollars each."
     },
     {
       "n": 11,
