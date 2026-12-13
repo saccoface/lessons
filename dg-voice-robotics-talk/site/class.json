@@ -274,15 +274,6 @@
     },
     {
       "n": 24,
-      "kicker": "LOOK AROUND THE ROOM",
-      "title": "Robotics is still a male-dominated industry. Tonight, this room isn’t.",
-      "bullets": [
-        "Thank you for showing up for Women in Robotics."
-      ],
-      "note": "(~1 min) A big reason I’m so happy you came tonight is how many people here are interested in Women in Robotics. There are so many women in this audience, and no offense to the men here, but that’s rare. Robotics is a male-dominated industry, so this is great to see."
-    },
-    {
-      "n": 25,
       "kicker": "I’M LOOKING FOR HELPERS",
       "title": "I’d like a small team of 2 to 5 people to help others build",
       "bullets": [
@@ -293,7 +284,7 @@
       "note": "(~1.5 min) I’m looking for a core group of people, maybe two to five, who can commit to a couple of nights as part of my team. You don’t have to come to every night or every office hours. We help other people build, and you can still build your own thing. Ideally you’re a bit more experienced: maybe you’ve done robotics or animatronics before, or you’re building one of the more advanced robots. After the first couple of weeks I’ll be running this on my own, and there are going to be a lot of questions and a lot of people getting stuck, so it can’t all be me. If you’re interested, come talk to me right after this and we’ll set up the schedule. I would love that so much."
     },
     {
-      "n": 26,
+      "n": 25,
       "kicker": "LIVE DEMO",
       "title": "Meet Lala.",
       "bullets": [
@@ -305,7 +296,7 @@
       "note": "(~4 min) This is my creation. This is Lala. She’s made from stuff around my house. She isn’t the most beautiful, but she is creative. She can see: Lala, what do you see right now? She can cross her eyes, she can move her neck, and inside she’s a full voice agent with functions and tool calling."
     },
     {
-      "n": 27,
+      "n": 26,
       "kicker": "AI AND ART",
       "title": "AI and art don’t have to be at odds",
       "bullets": [
@@ -316,7 +307,7 @@
       "note": "(~2 min) Even with everything I added to her, Lala is just an AI agent living in a box. If a cardboard box talked to us, it would be a plain voice assistant, not that interesting. If you saw a furry box that didn’t do anything, it would be a craft project. But when we put AI-powered voice together with something creative, it turns into a little creature that comes to life and makes people smile. So AI and art don’t have to be at odds. That’s why I love voice AI: it adds to someone’s creative work. If you add AI voices to a video game, which is someone’s artistic creation, players don’t just read text on the screen anymore. It does that well, and it does that well here."
     },
     {
-      "n": 28,
+      "n": 27,
       "kicker": "ADVANCED BUILDS · 1 OF 2",
       "title": "Robots I want us to build",
       "bullets": [
@@ -328,7 +319,7 @@
       "note": "(~2.5 min) Now some ideas for the more advanced projects. Because there will be a lot of people talking in the gallery, background noise will get in the way, and these robots are interactive: you walk up and talk to them. So some of these keep the conversation between you and the robot. The cup phone robot: you talk into a cup and listen through a cup, and it isn’t an issue for anyone around you. The Morse code duo: one robot taps Morse code and the other reads it aloud. A Pig Latin bot. And What is this?, a game from my arcade: the robot has a long list of everyday things, like a teakettle, and describes what to draw without giving it away. You draw it, it goes up on the wall, and people try to guess what it is."
     },
     {
-      "n": 29,
+      "n": 28,
       "kicker": "ADVANCED BUILDS · 2 OF 2",
       "title": "More ideas, if you want to take one on",
       "bullets": [
@@ -341,7 +332,7 @@
       "note": "(~2.5 min) More ideas. Don’t Say a Bad Word shows off speech-to-text: a box with a hand that holds a microphone, and whatever you say shows up on the screen. If you say anything offensive, even “poop” or “darn,” a big red alarm goes off, the hand puts down the mic, and you owe a dollar to the jar. It’s a robot version of the swear jar, so a second hand could hold the jar. A robot that calls you: pick up the phone and it talks to you, which also works in a loud room. Giant blinking eyes. If anyone knows robotics well enough, a robot that plays a musical instrument. And we might be able to use the big robot arm in the cafe; I’ll show you a picture. If you want to build one of these in a group of two or three, come find me and I’ll help design it."
     },
     {
-      "n": 30,
+      "n": 29,
       "kicker": "ADVANCED BUILD · SPEECH-TO-TEXT",
       "title": "Don’t Say a Bad Word",
       "bullets": [
@@ -353,7 +344,7 @@
       "note": "(~2 min) Don’t Say a Bad Word should be really startling. You talk into the mic, and what you say turns into text on the screen with speech-to-text. The robot asks you a question on the screen, you answer it out loud, it asks another question, and so on. The bad word is a secret and doesn’t have to be a real bad word. It could be “dirt,” or “low,” or even “hi.” One of the bad words is “ElevenLabs,” and the robot’s questions try to get you to say it. Based on its questions, at some point you’ll probably say its word. Then a jack-in-the-box springs out, a big red alarm goes off with a loud noise, and something pushes the money jar out and asks you for a dollar."
     },
     {
-      "n": 31,
+      "n": 30,
       "kicker": "ADVANCED BUILD · HELPS DEEPGRAM",
       "title": "Read the code",
       "bullets": [
@@ -364,7 +355,7 @@
       "note": "(~1.5 min) One more idea: a robot where you read a code out loud, like a secret agent code or the robot’s serial number. Your words show up live on the screen and it scores you. Letters and numbers like B, D, P, V, 5 and 9 are some of the hardest things for speech models, because there’s no context to help. A loud gallery with lots of different voices is a realistic test, so with people’s permission, this could help Deepgram measure and improve how well we handle codes."
     },
     {
-      "n": 32,
+      "n": 31,
       "kicker": "MAYBE",
       "title": "The big robot arm in our cafe",
       "bullets": [
@@ -373,7 +364,7 @@
       "note": "(~1 min) This is the big arm that’s in the cafe right now. We might have the ability to use it, so we could do something with that too. If you have an idea, come talk to me."
     },
     {
-      "n": 33,
+      "n": 32,
       "kicker": "CANDY ROBOT CHALLENGE",
       "title": "Who made the best candy robot?",
       "bullets": [
@@ -385,7 +376,7 @@
       "note": "(~1.5 min) Everyone, come put your candy robot on this table. We’ll decide who the top five are and number them. Then go to dgeventhub.com on your phone, open tonight’s live class once you’re signed in, and vote for the best candy robot. The winner gets some Deepgram swag, and you get to pick the food we cater at the next event you attend."
     },
     {
-      "n": 34,
+      "n": 33,
       "kicker": "ONE LAST THING",
       "title": "Had a good time? Two ways to say thanks",
       "bullets": [
@@ -419,13 +410,13 @@
       "type": "slides",
       "title": "Women in Robotics, helpers, Lala and the advanced builds",
       "from": 23,
-      "to": 32
+      "to": 31
     },
     {
       "type": "slides",
       "title": "Candy robot challenge",
-      "from": 33,
-      "to": 34
+      "from": 32,
+      "to": 33
     }
   ],
   "sections": [],
