@@ -300,20 +300,6 @@
     },
     {
       "n": 25,
-      "kicker": "ADVANCED BUILD · BENCHMARK THE HUMANS",
-      "title": "We benchmark AI models. This robot benchmarks you.",
-      "bullets": [
-        "1 · CodeBench: Read tricky codes like 7B-4Q9 off a screen.",
-        "2 · TwistEval: One tongue twister, as fast as you can.",
-        "3 · UMMLU: Talk for 25 seconds without a single um.",
-        "4 · Time to First Token: Questions that get deep fast. Timed to your first word.",
-        "5 · SpellBench: Spell a tricky word out loud, letter by letter.",
-        "THE PRIZE · Your model card: Your scores on a card with a QR code, and a spot on the Top Human Models board."
-      ],
-      "note": ""
-    },
-    {
-      "n": 26,
       "kicker": "MAYBE",
       "title": "The big robot arm in our cafe",
       "bullets": [
@@ -322,7 +308,7 @@
       "note": "(~1 min) This is the big arm that’s in the cafe right now. We might have the ability to use it, so we could do something with that too. If you have an idea, come talk to me."
     },
     {
-      "n": 27,
+      "n": 26,
       "kicker": "THE LAST NIGHT",
       "title": "It ends with a robot art show.",
       "bullets": [
@@ -331,7 +317,7 @@
       "note": "(~1 min) And all of this builds up to the last night: a robot art show. We set up every robot like an exhibit at a gallery, open to the public, so people can come through and talk to what we made. The plan is to leave it up Friday through Sunday, so if you don’t mind leaving your robot here for a few days, people can come see it."
     },
     {
-      "n": 28,
+      "n": 27,
       "kicker": "AFTER JANUARY",
       "title": "This is the first lab in an ongoing series.",
       "bullets": [
@@ -340,19 +326,7 @@
       "note": "(~1 min) The January lab is four weeks, but it’s meant to be the first of many. The plan is to keep running physical AI labs throughout the year, with a new robot each time, so people can keep building on what they’ve learned."
     },
     {
-      "n": 29,
-      "kicker": "A POSSIBLE NEXT LAB: ROBOTS THAT SEE",
-      "title": "With a camera, the voice agent can describe what’s in front of it",
-      "bullets": [
-        "ACCESSIBILITY: Help blind and low-vision people read menus and signs, and describe their surroundings",
-        "FINDING THINGS: Remember where objects were last seen, like keys",
-        "READING HELP: Read a book page aloud with a child",
-        "FRONT DESK: Greet visitors and give directions"
-      ],
-      "note": "(~2 min) One idea for the next lab is a robot with a camera, so the voice agent can identify and describe its surroundings. The use case I care about most is accessibility: helping blind and low-vision people read menus and signs and understand what’s around them, entirely by voice. Other use cases: remembering where objects were last seen, reading along with a child, or greeting visitors at a front desk. Privacy would be part of the design from the start."
-    },
-    {
-      "n": 30,
+      "n": 28,
       "kicker": "SHOW OF HANDS",
       "title": "Who’s planning to come to Build Your First Robot?",
       "bullets": [
@@ -361,7 +335,7 @@
       "note": "(~30 sec) Can I get a show of hands of people who are planning on coming to Build Your First Robot, or who are going to try to make it? Just so I can get a feel."
     },
     {
-      "n": 31,
+      "n": 29,
       "kicker": "I’M LOOKING FOR HELPERS",
       "title": "I’d like a small team of 2 to 5 people to help others build",
       "bullets": [
@@ -372,7 +346,7 @@
       "note": "(~1.5 min) I’m looking for a core group of people, maybe two to five, who can commit to a couple of nights as part of my team. You don’t have to come to every night or every office hours. We help other people build, and you can still build your own thing. Ideally you’re a bit more experienced: maybe you’ve done robotics or animatronics before, or you’re building one of the more advanced robots. After the first couple of weeks I’ll be running this on my own, and there are going to be a lot of questions and a lot of people getting stuck, so it can’t all be me. If you’re interested, come talk to me right after this and we’ll set up the schedule. I would love that so much."
     },
     {
-      "n": 32,
+      "n": 30,
       "kicker": "CANDY ROBOT CHALLENGE",
       "title": "Who made the best candy robot?",
       "bullets": [
@@ -384,7 +358,7 @@
       "note": "(~1.5 min) Everyone, come put your candy robot on this table. We’ll decide who the top five are and number them. Then go to dgeventhub.com on your phone, open tonight’s live class once you’re signed in, and vote for the best candy robot. The winner gets some Deepgram swag, and you get to pick the food we cater at the next event you attend."
     },
     {
-      "n": 33,
+      "n": 31,
       "kicker": "ONE LAST THING",
       "title": "Had a good time? Two ways to say thanks",
       "bullets": [
@@ -418,19 +392,19 @@
       "type": "slides",
       "title": "Advanced builds and the robot art show",
       "from": 23,
-      "to": 28
+      "to": 27
     },
     {
       "type": "slides",
-      "title": "See it, hands on, and helpers",
-      "from": 29,
-      "to": 31
+      "title": "Show of hands and helpers",
+      "from": 28,
+      "to": 29
     },
     {
       "type": "slides",
       "title": "Candy robot challenge and one last thing",
-      "from": 32,
-      "to": 33
+      "from": 30,
+      "to": 31
     }
   ],
   "sections": [],
