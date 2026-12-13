@@ -323,7 +323,6 @@
       "kicker": "ADVANCED BUILDS · 2 OF 2",
       "title": "More ideas, if you want to take one on",
       "bullets": [
-        "SPEECH-TO-TEXT · Don’t Say a Bad Word: Answer its questions out loud. Say its secret word and a jack-in-the-box springs out. More on the next slide.",
         "QUIET IN A LOUD ROOM · The robot calls you: A phone rings, you pick up the handset, and the robot talks to you.",
         "BIG · Giant blinking eyes: A robot with huge eyes that blink.",
         "FOR ROBOTICS FOLKS · A musical instrument: A robot that plays an instrument, if you know robotics well enough to try.",
@@ -333,18 +332,6 @@
     },
     {
       "n": 29,
-      "kicker": "ADVANCED BUILD · SPEECH-TO-TEXT",
-      "title": "Don’t Say a Bad Word",
-      "bullets": [
-        "1 · TALK · Speak into the mic: A robot hand holds the mic. Everything you say shows up on the screen as text.",
-        "2 · ANSWER · It asks you questions: The robot asks on screen and you answer out loud, back and forth.",
-        "3 · THE TRAP · A secret bad word: Its questions steer you toward its word. It could be “dirt,” “hi” or even “ElevenLabs.”",
-        "4 · BAD WORD! · It goes off: A jack-in-the-box springs out, a red alarm blares, and the money jar slides out: $1, please."
-      ],
-      "note": "(~2 min) Don’t Say a Bad Word should be really startling. You talk into the mic, and what you say turns into text on the screen with speech-to-text. The robot asks you a question on the screen, you answer it out loud, it asks another question, and so on. The bad word is a secret and doesn’t have to be a real bad word. It could be “dirt,” or “low,” or even “hi.” One of the bad words is “ElevenLabs,” and the robot’s questions try to get you to say it. Based on its questions, at some point you’ll probably say its word. Then a jack-in-the-box springs out, a big red alarm goes off with a loud noise, and something pushes the money jar out and asks you for a dollar."
-    },
-    {
-      "n": 30,
       "kicker": "ADVANCED BUILD · HELPS DEEPGRAM",
       "title": "Read the code",
       "bullets": [
@@ -355,7 +342,7 @@
       "note": "(~1.5 min) One more idea: a robot where you read a code out loud, like a secret agent code or the robot’s serial number. Your words show up live on the screen and it scores you. Letters and numbers like B, D, P, V, 5 and 9 are some of the hardest things for speech models, because there’s no context to help. A loud gallery with lots of different voices is a realistic test, so with people’s permission, this could help Deepgram measure and improve how well we handle codes."
     },
     {
-      "n": 31,
+      "n": 30,
       "kicker": "MAYBE",
       "title": "The big robot arm in our cafe",
       "bullets": [
@@ -364,7 +351,7 @@
       "note": "(~1 min) This is the big arm that’s in the cafe right now. We might have the ability to use it, so we could do something with that too. If you have an idea, come talk to me."
     },
     {
-      "n": 32,
+      "n": 31,
       "kicker": "CANDY ROBOT CHALLENGE",
       "title": "Who made the best candy robot?",
       "bullets": [
@@ -376,7 +363,7 @@
       "note": "(~1.5 min) Everyone, come put your candy robot on this table. We’ll decide who the top five are and number them. Then go to dgeventhub.com on your phone, open tonight’s live class once you’re signed in, and vote for the best candy robot. The winner gets some Deepgram swag, and you get to pick the food we cater at the next event you attend."
     },
     {
-      "n": 33,
+      "n": 32,
       "kicker": "ONE LAST THING",
       "title": "Had a good time? Two ways to say thanks",
       "bullets": [
@@ -410,13 +397,13 @@
       "type": "slides",
       "title": "Women in Robotics, helpers, Lala and the advanced builds",
       "from": 23,
-      "to": 31
+      "to": 30
     },
     {
       "type": "slides",
       "title": "Candy robot challenge",
-      "from": 32,
-      "to": 33
+      "from": 31,
+      "to": 32
     }
   ],
   "sections": [],
