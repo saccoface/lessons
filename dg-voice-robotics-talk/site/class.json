@@ -418,39 +418,45 @@
   "flow": [
     {
       "type": "slides",
-      "title": "Welcome: room screen, candy robot example, thank-yous and about me",
+      "title": "Welcome, who's here, tonight's plan and Revati",
       "from": 1,
-      "to": 5
+      "to": 4
+    },
+    {
+      "type": "slides",
+      "title": "After Revati: room screen, candy robot example, my part and about me",
+      "from": 5,
+      "to": 8
     },
     {
       "type": "slides",
       "title": "Deepgram, Pipecat and why voice suits robots",
-      "from": 6,
-      "to": 14
+      "from": 9,
+      "to": 17
     },
     {
       "type": "slides",
       "title": "The Physical AI Lab",
-      "from": 15,
-      "to": 23
+      "from": 18,
+      "to": 26
     },
     {
       "type": "slides",
       "title": "Advanced builds and the robot art show",
-      "from": 24,
-      "to": 28
+      "from": 27,
+      "to": 31
     },
     {
       "type": "slides",
       "title": "Show of hands and helpers",
-      "from": 29,
-      "to": 30
+      "from": 32,
+      "to": 33
     },
     {
       "type": "slides",
       "title": "Candy robot challenge and one last thing",
-      "from": 31,
-      "to": 32
+      "from": 34,
+      "to": 35
     }
   ],
   "sections": [],
