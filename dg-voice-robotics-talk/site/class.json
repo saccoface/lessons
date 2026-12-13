@@ -361,15 +361,13 @@
     {
       "n": 31,
       "kicker": "ONE LAST THING",
-      "title": "Had a good time? Two ways to say thanks",
+      "title": "Thank you all so much for coming!",
       "bullets": [
-        "1 · FEEDBACK · Scan for the form: QR code to dgeventhub.com/feedback?lesson=dg-voice-robotics-talk. Two minutes, tops.",
-        "2. Post about tonight on LinkedIn or X. Had fun? Post it. Excited to build more? Post it. Had a bad time? Post that too. Tag tonight’s hosts and @DeepgramAI.",
-        "Dana has 1 follower on X. Follow @dana_voice, or leave your handle on the feedback form and she’ll follow you back.",
-        "CANDY ROBOT CONTEST · Winner announced in 5 minutes!",
-        "GROUP PHOTO · Everyone stand up! Dana climbs up on a stool and snaps it."
+        "This has been such a special night.",
+        "Group picture time, if you don’t mind! Then we’ll announce the candy robot winner.",
+        "Feedback form QR code: dgeventhub.com/feedback?lesson=dg-voice-robotics-talk. Two minutes, tops."
       ],
-      "note": "Scan the QR code for the feedback form, it takes two minutes. We’re announcing the candy robot contest winner in five minutes. And before you go, can we take a group picture together? Everybody stand up, I’ll climb up on a little stool and snap it."
+      "note": "Hey, we’re going to take a group picture if you guys don’t mind, and then we’ll announce the winner of the candy contest. Thank you all so much for coming. This has been such a special night. (Start Mr. Roboto from the music bar at the bottom.)"
     }
   ],
   "flow": [
