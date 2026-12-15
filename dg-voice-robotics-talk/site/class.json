@@ -457,50 +457,14 @@
   "flow": [
     {
       "type": "slides",
-      "title": "Welcome, who's here, tonight's plan and Revati",
+      "title": "Welcome, thank you and tonight's plan",
       "from": 1,
-      "to": 4
+      "to": 3
     },
     {
       "type": "slides",
-      "title": "About me, Deepgram, Pipecat and why voice suits robots",
-      "from": 5,
-      "to": 12
-    },
-    {
-      "type": "slides",
-      "title": "What you told us you want to build",
-      "from": 13,
-      "to": 18
-    },
-    {
-      "type": "slides",
-      "title": "Why I love voice AI",
-      "from": 19,
-      "to": 20
-    },
-    {
-      "type": "slides",
-      "title": "The Physical AI Lab",
-      "from": 21,
-      "to": 28
-    },
-    {
-      "type": "slides",
-      "title": "Advanced builds and the robot art show",
-      "from": 29,
-      "to": 33
-    },
-    {
-      "type": "slides",
-      "title": "Show of hands and helpers",
-      "from": 34,
-      "to": 35
-    },
-    {
-      "type": "slides",
-      "title": "Before you go, and thank you",
-      "from": 36,
+      "title": "Women in Robotics x Deepgram: the talk",
+      "from": 4,
       "to": 37
     }
   ],
