@@ -7,10 +7,10 @@
   "cohosts": [
     "Revati Naik, Women in Robotics"
   ],
-  "summary": "Women in Robotics x Deepgram: a talk on voice AI and robots, the Physical AI Lab that starts in January, Lala the demo robot, the advanced robots we want to build, and a candy robot challenge everyone votes on.",
-  "detail": "About 40 minutes of slides with Revati Naik of Women in Robotics. It covers what Deepgram builds, how a voice agent listens, thinks and speaks, Deepgram's two new LLMs, Pipecat joining Deepgram, why voice suits robots, why voice AI adds to creativity instead of replacing it, a live demo of Lala at the start, a candy robot build break, the Physical AI Lab starting Jan 12, how the lab robot is built and goes wireless, the advanced builds, the big robot arm, and the robot art show on the last night. Ends with the candy robot vote.",
+  "summary": "Women in Robotics x Deepgram: a talk on voice AI and robots, the Physical AI Lab that starts in January, the advanced robots we want to build, and Lala the demo robot at the booth.",
+  "detail": "About 35 minutes of slides with Revati Naik of Women in Robotics. It covers what Deepgram builds, how a voice agent listens, thinks and speaks, Deepgram's two new LLMs, Pipecat joining Deepgram, why voice suits robots, function calling, why voice AI adds to creativity instead of replacing it, the Physical AI Lab starting Jan 12, how the lab robot is built and goes wireless, the advanced builds, the big robot arm, and the robot art show on the last night. Lala is at a demo booth for everyone to try after the talk.",
   "outcome": "Attendees understand how voice agents work, why voice suits robots, what they'd build in the Physical AI Lab, and which advanced robot they might team up on.",
-  "artifact": "A candy robot, a free Deepgram key, and a reason to sign up for Build Your First Robot.",
+  "artifact": "A free Deepgram key, a chat with Lala at the demo booth, and a reason to sign up for Build Your First Robot.",
   "audience": "Mixed technical and non-technical",
   "type": "Conference demo",
   "difficulty": "easy",
@@ -20,7 +20,7 @@
   "runner": null,
   "prereqs": [
     "Nothing for attendees. They only need their phone.",
-    "For the demo: Lala set up next to the presenter, with the camera skill on."
+    "For the demo booth: Lala set up at her booth, with the camera skill on."
   ],
   "links": {
     "starterRepo": null,
@@ -57,11 +57,11 @@
         "FIRST · Women in Robotics: We hear from Revati and Women in Robotics.",
         "THEN · A bit about Deepgram: What we build and why voice matters for robots.",
         "JAN 12 · The 5-week robot lab: Build Your First Robot. I really hope some of you join!",
-        "MEET · The prototype: Say hi to the robot I’ve been building.",
-        "BUILD · Candy robots: Make your own, take pictures, and vote on a winner.",
+        "DEMO BOOTH · Meet Lala: Talk to the robot I’ve been building, right after the talk.",
+        "NETWORK · Meet each other: Women in Robotics booth, podcast room, and great people.",
         "MEET · The giant arm: The big robot arm in our cafe."
       ],
-      "note": "(~1 min) Here’s what we’re doing tonight. First we’ll hear from Women in Robotics. Then I’ll talk a little bit about Deepgram, and about the upcoming 5-week robot lab, Build Your First Robot, which starts January 12. I really hope some of you join. You’ll meet the prototype, we’ll make our own candy robots, take pictures and vote on a winner, and I’ll introduce you to the giant arm."
+      "note": "(~1 min) Here’s what we’re doing tonight. First we’ll hear from Women in Robotics. Then I’ll talk a little bit about Deepgram, and about the upcoming 5-week robot lab, Build Your First Robot, which starts January 12. I really hope some of you join. After the talk, come meet Lala, the robot I’ve been building, at the demo booth. Meet each other, and I’ll introduce you to the giant arm."
     },
     {
       "n": 4,
@@ -75,20 +75,6 @@
     },
     {
       "n": 5,
-      "kicker": "LIVE DEMO",
-      "title": "Let’s start by introducing you to a robot named Lala.",
-      "bullets": [
-        "My robot, made from stuff around my house. Inside, she’s a full voice agent with function calling.",
-        "SHE CAN SEE: “What do you see right now?”",
-        "MOVING EYES: “Cross your eyes.”",
-        "MOVING NECK: “Look over there.”",
-        "TOOLS: Function calling for every move",
-        "Buttons on the slide: Turn Lala on ▶ and Quiet, Lala"
-      ],
-      "note": "(~3 min) Thank you, Revati. Let’s start by introducing you to a robot named Lala. (Press Turn Lala on.) She’s my robot, made from stuff around my house, and inside she’s a full voice agent with function calling. Lala, what do you see in front of you? (She describes the class.) Yeah! So, do you want to help me? Let’s go through this presentation and explain how robots and voice go together, and how both of them live in the creative space. (Press Quiet, Lala, so she stays quiet while I talk.)"
-    },
-    {
-      "n": 6,
       "kicker": "ABOUT ME",
       "title": "I’m Dana, Senior AI Community Engineer at Deepgram.",
       "bullets": [
@@ -97,10 +83,10 @@
         "TONIGHT · Deepgram + robots: A bit about Deepgram and my upcoming robot lab.",
         "HELP WANTED · I’d love a small group to help at the robot lab for a night or two. Revati’s off on vacation and I’m not an expert on everything. You still build your own robot! Talk to me after, or find my contact on dgeventhub.com."
       ],
-      "note": "(~1.5 min) I’m Dana, Senior AI Community Engineer here at Deepgram. That’s a long way of saying I’m a DevRel who runs the events in this space. I’m a creative at heart, and I make my events as interactive and fun as possible so people keep coming back. Tonight I’m going to talk a little about Deepgram and my upcoming robotics lab. I’m hoping to find a small group of you who’d be up for signing up for a day or two to help me out at the lab, because Revati’s heading off on vacation. I’m not an expert on everything, and these classes can get overwhelming to run by myself. You can still make your own robot. In fact, we’re going to go over some of the more advanced builds we’re planning. If you’re interested, please talk to me: I have time after this for networking, and my email and contact are on dgeventhub.com. You’d be amazing. Thank you."
+      "note": "(~1.5 min) Thank you, Revati. I’m Dana, Senior AI Community Engineer here at Deepgram. That’s a long way of saying I’m a DevRel who runs the events in this space. I’m a creative at heart, and I make my events as interactive and fun as possible so people keep coming back. Tonight I’m going to talk a little about Deepgram and my upcoming robotics lab. I’m hoping to find a small group of you who’d be up for signing up for a day or two to help me out at the lab, because Revati’s heading off on vacation. I’m not an expert on everything, and these classes can get overwhelming to run by myself. You can still make your own robot. In fact, we’re going to go over some of the more advanced builds we’re planning. If you’re interested, please talk to me: I have time after this for networking, and my email and contact are on dgeventhub.com. You’d be amazing. Thank you."
     },
     {
-      "n": 7,
+      "n": 6,
       "kicker": "WHAT DEEPGRAM DOES",
       "title": "Deepgram builds speech-to-text, text-to-speech and voice agents.",
       "bullets": [
@@ -111,7 +97,7 @@
       "note": "(~2 min) Deepgram builds the core pieces of voice AI. Speech-to-text: Flux for live conversation and Nova-3 for transcription. Text-to-speech: Flux TTS and Aura-2. And the Voice Agent API, which combines listening, thinking and speaking in one connection. The Voice Agent API is what the lab robots run on."
     },
     {
-      "n": 8,
+      "n": 7,
       "kicker": "HOW A VOICE AGENT WORKS",
       "title": "Listen, think, speak, on every turn",
       "bullets": [
@@ -122,7 +108,7 @@
       "note": "(~2 min) Every voice agent follows the same loop. Speech-to-text turns what you say into text. A language model decides what to say or what to do. Text-to-speech says the reply out loud. That loop runs on every turn. On the lab robots, the mouth servo follows the volume of the voice, so the mouth moves while it speaks."
     },
     {
-      "n": 9,
+      "n": 8,
       "kicker": "NEW: DEEPGRAM LLMS",
       "title": "We made two new LLMs",
       "bullets": [
@@ -133,7 +119,7 @@
       "note": "(~2 min) We just made two new LLMs, built for spoken conversation. Think-Live runs the conversation: the “mhmm”s, telling whether “yeah” means “I agree” or “keep going,” and noticing when someone is frustrated. Think-Fast does the task: it calls tools and writes the way people talk, so it says “twenty-five dollars” instead of “$25” and the voice reads it right. On simulated support calls it solved 60 percent, compared with 46 percent for the next-best model its size. And it all runs on one connection: listening, thinking and speaking."
     },
     {
-      "n": 10,
+      "n": 9,
       "kicker": "NEW: PIPECAT IS PART OF DEEPGRAM",
       "title": "Deepgram acquired Daily, the company behind Pipecat",
       "bullets": [
@@ -144,16 +130,16 @@
       "note": "(~2 min) So that’s what Deepgram does. And some news: Deepgram acquired Daily, the company behind Pipecat, so Pipecat is part of Deepgram now. Pipecat is a free, open-source toolkit for building voice agents. It wires together the parts of a voice agent, listening, thinking and talking. You pick each part, and Pipecat runs them in real time. Some of you robot people may know it already, because it runs anywhere Python runs, including a Raspberry Pi sitting right on the robot. It also takes video, so a bot can watch a live camera feed and talk about what it sees."
     },
     {
-      "n": 11,
+      "n": 10,
       "kicker": "WHY VOICE + ROBOTICS",
       "title": "A robot is right there in the room with you.",
       "bullets": [
         "So the natural thing is to just speak to it, the same way you’d talk to someone standing next to you."
       ],
-      "note": "(~1 min) Now, why voice and robots. A robot like Lala is right here in the room with you. You wouldn’t type to someone standing next to you, you’d just talk to them. Same with a robot: the natural thing is to just speak to it."
+      "note": "(~1 min) Now, why voice and robots. A robot like Lala, over at the demo booth, is right there in the room with you. You wouldn’t type to someone standing next to you, you’d just talk to them. Same with a robot: the natural thing is to just speak to it."
     },
     {
-      "n": 12,
+      "n": 11,
       "kicker": "WHY NOW",
       "title": "Three things changed that make voice-driven robots practical",
       "bullets": [
@@ -164,19 +150,19 @@
       "note": "(~2 min) Three things changed. First, voice AI got fast. Real-time speech models can hear you, tell when you’ve finished talking, handle interruptions and answer in under a second, so talking to a machine finally feels like a conversation instead of a walkie-talkie. Second, language models can call functions, which connects what you say to a physical action. And third, hardware is cheap: the microcontroller in the lab robot costs about seven dollars with Bluetooth built in, and servos are a few dollars each."
     },
     {
-      "n": 13,
+      "n": 12,
       "kicker": "FUNCTION CALLING",
       "title": "From a spoken request to a physical action",
       "bullets": [
         "USER SAYS · “Look to your left.”",
         "LLM CALLS A FUNCTION: look_with_eyes( direction: \"left\" )",
         "ROBOT · Eye servos turn left",
-        "Buttons on the slide: Wake Lala up and Quiet, Lala"
+        "TRY IT AT THE DEMO BOOTH · Meet Lala: Ask her what she sees, or tell her to look left."
       ],
-      "note": "(~3 min) (Press Wake Lala up.) From a spoken request to a physical action. Check this out. Lala, look to your left. Look to your right. Cross your eyes. Look to your left with your whole head. Look to your right with your whole head. When I say “look to your left,” the language model picks the matching function and fills in the details, and the page sends that command to her servos. Voice agents use the same thing to book appointments or check the weather. (Press Quiet, Lala.)"
+      "note": "(~2 min) From a spoken request to a physical action. When you say “look to your left,” the language model picks the matching function and fills in the details, and the code sends that command to the robot’s servos. Voice agents use the same thing to book appointments or check the weather. You can try this yourself tonight: my robot Lala is at the demo booth over there. Ask her what she sees, tell her to look left, or to cross her eyes. Come check her out after the talk."
     },
     {
-      "n": 14,
+      "n": 13,
       "kicker": "YOU TOLD US",
       "title": "What you want to build with voice",
       "bullets": [
@@ -187,7 +173,7 @@
       "note": "(~1 min) When you registered, we asked what you want to build with voice. 181 of you answered, and about one in three mentioned robots or physical AI. The rest spread across a lot of industries: creative and media, home, business voice agents, health and care, factories and labs, education and accessibility. So the next few slides are your ideas."
     },
     {
-      "n": 15,
+      "n": 14,
       "kicker": "WHERE IT’S GOING · 1 OF 4",
       "title": "Factories, warehouses & job sites",
       "bullets": [
@@ -201,7 +187,7 @@
       "note": "(~45 s) Factories, warehouses and job sites: hands are busy and screens are far away, so voice is the fastest way to talk to the machine. You mentioned maintenance assistants, autonomous forklifts, construction machinery, data center robots, energy maintenance and drones."
     },
     {
-      "n": 16,
+      "n": 15,
       "kicker": "WHERE IT’S GOING · 2 OF 4",
       "title": "Health & care",
       "bullets": [
@@ -215,7 +201,7 @@
       "note": "(~45 s) Health and care: a patient, kind voice in any language, there when no one else is. Home care for people who don’t speak English first, a dementia companion, a robot that measures arms for 3D-printed prosthetics, hands-free checklists in the ICU, patient intake and help for family caregivers."
     },
     {
-      "n": 17,
+      "n": 16,
       "kicker": "WHERE IT’S GOING · 3 OF 4",
       "title": "Home, kids & everyday life",
       "bullets": [
@@ -229,7 +215,7 @@
       "note": "(~45 s) Home, kids and everyday life: a laundry-folding robot, a recipe reader while you cook, a toy that teaches kids a language, robot pets, smart home panels, and yes, a tarot reader robot."
     },
     {
-      "n": 18,
+      "n": 17,
       "kicker": "WHERE IT’S GOING · 4 OF 4",
       "title": "Science, farms & teaching robots",
       "bullets": [
@@ -243,7 +229,7 @@
       "note": "(~45 s) Science, farms and teaching robots. Voice is also how people will train robots, not just use them: spoken instructions alongside physical demonstrations. Plus autonomous science labs, farm robots, grocery robots, makerspaces and STEM classes."
     },
     {
-      "n": 19,
+      "n": 18,
       "kicker": "WHAT IT TAKES",
       "title": "What you said a robot needs to get right",
       "bullets": [
@@ -257,18 +243,18 @@
       "note": "(~1 min) You also named the hard parts: knowing when not to respond, handling interruptions, being fast enough to feel real, remembering yesterday, speaking the user’s language and hearing tone. Those are exactly what voice AI is built for, and what we’ll play with in the lab."
     },
     {
-      "n": 20,
+      "n": 19,
       "kicker": "WHY I LOVE VOICE AI",
       "title": "Voice AI adds to creativity instead of replacing it",
       "bullets": [
         "THE AI · Powers the voice: It listens, thinks and talks back, so the thing you made can hold a conversation.",
-        "THE ART · Is everything else: What it looks like, how it moves, who it is. Cardboard, fur, paint, candy: anything you build around it.",
+        "THE ART · Is everything else: What it looks like, how it moves, who it is. Cardboard, fur, paint: anything you build around it.",
         "TOGETHER · The art comes alive: Voice AI animates real, physical art and gives it a personality. The art stays yours."
       ],
       "note": "(~45 sec) This is why I love voice AI. The AI powers the voice: it listens, thinks and talks back. The art is everything else: what it looks like, how it moves, who it is. Put them together and the art comes alive. Voice AI doesn't replace the art, it animates it, and the art stays yours."
     },
     {
-      "n": 21,
+      "n": 20,
       "kicker": "AI AND ART",
       "title": "AI and art don’t have to be at odds",
       "bullets": [
@@ -279,30 +265,7 @@
       "note": "(~2 min) Even with everything I added to her, Lala is just an AI agent living in a box. If a cardboard box talked to us, it would be a plain voice assistant, not that interesting. If you saw a furry box that didn’t do anything, it would be a craft project. But when we put AI-powered voice together with something creative, it turns into a little creature that comes to life and makes people smile. So AI and art don’t have to be at odds. That’s why I love voice AI: it adds to someone’s creative work. If you add AI voices to a video game, which is someone’s artistic creation, players don’t just read text on the screen anymore. It does that well, and it does that well here."
     },
     {
-      "n": 22,
-      "kicker": "FLASHBACK",
-      "title": "The first robot you ever saw",
-      "bullets": [
-        "Spiral: close your eyes and go back to when you were a kid",
-        "Slideshow: Robots we grew up with"
-      ],
-      "note": "(~1.5 min) Before we get into the Physical AI Lab: look in front of you. You’ll see a basket with candy in it and some hot glue guns at stations around the room. Start thinking about how you want to design yours. Go back in time to when you were a kid, and think about the first time you saw a robot or an animatronic toy. (Spiral plays for 7 seconds, then the slideshow starts. Click the spiral to skip it.) Use these as inspiration for your candy robot."
-    },
-    {
-      "n": 23,
-      "kicker": "CANDY ROBOT CHALLENGE",
-      "title": "Please make a candy robot!",
-      "bullets": [
-        "Photo: an example of candy robots",
-        "THE STATIONS · Candy and hot glue guns: Baskets of candy and glue guns are set up around the room. Move around, or use the glue gun near you.",
-        "THINK BACK · Build like a kid: Remember the first robot or animatronic toy you ever saw. Make it as wacky as you want!",
-        "SNAP IT · Upload it for the competition: Done? Take a picture and scan the QR. I want to see all your creative work!",
-        "QR code: dgeventhub.com/candy"
-      ],
-      "note": "(~1 min) Everyone’s got a little station in front of them. You don’t have to do it this second. You can move around, or if you have a glue gun near you, use it. Be creative like a kid right now, and make it as wacky as you want, because we’re going to tap into that for the next part, where I talk about the lab. When you finish your candy robot, take a picture and upload it here, because we’re going to have a little competition."
-    },
-    {
-      "n": 24,
+      "n": 21,
       "kicker": "MY LABS",
       "title": "That’s what I build my labs around",
       "bullets": [
@@ -313,7 +276,7 @@
       "note": "(~1 min) So why did I make you do that? Because the Physical AI Lab is about Deepgram’s voice API, and also about creativity, and where this AI-powered voice lives. You can design a character, like an avatar. You can talk to NPCs in video games. You can build a creature. All of it is AI powering a voice, and the voice powering something creative: making it better, more interesting, more animated."
     },
     {
-      "n": 25,
+      "n": 22,
       "kicker": "BUILD YOUR FIRST ROBOT · STARTS TUE, JAN 12",
       "title": "The next lab: robots that are voice agents",
       "bullets": [
@@ -326,7 +289,7 @@
       "note": "(~2 min) So the next lab is robots that are voice agents, starting January 12th. Anyone can do this. You don’t need any coding or robotics experience, and you can bring your kids. You’ll have fun no matter what. It goes for five weeks, and you don’t have to come to every class. There are office hours at lunchtime, 11 to 12, so if your lunch break is around here, come in, get some food and work on it. The evenings are Tuesdays, 6 to 9, and you’re welcome to drop in and not stay the whole time. It’s a big commitment, people go on trips, and that’s fine. Just come in and get as much done as you can, and if it has to go longer, it can. We promise that anyone who signs up goes home with a robot. It could be as simple as Lala, something that sits on your desk like a desktop assistant, or something more advanced, which is what I’ll be working on with the people who want to go further."
     },
     {
-      "n": 26,
+      "n": 23,
       "kicker": "WEEK BY WEEK",
       "title": "I have a rough plan for how the nights will go",
       "bullets": [
@@ -338,7 +301,7 @@
       "note": "(~2 min) I have a rough idea of how I want the nights to go and how I want it to look. Week one is self-guided, but hopefully we stay together enough to get all our boxes talking with the mouths moving. Week two: servo power, moving eyes, and personalities you switch between by voice. Week three: skills with function calling, and going wireless with Bluetooth or a Raspberry Pi. The last night isn’t show and tell. We set it up like an exhibit at a museum: a robot art museum, open to the public, where everyone can come see the robot art we made. Hopefully we can run it Friday, Saturday and Sunday, so if you don’t mind leaving your robot here for a few days, people can come through and see it. I think it’s going to be popular."
     },
     {
-      "n": 27,
+      "n": 24,
       "kicker": "WHAT TO EXPECT",
       "title": "Making robots is messy",
       "bullets": [
@@ -350,7 +313,7 @@
       "note": "(~2 min) Making robots is messy. Things are going to break, people are going to get stuck, code won’t work, we’ll run out of wires and have to go get more breadboards. We’ve got about 70 people in here making robots, so there’s always going to be something. Feel free to partner with someone or make your own, but know this won’t be a very structured lab. It’s as structured as I could make it. That’s why I have office hours. I know it’s hard to come over at lunch if you work nine to five or aren’t nearby, so if we get stuck more than I expect, I’ll expand office hours or add another night. Some of you will follow my step-by-step lessons for the cardboard box robot, but once you get past the moving eyes, where you go is your choice: a camera so it can see, a neck, a mic array so it can look at you when you talk, eyebrows. It’s impossible for all of us to do the exact same thing, and that would be boring anyway. Be as creative as you want. I’d also love it if groups of two or three got together, and I’ll join you to help design some of the more advanced robots I’ll talk about in a minute."
     },
     {
-      "n": 28,
+      "n": 25,
       "kicker": "WHEN YOU GET STUCK",
       "title": "Wake up the Moose.",
       "bullets": [
@@ -359,7 +322,7 @@
       "note": "(~1 min) When you get stuck, use the Moose. He’s on every lab page, and his knowledge base is filled with this lab: every build we have going on, every kind of servo you can add to the robot, every advanced robot we’re building, and anything else that has to do with it. So always activate the Moose. Wake him up and ask him first."
     },
     {
-      "n": 29,
+      "n": 26,
       "kicker": "WHAT’S IN THE BOX",
       "title": "How the robot is put together",
       "bullets": [
@@ -370,7 +333,7 @@
       "note": "(~1.5 min) The phone or laptop runs the Deepgram voice agent in a web page and handles the microphone and speaker. A Raspberry Pi Pico W, about seven dollars, receives commands over USB or Bluetooth and drives the servos. One servo moves the mouth, two move the eyes, and an optional fourth turns the head."
     },
     {
-      "n": 30,
+      "n": 27,
       "kicker": "GOING WIRELESS",
       "title": "Getting the robot off the laptop",
       "bullets": [
@@ -381,7 +344,7 @@
       "note": "(~1.5 min) Getting the robot off the laptop. Bluetooth is the main way we’re planning to do it: it’s built into the Pico W, with no setup or server. If you want it fully wireless on its own, you can use a Raspberry Pi, like Lala, but it costs more per robot. Wi-Fi is possible too, but it needs network setup and a relay server."
     },
     {
-      "n": 31,
+      "n": 28,
       "kicker": "FUNCTION CALLING IN THE LAB",
       "title": "Skills you can turn on",
       "bullets": [
@@ -390,7 +353,7 @@
       "note": "(~1 min) The skills I have set up right now are weather, Deepgram events, timers, notes, the next Muni bus, Wikipedia look-ups, dice, coins and pick-one, plus cross eyes and look left or right. But you can write your own functions and have it do anything you want."
     },
     {
-      "n": 32,
+      "n": 29,
       "kicker": "ADVANCED BUILDS · 1 OF 2",
       "title": "Robots I want us to build",
       "bullets": [
@@ -404,7 +367,7 @@
       "note": "(~1.5 min) For the more advanced builders, here are robots I’d like to see built. Robots that teach and translate Morse code. Benchmark the Humans: you walk up and the robot tells you to say a tongue twister, or talk for 30 seconds without saying “um.” Pig Latin speakers, language tutors, all sorts of things you can do with your bot."
     },
     {
-      "n": 33,
+      "n": 30,
       "kicker": "ADVANCED BUILDS · 2 OF 2",
       "title": "More ideas, if you want to take one on",
       "bullets": [
@@ -418,7 +381,7 @@
       "note": "(~1.5 min) The paparazzi bot, which I want to call Camera Face, will hopefully get made. I’ll be working on this one a little too. It runs off a phone, goes around events and uses its voice like a photographer: “Can you guys get in closer? Can you smile?” Then it takes the picture. A drawing robot would be hard. I don’t know how to do that, but maybe someone here can. A fortune-telling robot would be fun, because we want the final show to be open to the public and really interactive, robots you talk back and forth with. And a robot that plays a musical instrument, and the big arm."
     },
     {
-      "n": 34,
+      "n": 31,
       "kicker": "COME SEE IT",
       "title": "The big robot arm in our cafe",
       "bullets": [
@@ -429,7 +392,7 @@
       "note": "(~1 min) The big arm is made to hold cups. I was thinking about a cup and string phone: the arm brings the cup to your ear, then to the robot’s face, and a little Bluetooth speaker inside the cup lets you hear it, like a real cup and string phone. We were going to use it for a coffee cafe next door, but we changed our minds, so hopefully we get to play with it. I’ll show it to you in the other room in a second."
     },
     {
-      "n": 35,
+      "n": 32,
       "kicker": "THE LAST NIGHT",
       "title": "It ends with a robot art show.",
       "bullets": [
@@ -438,7 +401,7 @@
       "note": "(~1 min) It ends with a robot art show. All of your creativity will be on display, and hopefully it’s really interactive and fun for people who come to see the robots."
     },
     {
-      "n": 36,
+      "n": 33,
       "kicker": "AFTER JANUARY",
       "title": "This is the first lab in an ongoing series.",
       "bullets": [
@@ -447,7 +410,7 @@
       "note": "(~1 min) This is the first lab in an ongoing series about physical AI. We’re getting a 3D printer too, which will make it a lot more fun to build things in the physical AI space. I hope I convinced a lot of you to sign up. There’s a QR code right here."
     },
     {
-      "n": 37,
+      "n": 34,
       "kicker": "SHOW OF HANDS",
       "title": "Who’s planning to come to Build Your First Robot?",
       "bullets": [
@@ -456,7 +419,7 @@
       "note": "(~30 sec) Can I get a show of hands of people who are planning on coming to Build Your First Robot, or who are going to try to make it? Just so I can get a feel."
     },
     {
-      "n": 38,
+      "n": 35,
       "kicker": "I’M LOOKING FOR HELPERS",
       "title": "I’d like a small team of 2 to 5 people to help others build",
       "bullets": [
@@ -467,41 +430,28 @@
       "note": "(~1 min) And if any of you robot experts would be willing to come to one of the sessions, a couple, or all of them, and be a helper, scan this QR code. You can still make your own bot too. Revati can only come to half of them, and I’m not an expert like probably most of you, but I really want to do this lab and I have a lot of fun building my own. These events get pretty big sometimes, so I’d love the help. Thank you, and let’s give a hand to Women in Robotics!"
     },
     {
-      "n": 39,
-      "kicker": "CANDY ROBOT CHALLENGE",
-      "title": "Vote for your favorite candy robot!",
-      "bullets": [
-        "1 · SNAP · Take a picture: Snap a photo of your candy robot before you eat it.",
-        "2 · UPLOAD · Scan and upload: Scan the QR, type your name, add your photo, tap My robot is done!",
-        "3 · VOTE NOW · Everyone votes: No robot? Scan the QR anyway and vote for your favorite.",
-        "THE PRIZE · Swag + dinner pick: Deepgram swag, and you pick the food at your next event.",
-        "QR code: dgeventhub.com/lessons/dg-voice-robotics-talk"
-      ],
-      "note": "(~1.5 min) Like I said earlier: take a picture of your candy robot and upload it with the QR code. Type your name, add the photo and tap “My robot is done.” And everybody else, even if you didn’t make one, scan this QR code right now on your phone and vote for your favorite candy robot. Vote now! The winner gets Deepgram swag, and you get to pick the food we cater at the next event you come to."
-    },
-    {
-      "n": 40,
+      "n": 36,
       "kicker": "BEFORE YOU GO",
       "title": "Stick around, there’s more tonight!",
       "bullets": [
-        "CANDY ROBOTS · Vote!: Not uploaded yet? Snap a picture and upload it. Winner in about 15 minutes.",
+        "DEMO BOOTH · Meet Lala!: Come talk to my robot. Ask her what she sees, or tell her where to look.",
         "THE ROBOT ARM · Come see it: Tours in the back, about 10 people at a time.",
         "NETWORK · Meet each other: Say hi and ask what everyone does. Group picture later!",
         "WOMEN IN ROBOTICS · Visit their booth: Learn about joining, or ask them anything.",
         "PODCAST ROOM · Mo might grab you: We have a really nice setup in there. Come interview each other!"
       ],
-      "note": "(~1 min) So stick around, there’s more tonight. We’re going to vote on the candy robots. When you’re done, just take a picture and upload it. I’ll announce the winner in about 15 minutes. Visit the Women in Robotics booth over here to learn about joining or anything else you want to know. Meet each other, network, say hi, ask what everyone does. Mo might grab some of you for the podcast room, where you can interview each other. We have a really nice setup in there. And if you want to see the robot arm in the back, I’ll give little tours, maybe 10 at a time, and maybe we can turn it on."
+      "note": "(~1 min) So stick around, there’s more tonight. I’m going to get Lala going over here at the demo booth, so come and check her out. Ask her what she sees, or tell her where to look. Visit the Women in Robotics booth over here to learn about joining or anything else you want to know. Meet each other, network, say hi, ask what everyone does. Mo might grab some of you for the podcast room, where you can interview each other. We have a really nice setup in there. And if you want to see the robot arm in the back, I’ll give little tours, maybe 10 at a time, and maybe we can turn it on."
     },
     {
-      "n": 41,
+      "n": 37,
       "kicker": "ONE LAST THING",
       "title": "Thank you all so much for coming!",
       "bullets": [
         "This has been such a special night.",
-        "Group picture time, if you don’t mind! Then we’ll announce the candy robot winner.",
+        "Group picture time, if you don’t mind! Then come meet Lala at the demo booth.",
         "Feedback form QR code: dgeventhub.com/feedback?lesson=dg-voice-robotics-talk. Two minutes, tops. Or mention us on social media!"
       ],
-      "note": "Thank you all so much for coming. A group picture, if you don’t mind, would be excellent. Then we’ll announce the candy robot winner. And please leave feedback on the feedback form, or mention this event on social media. That would be very, very helpful to me. (Start Mr. Roboto from the music bar at the bottom.)"
+      "note": "Thank you all so much for coming. A group picture, if you don’t mind, would be excellent. Then come meet Lala at the demo booth. And please leave feedback on the feedback form, or mention this event on social media. That would be very, very helpful to me. (Start Mr. Roboto from the music bar at the bottom.)"
     }
   ],
   "flow": [
@@ -513,57 +463,45 @@
     },
     {
       "type": "slides",
-      "title": "Meet Lala, and about me",
+      "title": "About me, Deepgram, Pipecat and why voice suits robots",
       "from": 5,
-      "to": 6
-    },
-    {
-      "type": "slides",
-      "title": "Deepgram, Pipecat and why voice suits robots",
-      "from": 7,
-      "to": 13
+      "to": 12
     },
     {
       "type": "slides",
       "title": "What you told us you want to build",
-      "from": 14,
-      "to": 19
+      "from": 13,
+      "to": 18
     },
     {
       "type": "slides",
       "title": "Why I love voice AI",
-      "from": 20,
-      "to": 21
-    },
-    {
-      "type": "slides",
-      "title": "Candy robots: first-robot flashback, make one",
-      "from": 22,
-      "to": 23
+      "from": 19,
+      "to": 20
     },
     {
       "type": "slides",
       "title": "The Physical AI Lab",
-      "from": 24,
-      "to": 31
+      "from": 21,
+      "to": 28
     },
     {
       "type": "slides",
       "title": "Advanced builds and the robot art show",
-      "from": 32,
-      "to": 36
+      "from": 29,
+      "to": 33
     },
     {
       "type": "slides",
       "title": "Show of hands and helpers",
-      "from": 37,
-      "to": 38
+      "from": 34,
+      "to": 35
     },
     {
       "type": "slides",
-      "title": "Vote, before you go, and thank you",
-      "from": 39,
-      "to": 41
+      "title": "Before you go, and thank you",
+      "from": 36,
+      "to": 37
     }
   ],
   "sections": [],
