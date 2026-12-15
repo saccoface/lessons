@@ -188,15 +188,6 @@
     },
     {
       "n": 15,
-      "kicker": "SEE IT IN ACTION",
-      "title": "Voice robots at work",
-      "bullets": [
-        "Video (muted, loops): Agility Robotics' Digit, a warehouse humanoid, takes a spoken command (with NVIDIA, GTC 2024)"
-      ],
-      "note": "(~10 sec) Here's what that looks like for real: a warehouse robot taking a spoken command. (Let it play a few seconds, then move on.)"
-    },
-    {
-      "n": 16,
       "kicker": "WHERE IT’S GOING · 2 OF 4",
       "title": "Health & care",
       "bullets": [
@@ -210,7 +201,7 @@
       "note": "(~45 s) Health and care: a patient, kind voice in any language, there when no one else is. Home care for people who don’t speak English first, a dementia companion, a robot that measures arms for 3D-printed prosthetics, hands-free checklists in the ICU, patient intake and help for family caregivers."
     },
     {
-      "n": 17,
+      "n": 16,
       "kicker": "WHERE IT’S GOING · 3 OF 4",
       "title": "Home, kids & everyday life",
       "bullets": [
@@ -224,7 +215,7 @@
       "note": "(~45 s) Home, kids and everyday life: a laundry-folding robot, a recipe reader while you cook, a toy that teaches kids a language, robot pets, smart home panels, and yes, a tarot reader robot."
     },
     {
-      "n": 18,
+      "n": 17,
       "kicker": "WHERE IT’S GOING · 4 OF 4",
       "title": "Science, farms & teaching robots",
       "bullets": [
@@ -238,7 +229,7 @@
       "note": "(~45 s) Science, farms and teaching robots. Voice is also how people will train robots, not just use them: spoken instructions alongside physical demonstrations. Plus autonomous science labs, farm robots, grocery robots, makerspaces and STEM classes."
     },
     {
-      "n": 19,
+      "n": 18,
       "kicker": "WHAT IT TAKES",
       "title": "What you said a robot needs to get right",
       "bullets": [
@@ -252,7 +243,7 @@
       "note": "(~1 min) You also named the hard parts: knowing when not to respond, handling interruptions, being fast enough to feel real, remembering yesterday, speaking the user’s language and hearing tone. Those are exactly what voice AI is built for, and what we’ll play with in the lab."
     },
     {
-      "n": 20,
+      "n": 19,
       "kicker": "WHY I LOVE VOICE AI",
       "title": "Voice AI adds to creativity instead of replacing it",
       "bullets": [
@@ -263,7 +254,7 @@
       "note": "(~45 sec) This is why I love voice AI. The AI powers the voice: it listens, thinks and talks back. The art is everything else: what it looks like, how it moves, who it is. Put them together and the art comes alive. Voice AI doesn't replace the art, it animates it, and the art stays yours."
     },
     {
-      "n": 21,
+      "n": 20,
       "kicker": "AI AND ART",
       "title": "AI and art don’t have to be at odds",
       "bullets": [
@@ -274,7 +265,7 @@
       "note": "(~2 min) Even with everything I added to her, Lala is just an AI agent living in a box. If a cardboard box talked to us, it would be a plain voice assistant, not that interesting. If you saw a furry box that didn’t do anything, it would be a craft project. But when we put AI-powered voice together with something creative, it turns into a little creature that comes to life and makes people smile. So AI and art don’t have to be at odds. That’s why I love voice AI: it adds to someone’s creative work. If you add AI voices to a video game, which is someone’s artistic creation, players don’t just read text on the screen anymore. It does that well, and it does that well here."
     },
     {
-      "n": 22,
+      "n": 21,
       "kicker": "MY LABS",
       "title": "That’s what I build my labs around",
       "bullets": [
@@ -285,7 +276,7 @@
       "note": "(~1 min) So why did I make you do that? Because the Physical AI Lab is about Deepgram’s voice API, and also about creativity, and where this AI-powered voice lives. You can design a character, like an avatar. You can talk to NPCs in video games. You can build a creature. All of it is AI powering a voice, and the voice powering something creative: making it better, more interesting, more animated."
     },
     {
-      "n": 23,
+      "n": 22,
       "kicker": "BUILD YOUR FIRST ROBOT · STARTS TUE, JAN 12",
       "title": "The next lab: robots that are voice agents",
       "bullets": [
@@ -298,7 +289,7 @@
       "note": "(~2 min) So the next lab is robots that are voice agents, starting January 12th. Anyone can do this. You don’t need any coding or robotics experience, and you can bring your kids. You’ll have fun no matter what. It goes for five weeks, and you don’t have to come to every class. There are office hours at lunchtime, 11 to 12, so if your lunch break is around here, come in, get some food and work on it. The evenings are Tuesdays, 6 to 9, and you’re welcome to drop in and not stay the whole time. It’s a big commitment, people go on trips, and that’s fine. Just come in and get as much done as you can, and if it has to go longer, it can. We promise that anyone who signs up goes home with a robot. It could be as simple as Lala, something that sits on your desk like a desktop assistant, or something more advanced, which is what I’ll be working on with the people who want to go further."
     },
     {
-      "n": 24,
+      "n": 23,
       "kicker": "WEEK BY WEEK",
       "title": "I have a rough plan for how the nights will go",
       "bullets": [
@@ -310,7 +301,7 @@
       "note": "(~2 min) I have a rough idea of how I want the nights to go and how I want it to look. Week one is self-guided, but hopefully we stay together enough to get all our boxes talking with the mouths moving. Week two: servo power, moving eyes, and personalities you switch between by voice. Week three: skills with function calling, and going wireless with Bluetooth or a Raspberry Pi. The last night isn’t show and tell. We set it up like an exhibit at a museum: a robot art museum, open to the public, where everyone can come see the robot art we made. Hopefully we can run it Friday, Saturday and Sunday, so if you don’t mind leaving your robot here for a few days, people can come through and see it. I think it’s going to be popular."
     },
     {
-      "n": 25,
+      "n": 24,
       "kicker": "WHAT TO EXPECT",
       "title": "Making robots is messy",
       "bullets": [
@@ -322,7 +313,7 @@
       "note": "(~2 min) Making robots is messy. Things are going to break, people are going to get stuck, code won’t work, we’ll run out of wires and have to go get more breadboards. We’ve got about 70 people in here making robots, so there’s always going to be something. Feel free to partner with someone or make your own, but know this won’t be a very structured lab. It’s as structured as I could make it. That’s why I have office hours. I know it’s hard to come over at lunch if you work nine to five or aren’t nearby, so if we get stuck more than I expect, I’ll expand office hours or add another night. Some of you will follow my step-by-step lessons for the cardboard box robot, but once you get past the moving eyes, where you go is your choice: a camera so it can see, a neck, a mic array so it can look at you when you talk, eyebrows. It’s impossible for all of us to do the exact same thing, and that would be boring anyway. Be as creative as you want. I’d also love it if groups of two or three got together, and I’ll join you to help design some of the more advanced robots I’ll talk about in a minute."
     },
     {
-      "n": 26,
+      "n": 25,
       "kicker": "WHEN YOU GET STUCK",
       "title": "Wake up the Moose.",
       "bullets": [
@@ -331,7 +322,7 @@
       "note": "(~1 min) When you get stuck, use the Moose. He’s on every lab page, and his knowledge base is filled with this lab: every build we have going on, every kind of servo you can add to the robot, every advanced robot we’re building, and anything else that has to do with it. So always activate the Moose. Wake him up and ask him first."
     },
     {
-      "n": 27,
+      "n": 26,
       "kicker": "WHAT’S IN THE BOX",
       "title": "How the robot is put together",
       "bullets": [
@@ -342,7 +333,7 @@
       "note": "(~1.5 min) The phone or laptop runs the Deepgram voice agent in a web page and handles the microphone and speaker. A Raspberry Pi Pico W, about seven dollars, receives commands over USB or Bluetooth and drives the servos. One servo moves the mouth, two move the eyes, and an optional fourth turns the head."
     },
     {
-      "n": 28,
+      "n": 27,
       "kicker": "GOING WIRELESS",
       "title": "Getting the robot off the laptop",
       "bullets": [
@@ -353,7 +344,7 @@
       "note": "(~1.5 min) Getting the robot off the laptop. Bluetooth is the main way we’re planning to do it: it’s built into the Pico W, with no setup or server. If you want it fully wireless on its own, you can use a Raspberry Pi, like Lala, but it costs more per robot. Wi-Fi is possible too, but it needs network setup and a relay server."
     },
     {
-      "n": 29,
+      "n": 28,
       "kicker": "FUNCTION CALLING IN THE LAB",
       "title": "Skills you can turn on",
       "bullets": [
@@ -362,7 +353,7 @@
       "note": "(~1 min) The skills I have set up right now are weather, Deepgram events, timers, notes, the next Muni bus, Wikipedia look-ups, dice, coins and pick-one, plus cross eyes and look left or right. But you can write your own functions and have it do anything you want."
     },
     {
-      "n": 30,
+      "n": 29,
       "kicker": "ADVANCED BUILDS · 1 OF 2",
       "title": "Robots I want us to build",
       "bullets": [
@@ -376,7 +367,7 @@
       "note": "(~1.5 min) For the more advanced builders, here are robots I’d like to see built. Robots that teach and translate Morse code. Benchmark the Humans: you walk up and the robot tells you to say a tongue twister, or talk for 30 seconds without saying “um.” Pig Latin speakers, language tutors, all sorts of things you can do with your bot."
     },
     {
-      "n": 31,
+      "n": 30,
       "kicker": "ADVANCED BUILDS · 2 OF 2",
       "title": "More ideas, if you want to take one on",
       "bullets": [
@@ -390,7 +381,7 @@
       "note": "(~1.5 min) The paparazzi bot, which I want to call Camera Face, will hopefully get made. I’ll be working on this one a little too. It runs off a phone, goes around events and uses its voice like a photographer: “Can you guys get in closer? Can you smile?” Then it takes the picture. A drawing robot would be hard. I don’t know how to do that, but maybe someone here can. A fortune-telling robot would be fun, because we want the final show to be open to the public and really interactive, robots you talk back and forth with. And a robot that plays a musical instrument, and the big arm."
     },
     {
-      "n": 32,
+      "n": 31,
       "kicker": "COME SEE IT",
       "title": "The big robot arm in our cafe",
       "bullets": [
@@ -401,7 +392,7 @@
       "note": "(~1 min) The big arm is made to hold cups. I was thinking about a cup and string phone: the arm brings the cup to your ear, then to the robot’s face, and a little Bluetooth speaker inside the cup lets you hear it, like a real cup and string phone. We were going to use it for a coffee cafe next door, but we changed our minds, so hopefully we get to play with it. I’ll show it to you in the other room in a second."
     },
     {
-      "n": 33,
+      "n": 32,
       "kicker": "THE LAST NIGHT",
       "title": "It ends with a robot art show.",
       "bullets": [
@@ -410,7 +401,7 @@
       "note": "(~1 min) It ends with a robot art show. All of your creativity will be on display, and hopefully it’s really interactive and fun for people who come to see the robots."
     },
     {
-      "n": 34,
+      "n": 33,
       "kicker": "AFTER JANUARY",
       "title": "This is the first lab in an ongoing series.",
       "bullets": [
@@ -419,7 +410,7 @@
       "note": "(~1 min) This is the first lab in an ongoing series about physical AI. We’re getting a 3D printer too, which will make it a lot more fun to build things in the physical AI space. I hope I convinced a lot of you to sign up. There’s a QR code right here."
     },
     {
-      "n": 35,
+      "n": 34,
       "kicker": "SHOW OF HANDS",
       "title": "Who’s planning to come to Build Your First Robot?",
       "bullets": [
@@ -428,7 +419,7 @@
       "note": "(~30 sec) Can I get a show of hands of people who are planning on coming to Build Your First Robot, or who are going to try to make it? Just so I can get a feel."
     },
     {
-      "n": 36,
+      "n": 35,
       "kicker": "I’M LOOKING FOR HELPERS",
       "title": "I’d like a small team of 2 to 5 people to help others build",
       "bullets": [
@@ -439,7 +430,7 @@
       "note": "(~1 min) And if any of you robot experts would be willing to come to one of the sessions, a couple, or all of them, and be a helper, scan this QR code. You can still make your own bot too. Revati can only come to half of them, and I’m not an expert like probably most of you, but I really want to do this lab and I have a lot of fun building my own. These events get pretty big sometimes, so I’d love the help. Thank you, and let’s give a hand to Women in Robotics!"
     },
     {
-      "n": 37,
+      "n": 36,
       "kicker": "BEFORE YOU GO",
       "title": "Stick around, there’s more tonight!",
       "bullets": [
@@ -452,7 +443,7 @@
       "note": "(~1 min) So stick around, there’s more tonight. I’m going to get Lala going over here at the demo booth, so come and check her out. Ask her what she sees, or tell her where to look. Visit the Women in Robotics booth over here to learn about joining or anything else you want to know. Meet each other, network, say hi, ask what everyone does. Mo might grab some of you for the podcast room, where you can interview each other. We have a really nice setup in there. And if you want to see the robot arm in the back, I’ll give little tours, maybe 10 at a time, and maybe we can turn it on."
     },
     {
-      "n": 38,
+      "n": 37,
       "kicker": "ONE LAST THING",
       "title": "Thank you all so much for coming!",
       "bullets": [
@@ -480,37 +471,37 @@
       "type": "slides",
       "title": "What you told us you want to build",
       "from": 13,
-      "to": 19
+      "to": 18
     },
     {
       "type": "slides",
       "title": "Why I love voice AI",
-      "from": 20,
-      "to": 21
+      "from": 19,
+      "to": 20
     },
     {
       "type": "slides",
       "title": "The Physical AI Lab",
-      "from": 22,
-      "to": 29
+      "from": 21,
+      "to": 28
     },
     {
       "type": "slides",
       "title": "Advanced builds and the robot art show",
-      "from": 30,
-      "to": 34
+      "from": 29,
+      "to": 33
     },
     {
       "type": "slides",
       "title": "Show of hands and helpers",
-      "from": 35,
-      "to": 36
+      "from": 34,
+      "to": 35
     },
     {
       "type": "slides",
       "title": "Before you go, and thank you",
-      "from": 37,
-      "to": 38
+      "from": 36,
+      "to": 37
     }
   ],
   "sections": [],
