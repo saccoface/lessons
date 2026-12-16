@@ -457,14 +457,14 @@
   "flow": [
     {
       "type": "slides",
-      "title": "Welcome, thank you and tonight's plan",
+      "title": "Welcome, tonight's plan and Revati",
       "from": 1,
-      "to": 3
+      "to": 4
     },
     {
       "type": "slides",
       "title": "Women in Robotics x Deepgram: the talk",
-      "from": 4,
+      "from": 5,
       "to": 37
     }
   ],
