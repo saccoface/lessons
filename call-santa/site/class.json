@@ -139,6 +139,19 @@
     },
     {
       "n": 10,
+      "kicker": "🔥 COZY TIME",
+      "title": "Grab a cookie and build your Santa",
+      "bullets": [
+        "A crackling yule log keeps us company while you build"
+      ],
+      "note": "Press play on the yule log, then the full-screen button in the player. Keep the volume low. Pause it before the Vapi walkthrough (slide 11).",
+      "video": {
+        "title": "Christmas yule log fireplace (10 hours, no music)",
+        "youtube": "HmHF6d4QlPE"
+      }
+    },
+    {
+      "n": 11,
       "kicker": "📞 RING RING!",
       "title": "Call your Santa",
       "bullets": [
@@ -150,7 +163,7 @@
       "note": "Everyone calls their own Santa. Walk the room and help anyone whose new number isn’t ringing yet (it can take a few minutes)."
     },
     {
-      "n": 11,
+      "n": 12,
       "kicker": "📬 SANTA’S MAILBAG",
       "title": "Keep every call",
       "bullets": [
@@ -162,7 +175,7 @@
       "note": "These recordings are going to be family treasures. Strongly encourage people to download them before Vapi’s retention runs out."
     },
     {
-      "n": 12,
+      "n": 13,
       "kicker": "☃️ AFTER CHRISTMAS",
       "title": "Your agent is yours: change it in Vapi",
       "bullets": [
@@ -174,7 +187,7 @@
       "note": "Now take them into the Vapi dashboard live. Show the Assistants list and open the Santa assistant."
     },
     {
-      "n": 13,
+      "n": 14,
       "kicker": "✏️ CHANGE THE PROMPT",
       "title": "Turn Santa into someone new",
       "bullets": [
@@ -187,7 +200,7 @@
       "note": "Do it live: paste a short Tooth Fairy or birthday prompt, publish, and call the number. Note: pressing Update my Santa on the lesson page later puts Santa back."
     },
     {
-      "n": 14,
+      "n": 15,
       "kicker": "🎉 IDEAS FOR THE NEW YEAR",
       "title": "Same number, new magic",
       "bullets": [
@@ -200,7 +213,7 @@
       "note": "Encourage reuse. Everything from Week 1 to 3 applies: tools, testing, breaking it."
     },
     {
-      "n": 15,
+      "n": 16,
       "kicker": "🎅 THANK YOU",
       "title": "Merry Christmas from the Phone Lab",
       "bullets": [
@@ -211,7 +224,7 @@
       "note": "Close the lab. Thank cohosts. Ask people to share (with permission) their favorite kid moments."
     },
     {
-      "n": 16,
+      "n": 17,
       "kicker": "ONE LAST THING",
       "title": "Had a good time? Two ways to say thanks",
       "bullets": [
@@ -228,7 +241,7 @@
       "type": "slides",
       "title": "What we’re building",
       "from": 1,
-      "to": 9
+      "to": 10
     },
     {
       "type": "runner",
@@ -238,8 +251,8 @@
     {
       "type": "slides",
       "title": "Call Santa, and change him after Christmas",
-      "from": 10,
-      "to": 16
+      "from": 11,
+      "to": 17
     }
   ],
   "sections": [],
