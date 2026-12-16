@@ -40,8 +40,8 @@
       "kicker": "TONIGHT",
       "title": "The plan",
       "bullets": [
-        "A short talk: what voice AI is and where Deepgram fits.",
-        "The lab: hear Deepgram listen, speak and understand.",
+        "Voice: why it matters so much.",
+        "Voice AI: what it is, and where Deepgram fits.",
         "Build your own agent: it interviews you and writes its own prompt.",
         "Take it home: put it on your desktop and keep using it."
       ],
@@ -49,18 +49,41 @@
     },
     {
       "n": 3,
+      "kicker": "YOUR FIRST WORD",
+      "title": "Who knows the very first word they ever said?",
+      "bullets": [
+        "Hands up if you know yours.",
+        "Why do we all know it? Why do families celebrate it?",
+        "Because it's the first time you used your voice in a way other people could understand."
+      ],
+      "note": "Get some hands and a few first words. Then land it: talking is the most natural way we communicate, and your first word is the first time it worked."
+    },
+    {
+      "n": 4,
+      "kicker": "WHY VOICE MATTERS",
+      "title": "Voice is the most natural way we communicate.",
+      "bullets": [
+        "We learn to talk long before we learn to read or write.",
+        "Your voice carries more than words: who you are, how you feel, and whether you mean it.",
+        "Throughout history, having a voice has meant having power and freedom: a say in what happens.",
+        "Now we can talk to computers the same way we talk to each other."
+      ],
+      "note": "Say this one in your own words."
+    },
+    {
+      "n": 5,
       "kicker": "WHAT VOICE AI IS",
       "title": "It hears you, thinks, and talks back, in real time.",
       "bullets": [
         "Listen: speech-to-text turns your voice into words.",
         "Think: an LLM decides what to say.",
         "Speak: text-to-speech says it out loud in a voice you pick.",
-        "Deepgram's Voice Agent API runs all three over one connection."
+        "Deepgram's voice agent runs all three at once over one connection, fast enough to sound natural."
       ],
       "note": ""
     },
     {
-      "n": 4,
+      "n": 6,
       "kicker": "HOW IT'S DIFFERENT",
       "title": "Talking is harder than typing.",
       "bullets": [
@@ -72,18 +95,7 @@
       "note": "This is why voice AI is its own field, not just a chatbot with a microphone."
     },
     {
-      "n": 5,
-      "kicker": "THREE WAYS TO BUILD",
-      "title": "Three ways to build a voice agent",
-      "bullets": [
-        "One speech-to-speech model: natural, but you can't see inside it or pick your own LLM or voice.",
-        "Separate vendors glued together: you choose every part, but it's often slower and more work.",
-        "Deepgram: listen, think and speak as separate steps you can see and swap, built for conversation."
-      ],
-      "note": ""
-    },
-    {
-      "n": 6,
+      "n": 7,
       "kicker": "HOW DEEPGRAM STARTED",
       "title": "From dark matter to voice",
       "bullets": [
@@ -92,12 +104,23 @@
         "Google and Microsoft wouldn't share their new speech systems, so they built their own with the deep learning they'd used to hunt dark matter.",
         "Deepgram was founded on August 18, 2015."
       ],
-      "note": ""
+      "note": "If Scott is in the room, point him out (or hand him the mic for this one)."
     },
     {
-      "n": 7,
+      "n": 8,
+      "kicker": "WHERE DEEPGRAM FITS",
+      "title": "Three ways to build a voice agent",
+      "bullets": [
+        "One speech-to-speech model: natural, but you can't see inside it or pick your own LLM or voice.",
+        "Mix and match, for example with Pipecat: pick your own speech-to-text, LLM and text-to-speech. Great when you need a specific part, but it can be slower and more work.",
+        "Deepgram's voice AI: listen, think and speak, all made by Deepgram and built to run together, so it's fast, sounds natural, and you can still see every step."
+      ],
+      "note": "Pipecat is ours now too (Deepgram acquired Daily), so this isn't either/or: use whichever fits what your agent needs to do."
+    },
+    {
+      "n": 9,
       "kicker": "NEW: DEEPGRAM LLMS",
-      "title": "Two models: one for the conversation, one for the task",
+      "title": "Now we make the brain too: two new LLMs",
       "bullets": [
         "Think-Live (conversation): says \"mhmm\" while you talk, waits when you pause to think, checks in if you go quiet, and notices frustration. Available in the Voice Agent API.",
         "Think-Fast (tasks): follows your rules, calls tools during the call, and writes replies meant to be spoken. In early access on the Deepgram LLM API.",
@@ -106,24 +129,24 @@
       "note": "Think-Fast is early access, so most free keys can't use it yet. Think-Live works for everyone."
     },
     {
-      "n": 8,
+      "n": 10,
       "kicker": "BEYOND THE WORDS",
       "title": "A transcript loses how something was said.",
       "bullets": [
-        "Tonight's Understand tab reads the words: same words, same mood score.",
-        "Think-Live frustration detection works during a live call and tells your app when a caller is getting frustrated.",
-        "The Real-Time Context Standard, built by Deepgram with Pipecat, passes what's in the audio, like tone or a whisper, to the LLM along with the words."
+        "Tonight's Understand tab only reads the transcript: say the same words happy or angry and you get the same mood score.",
+        "Think-Live hears more than words: it can tell your app, during the call, when a caller is getting frustrated.",
+        "The Real-Time Context Standard, built by Deepgram with Pipecat, lets the LLM know how you said it, like a laugh, a sigh or a whisper, not just what you said."
       ],
       "note": ""
     },
     {
-      "n": 9,
+      "n": 11,
       "kicker": "WHY I LOVE VOICE AI",
       "title": "Voice makes building creative.",
       "bullets": [
-        "You can build by talking: tonight your agent interviews you and writes its own prompt.",
-        "Your agent can be anything: a glowing ball, a cat, a talking hand, a purple cactus with tiny glasses.",
-        "It's just an API, so it can live anywhere: a phone line, an avatar, a game, a robot, your desktop."
+        "You can build just by talking: tonight your agent asks you who it should be, then writes its own instructions from your answers.",
+        "Your agent can look like anything: a glowing ball, a cat, a talking hand, a purple cactus with tiny glasses. Pick a picture, or design your own.",
+        "It's just an API, so it can live anywhere: a phone line, an avatar, a video game, a robot, your desktop."
       ],
       "note": "Say this one in your own words."
     }
@@ -133,7 +156,7 @@
       "type": "slides",
       "title": "The talk",
       "from": 1,
-      "to": 9
+      "to": 11
     },
     {
       "type": "steps",
