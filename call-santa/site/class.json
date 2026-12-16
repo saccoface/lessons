@@ -131,23 +131,14 @@
         "Lala will snap a picture of you, talk to you about anything, and make sure you’re in the frame",
         "Your pictures go up in a slideshow on this event’s page. They’re kind of crappy webcam pics, but it’s still fun!",
         "Need help with your Santa phone line? Let me know",
-        "Home Alone is on the screen, quietly with subtitles, while you build your phone",
+        "A cozy holiday video plays quietly on the screen while you build your phone",
         "In about 30 minutes: how to change your phone agent in the Vapi dashboard, so it answers any way you want",
         "So take your time. Take a picture with Lala if you need a break or finish early, and have fun!"
       ],
-      "note": "And if you want to meet Lala, you can go into our photo booth right through that door. Lala will snap a picture of you, talk to you about anything and make sure you’re in the frame. The pictures go up on a slideshow for this event. They’re kind of crappy webcam pics, but it’s still fun! If you need any help with the Santa phone line, let me know. We’ll be playing Home Alone on the screen quietly with subtitles while you build your phone. In about 30 minutes we’ll go over how you can change the phone agent in the Vapi dashboard so your agent answers any way you want. So take your time with it. Take a picture with Lala if you need a break or finish early, and have fun!"
+      "note": "And if you want to meet Lala, you can go into our photo booth right through that door. Lala will snap a picture of you, talk to you about anything and make sure you’re in the frame. The pictures go up on a slideshow for this event. They’re kind of crappy webcam pics, but it’s still fun! If you need any help with the Santa phone line, let me know. We’ll have a holiday video playing quietly on the screen while you build your phone. In about 30 minutes we’ll go over how you can change the phone agent in the Vapi dashboard so your agent answers any way you want. So take your time with it. Take a picture with Lala if you need a break or finish early, and have fun!"
     },
     {
       "n": 10,
-      "kicker": "🎬 MOVIE TIME",
-      "title": "Home Alone",
-      "bullets": [
-        "On the screen quietly, with subtitles, while you build your Santa"
-      ],
-      "note": "Next: switch the screen to Home Alone (subtitles on, volume low)."
-    },
-    {
-      "n": 11,
       "kicker": "📞 RING RING!",
       "title": "Call your Santa",
       "bullets": [
@@ -159,7 +150,7 @@
       "note": "Everyone calls their own Santa. Walk the room and help anyone whose new number isn’t ringing yet (it can take a few minutes)."
     },
     {
-      "n": 12,
+      "n": 11,
       "kicker": "📬 SANTA’S MAILBAG",
       "title": "Keep every call",
       "bullets": [
@@ -171,7 +162,7 @@
       "note": "These recordings are going to be family treasures. Strongly encourage people to download them before Vapi’s retention runs out."
     },
     {
-      "n": 13,
+      "n": 12,
       "kicker": "☃️ AFTER CHRISTMAS",
       "title": "Your agent is yours: change it in Vapi",
       "bullets": [
@@ -183,7 +174,7 @@
       "note": "Now take them into the Vapi dashboard live. Show the Assistants list and open the Santa assistant."
     },
     {
-      "n": 14,
+      "n": 13,
       "kicker": "✏️ CHANGE THE PROMPT",
       "title": "Turn Santa into someone new",
       "bullets": [
@@ -196,7 +187,7 @@
       "note": "Do it live: paste a short Tooth Fairy or birthday prompt, publish, and call the number. Note: pressing Update my Santa on the lesson page later puts Santa back."
     },
     {
-      "n": 15,
+      "n": 14,
       "kicker": "🎉 IDEAS FOR THE NEW YEAR",
       "title": "Same number, new magic",
       "bullets": [
@@ -209,7 +200,7 @@
       "note": "Encourage reuse. Everything from Week 1 to 3 applies: tools, testing, breaking it."
     },
     {
-      "n": 16,
+      "n": 15,
       "kicker": "🎅 THANK YOU",
       "title": "Merry Christmas from the Phone Lab",
       "bullets": [
@@ -220,7 +211,7 @@
       "note": "Close the lab. Thank cohosts. Ask people to share (with permission) their favorite kid moments."
     },
     {
-      "n": 17,
+      "n": 16,
       "kicker": "ONE LAST THING",
       "title": "Had a good time? Two ways to say thanks",
       "bullets": [
@@ -237,7 +228,7 @@
       "type": "slides",
       "title": "What we’re building",
       "from": 1,
-      "to": 10
+      "to": 9
     },
     {
       "type": "runner",
@@ -247,8 +238,8 @@
     {
       "type": "slides",
       "title": "Call Santa, and change him after Christmas",
-      "from": 11,
-      "to": 17
+      "from": 10,
+      "to": 16
     }
   ],
   "sections": [],
