@@ -411,15 +411,6 @@
     },
     {
       "n": 34,
-      "kicker": "SHOW OF HANDS",
-      "title": "Who’s planning to come to Build Your First Robot?",
-      "bullets": [
-        "Starts Tuesday, January 12. Just so I can get a feel for the room."
-      ],
-      "note": "(~30 sec) Can I get a show of hands of people who are planning on coming to Build Your First Robot, or who are going to try to make it? Just so I can get a feel."
-    },
-    {
-      "n": 35,
       "kicker": "I’M LOOKING FOR HELPERS",
       "title": "I’d like a small team of 2 to 5 people to help others build",
       "bullets": [
@@ -430,7 +421,7 @@
       "note": "(~1 min) And if any of you robot experts would be willing to come to one of the sessions, a couple, or all of them, and be a helper, scan this QR code. You can still make your own bot too. Revati can only come to half of them, and I’m not an expert like probably most of you, but I really want to do this lab and I have a lot of fun building my own. These events get pretty big sometimes, so I’d love the help. Thank you, and let’s give a hand to Women in Robotics!"
     },
     {
-      "n": 36,
+      "n": 35,
       "kicker": "BEFORE YOU GO",
       "title": "Stick around, there’s more tonight!",
       "bullets": [
@@ -443,7 +434,7 @@
       "note": "(~1 min) So stick around, there’s more tonight. I’m going to get Lala going over here at the demo booth, so come and check her out. Ask her what she sees, or tell her where to look. Visit the Women in Robotics booth over here to learn about joining or anything else you want to know. Meet each other, network, say hi, ask what everyone does. Mo might grab some of you for the podcast room, where you can interview each other. We have a really nice setup in there. And if you want to see the robot arm in the back, I’ll give little tours, maybe 10 at a time, and maybe we can turn it on."
     },
     {
-      "n": 37,
+      "n": 36,
       "kicker": "ONE LAST THING",
       "title": "Thank you all so much for coming!",
       "bullets": [
@@ -465,7 +456,7 @@
       "type": "slides",
       "title": "Women in Robotics x Deepgram: the talk",
       "from": 5,
-      "to": 37
+      "to": 36
     }
   ],
   "sections": [],
