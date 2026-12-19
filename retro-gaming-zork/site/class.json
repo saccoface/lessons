@@ -2,12 +2,12 @@
  "schemaVersion": 1,
  "id": "retro-gaming-zork",
  "title": "Build your own text adventure",
- "icon": "🕹",
+ "icon": "\ud83d\udd79",
  "owner": "Dana Sacco",
  "series": {
   "id": "retro-gaming",
   "title": "Voice-Powered Video Games (6 classes)",
-  "summary": "Fifty years of games, one class per type of game. Each class shows you how that kind of game works, gives an example to play out loud, and helps you build your own with Deepgram. 1970s–80s: text adventures and graphic text adventures (example: Zork). 1990s: multimedia games (example: Total Distortion). Dialogue and choice-driven RPGs (example: Disco Elysium). 2010s: detective interrogation and inspection sims (example: a Papers, Please remake). Now: audio games and voice-native games, built however you want. Plus Godot, a free game engine you can build any of them in, and games for the visually impaired, covered in the classes.",
+  "summary": "Fifty years of games, one class per type of game. Each class shows you how that kind of game works, gives an example to play out loud, and helps you build your own with Deepgram. 1970s\u201380s: text adventures and graphic text adventures (example: Zork). 1990s: multimedia games (example: Total Distortion). Dialogue and choice-driven RPGs (example: Disco Elysium). 2010s: detective interrogation and inspection sims (example: a Papers, Please remake). Now: audio games and voice-native games, built however you want. Plus Godot, a free game engine you can build any of them in, and games for the visually impaired, covered in the classes.",
   "part": 1,
   "comingSoon": [
    {
@@ -52,7 +52,7 @@
  "slides": [
   {
    "n": 1,
-   "kicker": "ZORK · 1977–1980",
+   "kicker": "ZORK \u00b7 1977\u20131980",
    "title": "Zork: the game you talk to in sentences",
    "bullets": [
     "No pictures, no joystick: just words, and a computer that understood them.",
@@ -72,7 +72,7 @@
     "1979: they start Infocom to sell it.",
     "1980: Zork I for home computers, cut into three games to fit in memory.",
     "1980s: Infocom ships dozens of interactive fiction games; Activision buys it, then closes it.",
-    "2025: Microsoft releases Zork I–III under the MIT licence.",
+    "2025: Microsoft releases Zork I\u2013III under the MIT licence.",
     "Today: the original runs in your browser, played out loud."
    ],
    "note": "Fun fact: \"zork\" was MIT slang for an unfinished program. They meant to rename it (it was briefly called Dungeon), but the name stuck.",
@@ -80,7 +80,7 @@
   },
   {
    "n": 3,
-   "kicker": "HOW ZORK WORKS · 1",
+   "kicker": "HOW ZORK WORKS \u00b7 1",
    "title": "The parser: sentences, not keys",
    "bullets": [
     "Most games of the time understood two words. Zork understood whole sentences.",
@@ -92,7 +92,7 @@
   },
   {
    "n": 4,
-   "kicker": "HOW ZORK WORKS · 2",
+   "kicker": "HOW ZORK WORKS \u00b7 2",
    "title": "A world made of data, run by a tiny machine",
    "bullets": [
     "The world is rooms, exits, objects and rules. Puzzles are rules that open a shut exit.",
@@ -107,9 +107,9 @@
    "kicker": "ZORK, OUT LOUD",
    "title": "How the voice version works",
    "bullets": [
-    "You speak → Deepgram Flux speech-to-text (/v2/listen).",
+    "You speak \u2192 Deepgram Flux speech-to-text (/v2/listen).",
     "Plain rules turn \"go north and open the window\" into Zork commands. No AI rewrites the game.",
-    "Zork I runs in your tab → a Flux voice reads the reply (/v2/speak).",
+    "Zork I runs in your tab \u2192 a Flux voice reads the reply (/v2/speak).",
     "Keyterms, turn detection and barge-in are what make it feel natural."
    ],
    "note": "Two Deepgram calls wrapped around a game from 1980, on each person's own key. Nothing runs on a server.",
@@ -125,7 +125,7 @@
     "In your game, your room and item names become keyterms automatically.",
     "Odd names (your villain, your made-up places) are exactly what keyterms are for."
    ],
-   "note": "If someone's made-up name keeps getting misheard, add it as another word for the item (words: […]) and it becomes a keyterm too.",
+   "note": "If someone's made-up name keeps getting misheard, add it as another word for the item (words: [\u2026]) and it becomes a keyterm too.",
    "image": "/slides/retro-gaming-zork/06-listen.svg"
   },
   {
@@ -142,11 +142,11 @@
   },
   {
    "n": 8,
-   "kicker": "DEEPGRAM WAY 3 · OPTIONAL",
+   "kicker": "DEEPGRAM WAY 3 \u00b7 OPTIONAL",
    "title": "Give every character their own voice",
    "bullets": [
     "The narrator reads the world; each character answers in a Flux voice of their own.",
-    "In game.js, a character is an item with talk: '…' and voice: 'flux-<name>-en'.",
+    "In game.js, a character is an item with talk: '\u2026' and voice: 'flux-<name>-en'.",
     "Tell the coach \"I want talking characters\" and it picks who talks, what they say, and a voice.",
     "Or add voice: to any character in the code and press Run."
    ],
@@ -173,11 +173,24 @@
     "1. Play Zork by voice (Flux listens, a Flux voice narrates).",
     "2. Plan your story with the coach (Voice Agent).",
     "3. Optional: talking characters, a Flux voice each.",
-    "4. Play, change the code, download game.js.",
+    "4. Play, change, play again: \u270f\ufe0f Change something, then the new version picks up where you were.",
     "Going further: a character that talks back, or a game with no screen at all for blind and low-vision players."
    ],
    "note": "Hand over to the studio. Remind people the talking-characters step only happens if they ask the coach for it.",
    "image": "/slides/retro-gaming-zork/10-your-turn.svg"
+  },
+  {
+   "n": 11,
+   "kicker": "HOW YOU BUILD",
+   "title": "Play it. Change it. Play the new version.",
+   "bullets": [
+    "\u2460 Play your game until something feels wrong.",
+    "\u2461 Press \u270f\ufe0f Change something and say what to fix, in your own words. The game pauses; your guide knows the room you are in and what just happened.",
+    "The guide (a Voice Agent) changes game.js with function calls, says what it changed, and lights the new lines up green.",
+    "\u2462 Play the new version: your moves are replayed, so you are back in the same room. Undo takes a change back."
+   ],
+   "note": "This is the loop for the rest of the session. Encourage people to play early and fix as they go rather than plan everything up front.",
+   "image": "/slides/retro-gaming-zork/11-play-change-play.svg"
   }
  ],
  "flow": [
@@ -197,17 +210,17 @@
    "type": "slides",
    "title": "Four ways to use Deepgram in your game",
    "from": 6,
-   "to": 10
+   "to": 11
   },
   {
    "type": "runner",
    "title": "Your game studio",
-   "note": "Now make your own. Your key carries over. Talk your story through with the coach until it builds your game, then play it. Want characters who talk in their own voices? Tell the coach \"I want talking characters\". The code panel on the right is your game: read it, change it, press Run. (The Play Zork tab is still there if you want another look.)"
+   "note": "Now make your own. Your key carries over. Talk your story through with the coach until it builds your game, then play it. Something feels wrong? Press \u270f\ufe0f Change something, say what to fix, then \u2462 Play the new version to carry on from the same room. Want characters who talk in their own voices? Tell the coach \"I want talking characters\". (The Play Zork tab is still there if you want another look.)"
   }
  ],
  "sections": [
   {
-   "title": "1 · Get inspired",
+   "title": "1 \u00b7 Get inspired",
    "summary": "Ten minutes in the Great Underground Empire.",
    "steps": [
     {
@@ -219,7 +232,7 @@
    ]
   },
   {
-   "title": "2 · Plan your story",
+   "title": "2 \u00b7 Plan your story",
    "summary": "The coach asks one question at a time and shapes your answers into a plot that works.",
    "steps": [
     {
@@ -237,7 +250,7 @@
    ]
   },
   {
-   "title": "3 · Optional: talking characters",
+   "title": "3 \u00b7 Optional: talking characters",
    "summary": "Give the people in your story their own Deepgram Flux voices. Skip this if you just want a narrator.",
    "steps": [
     {
@@ -249,13 +262,13 @@
     {
      "id": "hear-them",
      "title": "Talk to them",
-     "instruction": "Press ▶ Run, walk to a character and say \"talk to the keeper\" (use your character's name). The narrator describes the room; the character answers in their own voice. Say \"repeat\" to hear them again.",
+     "instruction": "Press \u25b6 Run, walk to a character and say \"talk to the keeper\" (use your character's name). The narrator describes the room; the character answers in their own voice. Say \"repeat\" to hear them again.",
      "check": "You heard two different voices: the narrator and a character."
     },
     {
      "id": "change-voice",
      "title": "Change a voice in the code",
-     "instruction": "In the code panel, find the character under items and change its voice line, for example:\n```\nkeeper: { name: 'old keeper', take: false,\n  talk: '\"Hungry,\" he mumbles.',\n  voice: 'flux-kit-en' },\n```\nAny name from the voice menu works as flux-<name>-en. Press ▶ Run and talk to them again. Or ask the coach: \"give the keeper a different voice\".",
+     "instruction": "In the code panel, find the character under items and change its voice line, for example:\n```\nkeeper: { name: 'old keeper', take: false,\n  talk: '\"Hungry,\" he mumbles.',\n  voice: 'flux-kit-en' },\n```\nAny name from the voice menu works as flux-<name>-en. Press \u25b6 Run and talk to them again. Or ask the coach: \"give the keeper a different voice\".",
      "check": "The character speaks in the new voice."
     },
     {
@@ -267,20 +280,32 @@
    ]
   },
   {
-   "title": "4 · Build and play",
-   "summary": "Play it, find what feels wrong, change it.",
+   "title": "4 \u00b7 Build and play",
+   "summary": "Play it, say what feels wrong, play the new version from where you were.",
    "steps": [
     {
      "id": "play-yours",
-     "title": "Play your game",
-     "instruction": "Press ▶ Run, then Talk. Play to the end.",
-     "check": "You reached THE END."
+     "title": "\u2460 Play it",
+     "instruction": "Press \u25b6 Run, then Talk (or type). Play until something feels wrong: a command that does nothing, a puzzle that is too hard, a room that is too plain.",
+     "check": "You found one thing you want to change."
     },
     {
      "id": "change-it",
-     "title": "Make it yours",
-     "instruction": "Change something in the code: a room description, a new item, a new exit. Press ▶ Run. The line under the code tells you if anything is broken, by line number. Or ask the coach: \"add a secret passage behind the bookcase\".",
-     "check": "Your change shows up when you play."
+     "title": "\u2461 Change something",
+     "instruction": "Press the yellow \u270f\ufe0f Change something button. The game pauses and your guide asks what to change. Say it in plain words: \"the guard should let me pass if I show him my badge\", \"make the hallway creepier\", or \"nothing happens when I try to open the box\". The guide knows which room you are in and what just happened. It changes the code, tells you in one sentence what it changed, and lights the changed lines up green.",
+     "check": "A yellow note says what changed, and new lines are lit up in the code."
+    },
+    {
+     "id": "play-new",
+     "title": "\u2462 Play the new version",
+     "instruction": "Press \u25b6 Play the new version. The page replays your moves on the new version, so you are back in the same room. If one of your moves works differently now, it stops just before it and tells you. \u21ba Start over plays from the beginning. Changed your mind? Your changes are listed under the game: Undo takes the last one back.",
+     "check": "You are back where you were, and your change works."
+    },
+    {
+     "id": "by-hand",
+     "title": "Change it by hand",
+     "instruction": "You can also edit the code panel yourself: a room description, a new item, a new exit. Press \u2462 Play the new version to carry on, or \u25b6 Run to start fresh. The line under the code tells you if anything is broken, by line number.",
+     "check": "Your own edit shows up when you play."
     },
     {
      "id": "take-home",
@@ -295,9 +320,9 @@
   "Nothing happens when I talk: check Chrome is allowed to use the microphone (the icon at the left of the address bar). You can always type instead.",
   "The coach or the game keeps interrupting itself: the mic is hearing the speaker. Put headphones on.",
   "The coach says it could not connect: your Deepgram key needs Voice Agent access and some credit. Check the key was pasted whole.",
-  "The coach is slow to build: it adds each room, item and puzzle separately, so a game takes a minute or so. Watch the Building… line count up.",
+  "The coach is slow to build: it adds each room, item and puzzle separately, so a game takes a minute or so. Watch the Building\u2026 line count up.",
   "Red lines under the code: that is the game telling you what is broken and on which line, usually a missing comma or quote, or a name that does not match.",
   "My game was replaced: Example replaces your game with the starter. Download yours first; your latest code is also kept in this browser.",
-  "A character speaks in the narrator's voice: it needs both talk: '…' and voice: 'flux-<name>-en' in game.js, with a name from the voice menu. The line under the code says if the voice name is wrong."
+  "A character speaks in the narrator's voice: it needs both talk: '\u2026' and voice: 'flux-<name>-en' in game.js, with a name from the voice menu. The line under the code says if the voice name is wrong."
  ]
 }
