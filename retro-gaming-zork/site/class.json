@@ -87,8 +87,14 @@
     "\"kill the troll with the sword\" becomes verb: attack, object: troll, with: sword.",
     "It drops the little words, matches the rest to things in the room, and asks when it is unsure."
    ],
-   "note": "This is why Zork works so well by voice: it already expected people to talk to it in sentences. Deepgram turns your speech into the sentence; Zork's own parser does the rest.",
-   "image": "/slides/retro-gaming-zork/03-parser.svg"
+   "note": "Press play under the slide. It's the real Zork I text, read by the same Flux voice the game uses (Cliff), with a second voice as the player. Point out: \"take\" on its own still works, because the parser sees only one thing to take and answers \"(leaflet) Taken.\" Then whole sentences: \"read the leaflet\", \"go north\". This is why Zork works so well by voice: it already expected people to talk to it in sentences. Deepgram turns your speech into the sentence; Zork's own parser does the rest.",
+   "image": "/slides/retro-gaming-zork/03-parser.svg",
+   "audio": [
+    {
+     "label": "Hear it: real Zork I, played by voice (46 sec)",
+     "src": "/slides/retro-gaming-zork/zork-by-voice.m4a"
+    }
+   ]
   },
   {
    "n": 4,
