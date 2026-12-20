@@ -80,6 +80,23 @@
   },
   {
    "n": 3,
+   "kicker": "WHAT CAME NEXT",
+   "title": "The games that followed Zork",
+   "bullets": [
+    "1981\u201382: Zork II and III (Infocom) take the story deeper underground.",
+    "1982: Deadline (Infocom), the first murder mystery, with real clues in the box.",
+    "1982: The Hobbit (Melbourne House), with pictures and characters who act on their own.",
+    "1983: Planetfall (Infocom): a space janitor and Floyd the robot.",
+    "1983: Enchanter (Infocom): puzzles solved with magic spells.",
+    "1984: The Hitchhiker's Guide to the Galaxy (Infocom, co-written by Douglas Adams).",
+    "1984: King's Quest (Sierra On-Line): still typed commands, now with a colour picture.",
+    "1985: Wishbringer (Infocom), made for first-time players."
+   ],
+   "note": "Ask who has played any of these. Most were made by Infocom, the company the Zork team started. King's Quest shows where games went next: you still typed, but now you could see the world.",
+   "image": "/slides/retro-gaming-zork/02b-after-zork.svg"
+  },
+  {
+   "n": 4,
    "kicker": "HOW ZORK WORKS \u00b7 1",
    "title": "The parser: sentences, not keys",
    "bullets": [
@@ -97,19 +114,20 @@
    ]
   },
   {
-   "n": 4,
+   "n": 5,
    "kicker": "HOW ZORK WORKS \u00b7 2",
-   "title": "A world made of data, run by a tiny machine",
+   "title": "A world made of data",
    "bullets": [
-    "The world is rooms, exits, objects and rules. Puzzles are rules that open a shut exit.",
-    "Infocom wrote games once in ZIL, compiled them to a small story file (zork1.z3, 87 KB).",
-    "A Z-machine interpreter on each computer ran it: Apple II, Commodore 64, IBM PC, and now your browser."
+    "The game is a list of rooms, things and rules.",
+    "Example: going west from Behind House leads to the Kitchen, but only if the window is open. The window starts closed.",
+    "Say \"open the window\" and a rule opens it, so the way west works. Every puzzle in Zork works this way.",
+    "The whole world fits in one 87 KB file, zork1.z3. A small program called the Z-machine plays it: on an Apple II in 1980, in your browser today."
    ],
    "note": "Your own game in the studio works the same way: game.js is plain data (rooms, items, puzzles) and a small engine runs it.",
    "image": "/slides/retro-gaming-zork/04-world.svg"
   },
   {
-   "n": 5,
+   "n": 6,
    "kicker": "ZORK, OUT LOUD",
    "title": "How the voice version works",
    "bullets": [
@@ -122,7 +140,7 @@
    "image": "/slides/retro-gaming-zork/05-voice-zork.svg"
   },
   {
-   "n": 6,
+   "n": 7,
    "kicker": "DEEPGRAM WAY 1",
    "title": "Flux listens: your words, your game's words",
    "bullets": [
@@ -135,7 +153,7 @@
    "image": "/slides/retro-gaming-zork/06-listen.svg"
   },
   {
-   "n": 7,
+   "n": 8,
    "kicker": "DEEPGRAM WAY 2",
    "title": "A Flux voice narrates",
    "bullets": [
@@ -147,7 +165,7 @@
    "image": "/slides/retro-gaming-zork/07-narrate.svg"
   },
   {
-   "n": 8,
+   "n": 9,
    "kicker": "DEEPGRAM WAY 3 \u00b7 OPTIONAL",
    "title": "Give every character their own voice",
    "bullets": [
@@ -160,7 +178,7 @@
    "image": "/slides/retro-gaming-zork/08-characters.svg"
   },
   {
-   "n": 9,
+   "n": 10,
    "kicker": "DEEPGRAM WAY 4",
    "title": "The Voice Agent: a whole conversation",
    "bullets": [
@@ -172,7 +190,7 @@
    "image": "/slides/retro-gaming-zork/09-voice-agent.svg"
   },
   {
-   "n": 10,
+   "n": 11,
    "kicker": "YOUR TURN",
    "title": "Build your own: four ways Deepgram helps",
    "bullets": [
@@ -186,7 +204,7 @@
    "image": "/slides/retro-gaming-zork/10-your-turn.svg"
   },
   {
-   "n": 11,
+   "n": 12,
    "kicker": "HOW YOU BUILD",
    "title": "Play it. Change it. Play the new version.",
    "bullets": [
@@ -210,13 +228,13 @@
    "type": "slides",
    "title": "How Zork works",
    "from": 1,
-   "to": 5
+   "to": 6
   },
   {
    "type": "slides",
    "title": "Four ways to use Deepgram in your game",
-   "from": 6,
-   "to": 11
+   "from": 7,
+   "to": 12
   },
   {
    "type": "runner",
