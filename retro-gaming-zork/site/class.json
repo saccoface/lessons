@@ -169,9 +169,9 @@
    "kicker": "DEEPGRAM WAY 3 \u00b7 OPTIONAL",
    "title": "Give every character their own voice",
    "bullets": [
-    "The narrator reads the world; each character answers in a Flux voice of their own.",
+    "The narrator reads the world; every character answers in a Flux voice of their own. Add as many as you like.",
     "In game.js, a character is an item with talk: '\u2026' and voice: 'flux-<name>-en'.",
-    "Tell the coach \"I want talking characters\" and it picks who talks, what they say, and a voice.",
+    "Tell the coach \"I want talking characters\" and it helps you pick who talks, what each one is like, and a voice.",
     "Or add voice: to any character in the code and press Run."
    ],
    "note": "Optional. The starter game's lighthouse keeper already has a voice: press Example, Run, go to the hut and say \"talk to the keeper\". A talk line that gives a clue makes a character worth talking to.",
@@ -184,9 +184,9 @@
    "bullets": [
     "One connection: Flux listens, Claude thinks, a Flux voice speaks.",
     "Your story coach is a Voice Agent. Its function calls (start_game, add_room, add_item, add_puzzle, finish_game) build your game.",
-    "Take-home challenge: give one character its own Voice Agent, with a persona prompt and functions like open_bridge(), so players can bargain in their own words."
+    "In your game: turn on the AI game master and every character becomes someone you can talk to. Ask anyone in the room anything; each answers in their own voice and way of talking."
    ],
-   "note": "Talking characters in class are fixed lines in their own voice. A Voice Agent per character is the next step: a character you can actually hold a conversation with.",
+   "note": "Characters don't have one fixed line any more. With the AI game master on, you can talk to every character in your game, one after another, each in their own Flux voice and personality. They only answer when they are in the same room as you, and only know what their character would know.",
    "image": "/slides/retro-gaming-zork/09-voice-agent.svg"
   },
   {
@@ -198,7 +198,7 @@
     "2. Plan your story with the coach (Voice Agent).",
     "3. Optional: talking characters, a Flux voice each.",
     "4. Play, change, play again: \u270f\ufe0f Change something, then the new version picks up where you were.",
-    "Going further: a character that talks back, or a game with no screen at all for blind and low-vision players."
+    "Going further: characters who really talk back (turn on the AI game master), or a game with no screen at all for blind and low-vision players."
    ],
    "note": "Hand over to the studio. Remind people the talking-characters step only happens if they ask the coach for it.",
    "image": "/slides/retro-gaming-zork/10-your-turn.svg"
@@ -215,6 +215,30 @@
    ],
    "note": "This is the loop for the rest of the session. Encourage people to play early and fix as they go rather than plan everything up front.",
    "image": "/slides/retro-gaming-zork/11-play-change-play.svg"
+  },
+  {
+   "n": 13,
+   "kicker": "PLOT IDEAS",
+   "title": "15 favourite text adventures",
+   "bullets": [
+    "Colossal Cave (1976): a huge treasure cave with magic words and a knife-throwing dwarf.",
+    "Suspended (1983): frozen asleep, you save a planet through six robots.",
+    "Infidel (1983): left alone in the desert, you dig into a lost pyramid.",
+    "A Mind Forever Voyaging (1985): you are a computer who visits a simulated town's future.",
+    "Trinity (1986): a bomb falls on London; strange doors lead to atomic tests in history.",
+    "Sherlock: The Riddle of the Crown Jewels (1987): as Dr. Watson, help Holmes find the stolen jewels in 48 hours.",
+    "The Lurking Horror (1987): a snowed-in campus at night, and something in the tunnels.",
+    "Bureaucracy (1987, with Douglas Adams): your bank lost your change of address.",
+    "Curses! (1993): an attic, an old map, and your family's magical past.",
+    "Anchorhead (1998): a gloomy seaside town and your husband's family secret.",
+    "Spider and Web (1998): a captured spy tells their story under questioning.",
+    "Photopia (1998): short scenes from different lives connect around one girl.",
+    "Galatea (2000): one room, one living statue, nothing but talk.",
+    "Lost Pig (2007): Grunk the orc chases the farm's escaped pig underground.",
+    "Counterfeit Monkey (2012): remove letters from words to change things (cart becomes art)."
+   ],
+   "note": "Leave this up while people plan with the coach. Galatea and Lost Pig are good ones to point at for a voice game: one is all conversation with a character, the other is told in a funny character voice.",
+   "image": "/slides/retro-gaming-zork/12-plot-ideas.svg"
   }
  ],
  "flow": [
@@ -234,7 +258,7 @@
    "type": "slides",
    "title": "Four ways to use Deepgram in your game",
    "from": 7,
-   "to": 12
+   "to": 13
   },
   {
    "type": "runner",
