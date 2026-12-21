@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "robot-preparty-benchmark",
+  "title": "Benchmark the Humans",
+  "icon": "🧪",
+  "owner": "Dana Sacco",
+  "summary": "A robot that benchmarks people the way we benchmark AI models, with a Top Human Models leaderboard.",
+  "detail": "One robot, the Examiner, runs five quick voice tests and posts your scores to a big-screen leaderboard. Everyone leaves with a digital model card.",
+  "outcome": "A team and a plan for Benchmark the Humans.",
+  "artifact": "A plan your team can start building at office hours.",
+  "audience": "Mixed technical and non-technical",
+  "type": "Meet and greet",
+  "difficulty": "medium",
+  "track": "community",
+  "minutes": 15,
+  "setupMinutes": null,
+  "runner": null,
+  "prereqs": [
+    "Nothing required."
+  ],
+  "links": {
+    "starterRepo": null,
+    "deck": null
+  },
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "BENCHMARK THE HUMANS",
+      "title": "The robot tests people the way we test AI models",
+      "bullets": [
+        "One robot, the Examiner, runs five quick tests",
+        "Your scores go on a big-screen leaderboard: Top Human Models",
+        "About 2 minutes a person, so everyone gets a turn",
+        "It's a voice agent: it explains the tests, jokes between them and reacts to your scores"
+      ],
+      "note": ""
+    },
+    {
+      "n": 2,
+      "kicker": "THE TESTS",
+      "title": "Five benchmarks",
+      "bullets": [
+        "CodeBench: read three tricky codes off a screen (7B-4Q9)",
+        "TwistEval: one tongue twister, fast",
+        "UMMLU: talk for 25 seconds with no ums",
+        "Time to First Token: questions that get deep fast, timed to your first word",
+        "SpellBench: spell a tricky word out loud"
+      ],
+      "note": ""
+    },
+    {
+      "n": 3,
+      "kicker": "TIME TO FIRST TOKEN",
+      "title": "Easy questions, then deep ones",
+      "bullets": [
+        "Warm-ups: What's your name? What did you eat for breakfast?",
+        "Then: What's one thing a robot should never be allowed to decide?",
+        "Then: If you met yourself at age seven, what would you apologize for?",
+        "Only the time to your first word counts. The answer doesn't have to be good."
+      ],
+      "note": ""
+    },
+    {
+      "n": 4,
+      "kicker": "HOW IT'S PUT TOGETHER",
+      "title": "The pieces",
+      "bullets": [
+        "A laptop runs the Deepgram voice agent",
+        "The robot body: a screen for a face, a speaker and a mic close to the seat",
+        "Scores come from the transcript and word timings (filler words on for UMMLU)",
+        "A leaderboard web page on the big screen behind it"
+      ],
+      "note": ""
+    },
+    {
+      "n": 5,
+      "kicker": "FUNCTION CALLS",
+      "title": "What the voice agent can do",
+      "bullets": [
+        "start_test(name), show_code, score_reading",
+        "start_timer(seconds), count_fillers, time_first_word",
+        "post_score, show_model_card"
+      ],
+      "note": ""
+    },
+    {
+      "n": 6,
+      "kicker": "MODEL CARDS",
+      "title": "Everyone leaves with one",
+      "bullets": [
+        "No printer: the card fills the robot's screen at the end",
+        "A QR code opens the same card on your phone to screenshot or share",
+        "Players give a model name or nickname. No emails, no audio kept."
+      ],
+      "note": ""
+    },
+    {
+      "n": 7,
+      "kicker": "ONE ROOM, MANY ROBOTS",
+      "title": "Keeping it quiet",
+      "bullets": [
+        "A close-talk mic at the seat, so the robot hears you, not the room",
+        "The robot talks low. The scores are on screen, so it doesn't need to shout.",
+        "Test it at office hours: does the room noise hurt the scores?"
+      ],
+      "note": ""
+    },
+    {
+      "n": 8,
+      "kicker": "PARTS AND TEAM",
+      "title": "What it takes",
+      "bullets": [
+        "A laptop, a close-talk USB mic, a small speaker, a tablet or screen for the face",
+        "The Hub's big screen for the leaderboard",
+        "A body: one idea is a lab coat, a clipboard and a stamp arm (READY FOR PRODUCTION)",
+        "Team of 2 or 3: scoring, the leaderboard page, the body"
+      ],
+      "note": ""
+    }
+  ],
+  "flow": [
+    {
+      "type": "slides",
+      "title": "The build",
+      "from": 1,
+      "to": 8
+    }
+  ],
+  "sections": [],
+  "troubleshooting": []
+}

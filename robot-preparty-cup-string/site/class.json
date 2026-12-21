@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "robot-preparty-cup-string",
+  "title": "Cup & String",
+  "icon": "🥤",
+  "owner": "Dana Sacco",
+  "summary": "A robot you talk to on a cup-and-string phone. Its head turns mouth-to-cup when it talks and ear-to-cup when it listens.",
+  "detail": "The robot holds one cup still; its head rotates between mouth and ear. Your cup hides a Bluetooth mic and speaker, so the conversation stays between you and the robot in a loud room.",
+  "outcome": "A team and a plan for Cup & String.",
+  "artifact": "A plan your team can start building at office hours.",
+  "audience": "Mixed technical and non-technical",
+  "type": "Meet and greet",
+  "difficulty": "medium",
+  "track": "community",
+  "minutes": 15,
+  "setupMinutes": null,
+  "runner": null,
+  "prereqs": [
+    "Nothing required."
+  ],
+  "links": {
+    "starterRepo": null,
+    "deck": null
+  },
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "CUP AND STRING",
+      "title": "Talk to a robot on a cup-and-string phone",
+      "bullets": [
+        "You hold a cup. A string runs to the robot.",
+        "The robot holds the other cup in its hand",
+        "It sounds like the robot is really talking to you through the string"
+      ],
+      "note": ""
+    },
+    {
+      "n": 2,
+      "kicker": "HOW IT PLAYS",
+      "title": "The head turns, the cup stays still",
+      "bullets": [
+        "The robot's hand holds its cup up by its head. The cup doesn't move.",
+        "Its head rotates",
+        "When it talks, it turns its mouth to the cup",
+        "When it listens, it turns its ear to the cup"
+      ],
+      "note": ""
+    },
+    {
+      "n": 3,
+      "kicker": "THE SECRET",
+      "title": "What's inside your cup",
+      "bullets": [
+        "Your cup hides a small Bluetooth mic and speaker",
+        "The string is just for show",
+        "The robot's cup is empty",
+        "The sound only comes out of your cup, so the room stays quiet"
+      ],
+      "note": ""
+    },
+    {
+      "n": 4,
+      "kicker": "HOW IT'S PUT TOGETHER",
+      "title": "The pieces",
+      "bullets": [
+        "A laptop runs the Deepgram voice agent",
+        "The Bluetooth mic and speaker in your cup is paired to the laptop",
+        "A Pico and one servo turn the head",
+        "The hand is a fixed arm: cardboard or a 3D print"
+      ],
+      "note": ""
+    },
+    {
+      "n": 5,
+      "kicker": "TURNING THE HEAD",
+      "title": "No coding needed for this part",
+      "bullets": [
+        "The voice agent says when it starts talking and when it stops",
+        "Robot starts talking: the head turns mouth to the cup",
+        "Robot stops talking: the head turns ear to the cup",
+        "The laptop tells the Pico over Bluetooth or USB, like the class robot"
+      ],
+      "note": ""
+    },
+    {
+      "n": 6,
+      "kicker": "PARTS",
+      "title": "What it takes",
+      "bullets": [
+        "A small Bluetooth speakerphone or headset with echo cancelling, that fits in a cup",
+        "Two big cups (paper, plastic or tin) and a few meters of string",
+        "One servo for the head (a strong one if the head is heavy) and a Pico W",
+        "Test early: Bluetooth delay, and echo between the mic and speaker in the cup"
+      ],
+      "note": ""
+    },
+    {
+      "n": 7,
+      "kicker": "TO DECIDE TONIGHT",
+      "title": "Open questions",
+      "bullets": [
+        "Who is the robot? Its character and its voice.",
+        "Which Bluetooth mic and speaker fits in the cup?",
+        "Does the visitor stand or sit, and how long is the string?"
+      ],
+      "note": ""
+    }
+  ],
+  "flow": [
+    {
+      "type": "slides",
+      "title": "The build",
+      "from": 1,
+      "to": 7
+    }
+  ],
+  "sections": [],
+  "troubleshooting": []
+}

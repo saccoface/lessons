@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "robot-preparty-morse",
+  "title": "Morse Code Telephone (2 robots)",
+  "icon": "📡",
+  "owner": "Dana Sacco",
+  "summary": "Two robots, Dot and Dash, talk to each other in Morse code with lights, and visitors join a telephone game.",
+  "detail": "Dot and Dash flash Morse to each other with lamps and light sensors. Visitors learn a little Morse and take turns whispering, tapping and decoding in a telephone game.",
+  "outcome": "A team and a plan for the Morse Code Telephone.",
+  "artifact": "A plan your team can start building at office hours.",
+  "audience": "Mixed technical and non-technical",
+  "type": "Meet and greet",
+  "difficulty": "medium",
+  "track": "community",
+  "minutes": 15,
+  "setupMinutes": null,
+  "runner": null,
+  "prereqs": [
+    "Nothing required."
+  ],
+  "links": {
+    "starterRepo": null,
+    "deck": null
+  },
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "MORSE CODE TELEPHONE · 2 ROBOTS",
+      "title": "Dot and Dash",
+      "bullets": [
+        "Two robots that talk to each other in Morse code with lights",
+        "Visitors learn a little Morse and join a telephone game",
+        "Both are voice agents you can talk to"
+      ],
+      "note": ""
+    },
+    {
+      "n": 2,
+      "kicker": "TWO ROBOTS",
+      "title": "Two personalities",
+      "bullets": [
+        "Dot: the host, a chatty teacher who explains the rules",
+        "Dash: a gruff old telegraph operator who heckles and gives hints",
+        "They argue about whose Morse was sloppy"
+      ],
+      "note": ""
+    },
+    {
+      "n": 3,
+      "kicker": "THE TELEPHONE GAME",
+      "title": "Three spots, roles rotate",
+      "bullets": [
+        "Whisperer: says a word",
+        "Sender: taps it in Morse",
+        "Receiver: reads the Morse and says the word",
+        "Each spot is a robot or a person, and the roles rotate every round",
+        "The screen keeps the chain: CAT → CWT. Garbled words are the funny part."
+      ],
+      "note": ""
+    },
+    {
+      "n": 4,
+      "kicker": "HOW THEY TALK",
+      "title": "Light, not sound",
+      "bullets": [
+        "Each robot has a lamp that flashes Morse",
+        "The other robot reads it with a light sensor",
+        "Light works in a loud room. A buzzer is optional and can stay low.",
+        "People tap on one key, and dots and dashes show on screen as they tap"
+      ],
+      "note": ""
+    },
+    {
+      "n": 5,
+      "kicker": "HOW IT'S PUT TOGETHER",
+      "title": "The pieces",
+      "bullets": [
+        "One laptop runs both voice agents",
+        "One Arduino per robot: lamp, buzzer, light sensor and the tap key",
+        "The laptop sends \"CAT\" to an Arduino and it flashes it. The other Arduino reads it back letter by letter.",
+        "The laptop decodes people's taps, since people tap unevenly"
+      ],
+      "note": ""
+    },
+    {
+      "n": 6,
+      "kicker": "ONE ROOM, MANY ROBOTS",
+      "title": "Keeping it quiet",
+      "bullets": [
+        "The Morse is light, so it makes no noise",
+        "A close mic at the visitor's seat",
+        "Everything the robots say is also on screen"
+      ],
+      "note": ""
+    },
+    {
+      "n": 7,
+      "kicker": "PARTS",
+      "title": "Per robot, times two",
+      "bullets": [
+        "An Arduino Uno or Nano and a USB cable",
+        "A bright LED or small lamp, plus a transistor",
+        "A light sensor and a piezo buzzer",
+        "Plus: one tap key for visitors, a laptop and a screen"
+      ],
+      "note": ""
+    },
+    {
+      "n": 8,
+      "kicker": "TO DECIDE TONIGHT",
+      "title": "Open questions",
+      "bullets": [
+        "A big arcade button or a real telegraph key?",
+        "The word list: CAT, HI, SOS, HUB, DOG, ROBOT",
+        "A leaderboard for the fastest decode?",
+        "Team of 2 to 4: one per robot, plus the screen app"
+      ],
+      "note": ""
+    }
+  ],
+  "flow": [
+    {
+      "type": "slides",
+      "title": "The build",
+      "from": 1,
+      "to": 8
+    }
+  ],
+  "sections": [],
+  "troubleshooting": []
+}

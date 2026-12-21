@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "robot-preparty-camera-face",
+  "title": "Camera Face",
+  "icon": "📸",
+  "owner": "Dana Sacco",
+  "summary": "A rolling robot photographer: a phone on a tripod that takes candid photos of people and robots at the gallery showing.",
+  "detail": "A phone on a tripod on a rolling base. It takes candid photos of people smiling, laughing and talking with the other robots, and asks groups to pose when the room is quiet. The plan PDF has the full design and parts list.",
+  "outcome": "A team and a plan for Camera Face.",
+  "artifact": "A plan your team can start building at office hours.",
+  "audience": "Mixed technical and non-technical",
+  "type": "Meet and greet",
+  "difficulty": "medium",
+  "track": "community",
+  "minutes": 15,
+  "setupMinutes": null,
+  "runner": null,
+  "prereqs": [
+    "Nothing required."
+  ],
+  "links": {
+    "starterRepo": null,
+    "deck": null
+  },
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "CAMERA FACE",
+      "title": "A robot photographer that rolls around the gallery",
+      "bullets": [
+        "A phone on a tripod, on a rolling base: Intel's OpenBot idea raised to eye level",
+        "It takes candid photos of people smiling, laughing and talking with the other robots",
+        "When the room is quiet enough, it rolls up and asks people to pose",
+        "The full plan, with the parts list, is the PDF on this page"
+      ],
+      "note": ""
+    },
+    {
+      "n": 2,
+      "kicker": "THE ROBOT",
+      "title": "How it's built",
+      "bullets": [
+        "Phone face: an Android phone is the camera, mic, speaker and screen",
+        "Pan-tilt head: two strong servos (MG996R) turn and tilt the phone to frame the shot",
+        "Tripod: the camera goes from 90 to 165 cm, so it can drop down for kids",
+        "Base: a 60 cm plywood triangle, two drive wheels and a caster, battery down low",
+        "Pico 2 W in the base. The phone drives it over Bluetooth, like the class robot."
+      ],
+      "note": ""
+    },
+    {
+      "n": 3,
+      "kicker": "HOW IT WORKS",
+      "title": "Two modes",
+      "bullets": [
+        "Candid (the default): it parks near the other robots and shoots when it sees smiles, laughs, or a person and a robot together",
+        "It stops, takes a quick burst and keeps the best frame",
+        "Pose: when the room is quiet enough, it asks a group to pose, tells them where to stand and counts down",
+        "It shows you the shot on its face"
+      ],
+      "note": ""
+    },
+    {
+      "n": 4,
+      "kicker": "FUNCTION CALLS",
+      "title": "What the voice agent can do",
+      "bullets": [
+        "drive, turn, aim_camera, go_to(station)",
+        "find_people, find_robots, room_loudness",
+        "take_photo(mode), check_photo, show_photo, delete_photo",
+        "Smile and laugh detection runs in the browser on the phone"
+      ],
+      "note": ""
+    },
+    {
+      "n": 5,
+      "kicker": "SAFETY AND PHOTOS",
+      "title": "Rules it follows",
+      "bullets": [
+        "It moves slowly and comes to a full stop before every shot",
+        "Wide, heavy base so the tripod can't tip",
+        "A heads-up on the event page and a sign at the door",
+        "Anyone can say \"no photos\" or \"delete that,\" and it does",
+        "Photos go to an album shared after the event, never onto this site"
+      ],
+      "note": ""
+    },
+    {
+      "n": 6,
+      "kicker": "ONE ROOM, MANY ROBOTS",
+      "title": "Why it's quiet",
+      "bullets": [
+        "Candid mode is silent: it just takes pictures",
+        "It only talks when it asks a group to pose, and only when the room is quiet enough",
+        "It checks the room's loudness before it speaks"
+      ],
+      "note": ""
+    },
+    {
+      "n": 7,
+      "kicker": "PARTS AND TEAM",
+      "title": "What it takes",
+      "bullets": [
+        "About $360 in parts, plus an Android phone",
+        "Full parts list in the plan PDF",
+        "Team of 2 or 3: one on the base and motors, one on the phone app, one on the head and tripod",
+        "Skills: motors, servos, a voice agent, face tracking in the browser"
+      ],
+      "note": ""
+    },
+    {
+      "n": 8,
+      "kicker": "TO DECIDE TONIGHT",
+      "title": "Open questions",
+      "bullets": [
+        "Which phone does it use?",
+        "Eye-level version, or start with a tabletop one?",
+        "Who builds the base?",
+        "How do photos get to the shared album?"
+      ],
+      "note": ""
+    }
+  ],
+  "flow": [
+    {
+      "type": "slides",
+      "title": "The build",
+      "from": 1,
+      "to": 8
+    }
+  ],
+  "sections": [],
+  "troubleshooting": []
+}

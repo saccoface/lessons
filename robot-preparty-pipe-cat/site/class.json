@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "robot-preparty-pipe-cat",
+  "title": "Pipe Cat",
+  "icon": "🐱",
+  "owner": "Dana Sacco",
+  "summary": "A cat robot that talks to you through a long pipe, built on Pipecat. The sound stays in the pipe.",
+  "detail": "A cat holds one end of a pipe and talks into it; you talk and listen at the other end. Another way to keep the sound enclosed so many voice robots can share one room.",
+  "outcome": "A team and a plan for Pipe Cat.",
+  "artifact": "A plan your team can start building at office hours.",
+  "audience": "Mixed technical and non-technical",
+  "type": "Meet and greet",
+  "difficulty": "medium",
+  "track": "community",
+  "minutes": 15,
+  "setupMinutes": null,
+  "runner": null,
+  "prereqs": [
+    "Nothing required."
+  ],
+  "links": {
+    "starterRepo": null,
+    "deck": null
+  },
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "PIPE CAT",
+      "title": "A cat that talks to you through a pipe",
+      "bullets": [
+        "A cat robot holds one end of a long pipe and talks into it",
+        "You talk and listen at the other end",
+        "Like the cup phone, the sound stays inside the pipe, so the room stays quiet",
+        "It runs on Pipecat, of course"
+      ],
+      "note": ""
+    },
+    {
+      "n": 2,
+      "kicker": "HOW IT PLAYS",
+      "title": "Talking down the tube",
+      "bullets": [
+        "Put your ear to the pipe: the cat is talking",
+        "Put your mouth to it and answer",
+        "The cat's head or mouth moves when it talks",
+        "About 2 minutes, then the next person"
+      ],
+      "note": ""
+    },
+    {
+      "n": 3,
+      "kicker": "HOW THE SOUND WORKS",
+      "title": "Two ways, test both",
+      "bullets": [
+        "Real speaking tube: the speaker and mic sit at the cat's end, and the sound travels through the pipe",
+        "Hidden: the mic and speaker sit inside your end of the pipe, like the cup",
+        "Either way, very little sound leaks into the room"
+      ],
+      "note": ""
+    },
+    {
+      "n": 4,
+      "kicker": "HOW IT'S PUT TOGETHER",
+      "title": "The pieces",
+      "bullets": [
+        "A laptop runs a Pipecat bot with Deepgram listening and speaking",
+        "A mic and small speaker in the pipe",
+        "A Pico and a servo move the cat's mouth or head when it talks",
+        "The pipe: flexible duct or PVC, a couple of meters long"
+      ],
+      "note": ""
+    },
+    {
+      "n": 5,
+      "kicker": "PARTS",
+      "title": "What it takes",
+      "bullets": [
+        "Pipe or flexible duct and two funnel ends",
+        "A small speaker and a mic (or a Bluetooth speakerphone)",
+        "A cat: cardboard, fabric or 3D-printed",
+        "A Pico W and one or two servos"
+      ],
+      "note": ""
+    },
+    {
+      "n": 6,
+      "kicker": "TO DECIDE TONIGHT",
+      "title": "Open questions",
+      "bullets": [
+        "Which way does the sound go: real speaking tube or hidden in your end?",
+        "Who is the cat? Its character and its voice.",
+        "How long a pipe, and where does it go in the room?"
+      ],
+      "note": ""
+    }
+  ],
+  "flow": [
+    {
+      "type": "slides",
+      "title": "The build",
+      "from": 1,
+      "to": 6
+    }
+  ],
+  "sections": [],
+  "troubleshooting": []
+}

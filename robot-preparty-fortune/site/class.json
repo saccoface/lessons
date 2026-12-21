@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "robot-preparty-fortune",
+  "title": "Fortune Teller",
+  "icon": "🔮",
+  "owner": "Dana Sacco",
+  "summary": "A fortune-telling robot inside the giant box in the event space. The box keeps the sound in.",
+  "detail": "You step into the box, sit down and answer three odd questions. The robot reads your future from your answers. The box keeps its voice from spilling into the room.",
+  "outcome": "A team and a plan for the Fortune Teller.",
+  "artifact": "A plan your team can start building at office hours.",
+  "audience": "Mixed technical and non-technical",
+  "type": "Meet and greet",
+  "difficulty": "medium",
+  "track": "community",
+  "minutes": 15,
+  "setupMinutes": null,
+  "runner": null,
+  "prereqs": [
+    "Nothing required."
+  ],
+  "links": {
+    "starterRepo": null,
+    "deck": null
+  },
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "FORTUNE TELLER",
+      "title": "A fortune-telling robot in the giant box",
+      "bullets": [
+        "It lives inside the giant box in the event space. We'll look at it together.",
+        "You step in, sit down and get your fortune",
+        "It reads your future from how you answer three odd questions"
+      ],
+      "note": ""
+    },
+    {
+      "n": 2,
+      "kicker": "WHY THE BOX",
+      "title": "It keeps the sound in",
+      "bullets": [
+        "The box holds the sound, so the robot can talk at a normal volume",
+        "The other voice robots can still hear their own visitors",
+        "And a dark box is good for a fortune teller"
+      ],
+      "note": ""
+    },
+    {
+      "n": 3,
+      "kicker": "HOW IT PLAYS",
+      "title": "About 2 minutes",
+      "bullets": [
+        "You step in and the robot wakes up",
+        "It asks three odd questions",
+        "It reads your future from your answers",
+        "A light outside the box shows if it's busy or free"
+      ],
+      "note": ""
+    },
+    {
+      "n": 4,
+      "kicker": "HOW IT'S PUT TOGETHER",
+      "title": "The pieces",
+      "bullets": [
+        "A laptop inside the box runs the Deepgram voice agent",
+        "A mic on the table in front of the seat, and a small speaker",
+        "A crystal ball with lights that glow when it talks",
+        "A Pico runs the lights and a sensor that wakes it when someone sits down"
+      ],
+      "note": ""
+    },
+    {
+      "n": 5,
+      "kicker": "FUNCTION CALLS",
+      "title": "What the voice agent can do",
+      "bullets": [
+        "wake_up, ask_question",
+        "set_ball_light(color)",
+        "reveal_fortune, goodbye",
+        "set_door_light(busy or free)"
+      ],
+      "note": ""
+    },
+    {
+      "n": 6,
+      "kicker": "PARTS",
+      "title": "What it takes",
+      "bullets": [
+        "A crystal ball (a lamp globe works) and an LED strip",
+        "A Pico W and a motion sensor or a pressure pad on the seat",
+        "A USB mic and a small speaker",
+        "Fabric for a curtain or door"
+      ],
+      "note": ""
+    },
+    {
+      "n": 7,
+      "kicker": "TO DECIDE TONIGHT",
+      "title": "Open questions",
+      "bullets": [
+        "What does the fortune teller look like, and what's its voice?",
+        "Keep the fortunes kind and funny: nothing about health or money",
+        "How do people know it's their turn?"
+      ],
+      "note": ""
+    }
+  ],
+  "flow": [
+    {
+      "type": "slides",
+      "title": "The build",
+      "from": 1,
+      "to": 7
+    }
+  ],
+  "sections": [],
+  "troubleshooting": []
+}
