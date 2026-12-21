@@ -4,8 +4,8 @@
   "title": "Introductions",
   "icon": "👋",
   "owner": "Dana Sacco",
-  "summary": "Everyone introduces themselves, and how the lab works: build solo or in a team, and where the robots can go.",
-  "detail": "We go around the room and introduce ourselves. Build your own robot as funny-looking as you want, or team up on a bigger one. If we end up with a good set of robots, we can show them at a well-known art gallery, so we plan the space and the sound together.",
+  "summary": "Everyone introduces themselves, and how the lab works: build solo or in a team, and where the robots can go: TIAT.",
+  "detail": "We go around the room and introduce ourselves. Build your own robot as funny-looking as you want, or team up on a bigger one. If we end up with a good set of robots, we can show them at TIAT, a well-known art gallery, so we plan the space and the sound together.",
   "outcome": "Everyone knows each other, and knows how they want to build.",
   "artifact": "Everyone has met everyone.",
   "audience": "Mixed technical and non-technical",
@@ -50,7 +50,7 @@
       "kicker": "WHERE THIS CAN GO",
       "title": "A real art exhibit",
       "bullets": [
-        "If we end up with a good set of robots, we can show them at a well-known art gallery",
+        "If we end up with a good set of robots, we can show them at TIAT, a well-known art gallery",
         "Lots of people would get to see them and talk to them",
         "So it's worth thinking about that from the start"
       ],
