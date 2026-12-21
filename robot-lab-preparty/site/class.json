@@ -1,0 +1,314 @@
+{
+ "schemaVersion": 1,
+ "id": "robot-lab-preparty",
+ "title": "Preparty event: meet the builders and plan your robot",
+ "icon": "🎉",
+ "owner": "Dana Sacco",
+ "series": {
+  "id": "cardboard-robot",
+  "title": "Physical AI Lab: Build a Robot Desk Assistant (4 evenings)",
+  "summary": "",
+  "part": 10,
+  "bonus": true
+ },
+ "summary": "A relaxed evening before the lab starts. Dinner and drinks, meet the other builders, see the gallery space and the 3D printer, and pick what you'll build for the robot art exhibition.",
+ "detail": "No building tonight. We walk through the gallery build menu (Morse Code Telephone, Benchmark the Humans, Paparazzi Bot and more), talk through the rules for interactive robots, and form teams. You leave knowing what you're building and what to bring to the first workshop.",
+ "outcome": "A team and a robot to build, and the supply list for Evening 1.",
+ "artifact": "Your name next to a build on the board.",
+ "audience": "Mixed technical and non-technical",
+ "type": "Meet and greet",
+ "difficulty": "easy",
+ "track": "community",
+ "minutes": 180,
+ "setupMinutes": 30,
+ "runner": null,
+ "prereqs": [
+  "Nothing required. Bring a laptop if you want to look things up while you plan."
+ ],
+ "links": {
+  "starterRepo": null,
+  "deck": null
+ },
+ "slides": [
+  {
+   "n": 1,
+   "kicker": "WELCOME",
+   "title": "Preparty: meet the builders and plan your robot",
+   "bullets": [
+    "Dinner and drinks are here. Grab a plate.",
+    "Tonight is for meeting each other and planning what you'll build.",
+    "Nothing to build tonight. Bring ideas."
+   ],
+   "note": ""
+  },
+  {
+   "n": 2,
+   "kicker": "TONIGHT",
+   "title": "The plan",
+   "bullets": [
+    "Eat and meet the other builders",
+    "Tour the gallery space and the new 3D printer",
+    "Walk through the build menu",
+    "Pick a robot and form a team",
+    "What to bring to the first workshop"
+   ],
+   "note": ""
+  },
+  {
+   "n": 3,
+   "kicker": "THE LAB",
+   "title": "Four Tuesday evenings, one robot",
+   "bullets": [
+    "Evening 1: build a box that talks in a Deepgram voice and moves its mouth, and write its personality",
+    "Evening 2: give the servos their own power, add moving eyes and several personalities",
+    "Evening 3: skills (function calls) and cutting the cord: Bluetooth from your phone, or a Raspberry Pi",
+    "Evening 4: show and tell",
+    "Office hours on workshop Tuesdays, 11 AM to 2 PM, for catch-up and upgrades"
+   ],
+   "note": ""
+  },
+  {
+   "n": 4,
+   "kicker": "THE GALLERY SHOWING",
+   "title": "Every robot goes on display",
+   "bullets": [
+    "The lab ends with a robot art exhibition, open to the public",
+    "Visitors walk up to each robot and try it",
+    "Simple robots can just look good. Advanced robots hold a conversation.",
+    "Tonight you decide which kind you're building"
+   ],
+   "note": ""
+  },
+  {
+   "n": 5,
+   "kicker": "THE RULES",
+   "title": "Every interactive robot",
+   "bullets": [
+    "It's a Deepgram voice agent. Visitors have a real conversation with it.",
+    "It explains its own rules, answers questions and runs its game with function calls",
+    "It's quick to try: about 2 minutes, so everyone gets a turn",
+    "The room will be loud: put the mic close to the visitor and caption what the robot says",
+    "It runs on the robot's own laptop or phone"
+   ],
+   "note": ""
+  },
+  {
+   "n": 6,
+   "kicker": "BUILD MENU",
+   "title": "Pick one of these, or bring your own",
+   "bullets": [
+    "Morse Code Telephone",
+    "Benchmark the Humans",
+    "Cup and String Phone",
+    "Pig Latin Speakers",
+    "Language Tutors",
+    "Robots That See",
+    "Drawing Robot",
+    "Paparazzi Bot"
+   ],
+   "note": ""
+  },
+  {
+   "n": 7,
+   "kicker": "BUILD 1 · 2 ROBOTS",
+   "title": "Morse Code Telephone",
+   "bullets": [
+    "Two robots, Dot and Dash, talk to each other in Morse code with light boards",
+    "Visitors learn a little Morse and join a telephone game: talk, tap and decode",
+    "Skills: Arduino (lamps, light sensors, a tap key), voice agents, a small screen app"
+   ],
+   "note": ""
+  },
+  {
+   "n": 8,
+   "kicker": "BUILD 2",
+   "title": "Benchmark the Humans",
+   "bullets": [
+    "The robot tests people the way we test AI models",
+    "Tests: CodeBench, TwistEval, UMMLU (no ums for 25 seconds), Time to First Token, SpellBench",
+    "Each person gets a model card with a QR code. The big screen shows the top human models.",
+    "Skills: voice agents, scoring from transcripts and word timings, a leaderboard page"
+   ],
+   "note": ""
+  },
+  {
+   "n": 9,
+   "kicker": "BUILD 3",
+   "title": "Cup and String Phone",
+   "bullets": [
+    "You talk into a cup on a string. The robot's cup is on the other end.",
+    "Its mustache mouth moves when it talks",
+    "The conversation stays between you and the robot, even in a loud room",
+    "Skills: mic and speaker inside cups, a mouth servo, a voice agent personality"
+   ],
+   "note": ""
+  },
+  {
+   "n": 10,
+   "kicker": "BUILD 4",
+   "title": "Pig Latin Speakers",
+   "bullets": [
+    "A robot, or two, that only speaks Pig Latin",
+    "Visitors try to keep up and answer back in Pig Latin",
+    "Skills: prompting and personality. Maybe a second robot that translates badly."
+   ],
+   "note": ""
+  },
+  {
+   "n": 11,
+   "kicker": "BUILD 5",
+   "title": "Language Tutors",
+   "bullets": [
+    "Café robot: you're in Paris, it's the waiter, order a croissant. It corrects you gently.",
+    "Three-phrase challenge: it teaches three phrases, then scores how clearly you said them",
+    "Translator in the middle: two people with no shared language, the robot translates",
+    "Check which languages Deepgram's voices support before you pick one"
+   ],
+   "note": ""
+  },
+  {
+   "n": 12,
+   "kicker": "BUILD 6",
+   "title": "Robots That See",
+   "bullets": [
+    "A camera sends frames to a vision model while the conversation keeps going",
+    "Art critic: hold up your drawing and it critiques it",
+    "Gallery docent: it looks at the other robots and gives tours",
+    "What am I holding: it guesses an object from a box and invents its backstory",
+    "Skills: Pipecat, a camera, prompting"
+   ],
+   "note": ""
+  },
+  {
+   "n": 13,
+   "kicker": "BUILD 7",
+   "title": "Drawing Robot",
+   "bullets": [
+    "The robot gives drawing steps in shapes only, without naming the object",
+    "The drawings go up on the wall for visitors to guess, with the answer under a flap",
+    "A camera could check the drawing at the end",
+    "How it plays is still being worked out. Good pick if you like game design."
+   ],
+   "note": ""
+  },
+  {
+   "n": 14,
+   "kicker": "BUILD 8",
+   "title": "Paparazzi Bot",
+   "bullets": [
+    "A camera-face robot that rolls around the gallery taking photos",
+    "It's Intel's OpenBot idea raised to eye level: a phone on a tripod on a wide rolling base",
+    "Candid photos of people smiling, laughing and talking with the other robots",
+    "When it's quiet enough, it rolls up and asks people to pose"
+   ],
+   "note": ""
+  },
+  {
+   "n": 15,
+   "kicker": "PAPARAZZI BOT · THE ROBOT",
+   "title": "How it's built",
+   "bullets": [
+    "Phone face: an Android phone is the camera, mic, speaker and screen",
+    "Pan-tilt head: two servos turn and tilt the phone to frame the shot",
+    "Tripod: the camera goes from 90 to 165 cm, so it can drop for kids",
+    "Base: a 60 cm plywood triangle with two drive wheels and a caster, battery down low",
+    "Pico 2 W in the base. The phone drives it over Bluetooth, like the class robot."
+   ],
+   "note": ""
+  },
+  {
+   "n": 16,
+   "kicker": "PAPARAZZI BOT · HOW IT WORKS",
+   "title": "Two modes",
+   "bullets": [
+    "Candid: parks near the other robots and shoots when it sees smiles, laughs, or a person and a robot together",
+    "It stops, takes a quick burst and keeps the best frame",
+    "Pose: when the room is quiet enough, it asks a group to pose, directs the shot and counts down",
+    "Anyone can say \"no photos\" or \"delete that,\" and it does",
+    "Parts: about $360 plus a phone. Skills: motors, servos, voice agent, face tracking in the browser"
+   ],
+   "note": ""
+  },
+  {
+   "n": 17,
+   "kicker": "MORE IDEAS",
+   "title": "Up for grabs",
+   "bullets": [
+    "Fortune teller: reads your future from how you answer three odd questions",
+    "Robot job interview: it interviews you for a job as a robot",
+    "Your own idea: pitch it tonight"
+   ],
+   "note": ""
+  },
+  {
+   "n": 18,
+   "kicker": "THE 3D PRINTER",
+   "title": "New in the lab",
+   "bullets": [
+    "We have a 3D printer for robot parts: brackets, mounts, cases",
+    "Ask a helper before your first print",
+    "Big prints take hours, so plan them early"
+   ],
+   "note": ""
+  },
+  {
+   "n": 19,
+   "kicker": "PICK YOUR BUILD",
+   "title": "Form a team",
+   "bullets": [
+    "Teams of 2 or 3 for the advanced builds",
+    "Write your names next to a build on the board",
+    "One team per build. If two teams want the same one, pick a twist.",
+    "Building a simple robot on your own is fine too"
+   ],
+   "note": ""
+  },
+  {
+   "n": 20,
+   "kicker": "BEFORE EVENING 1",
+   "title": "What to bring",
+   "bullets": [
+    "A laptop with Google Chrome",
+    "A Raspberry Pi Pico W with the pins already attached (Pico WH). A Pico 2 W with headers works too.",
+    "Load the robot program onto it at home from the robot lab files: https://dgeventhub.com/downloads/cardboard-robot/",
+    "A free Deepgram account and API key",
+    "A micro-USB data cable that fits your laptop"
+   ],
+   "note": ""
+  },
+  {
+   "n": 21,
+   "kicker": "ONE LAST THING",
+   "title": "Had a good time? Two ways to say thanks",
+   "bullets": [
+    "1. Fill out the feedback form: the big banner at the bottom of the lesson page. Two minutes, tops.",
+    "2. Post about tonight on LinkedIn or X. Had fun? Post it. Excited to build more? Post it. Had a bad time? Post that too.",
+    "Tag tonight's hosts and @DeepgramAI. Posts are the best props you can give the people who ran tonight.",
+    "Dana has 1 follower on X. Follow @dana_voice, or leave your handle on the feedback form and she'll follow you back. Please. It's lonely over there."
+   ],
+   "note": ""
+  }
+ ],
+ "flow": [
+  {
+   "type": "slides",
+   "title": "Welcome and the lab",
+   "from": 1,
+   "to": 5
+  },
+  {
+   "type": "slides",
+   "title": "The build menu",
+   "from": 6,
+   "to": 18
+  },
+  {
+   "type": "slides",
+   "title": "Teams and next steps",
+   "from": 19,
+   "to": 21
+  }
+ ],
+ "sections": [],
+ "troubleshooting": []
+}
