@@ -128,6 +128,24 @@
   },
   {
    "n": 6,
+   "kicker": "HOW ZORK WORKS · 3",
+   "title": "How the world branches",
+   "bullets": [
+    "Every arrow is a verb + an object: OPEN window, GO west, TAKE lamp.",
+    "Behind House: open the window and you can go into the Kitchen.",
+    "The Kitchen opens 3 new choices: go up to the Attic, go west to the Living Room, open the sack.",
+    "The Living Room opens 3 more: take the sword, move the rug, take the lamp.",
+    "Moving the rug shows a trap door. Go down into the Cellar.",
+    "The Cellar is dark: it only works once you turn on the lamp.",
+    "From the Cellar: north to the Troll Room, south to East of Chasm.",
+    "The Troll Room stays locked until you kill the troll with the sword.",
+    "Things you pick up early are the keys to rooms later on."
+   ],
+   "note": "Walk the map left to right with the room. Point out that the sword and lamp are picked up long before they are needed: that gap is what makes the puzzle feel good. Their own game can be drawn the same way before they build it.",
+   "image": "/slides/retro-gaming-zork/04b-map.svg"
+  },
+  {
+   "n": 7,
    "kicker": "ZORK, OUT LOUD",
    "title": "How the voice version works",
    "bullets": [
@@ -140,7 +158,7 @@
    "image": "/slides/retro-gaming-zork/05-voice-zork.svg"
   },
   {
-   "n": 7,
+   "n": 8,
    "kicker": "DEEPGRAM WAY 1",
    "title": "Flux listens: your words, your game's words",
    "bullets": [
@@ -153,7 +171,7 @@
    "image": "/slides/retro-gaming-zork/06-listen.svg"
   },
   {
-   "n": 8,
+   "n": 9,
    "kicker": "DEEPGRAM WAY 2",
    "title": "A Flux voice narrates",
    "bullets": [
@@ -165,7 +183,7 @@
    "image": "/slides/retro-gaming-zork/07-narrate.svg"
   },
   {
-   "n": 9,
+   "n": 10,
    "kicker": "DEEPGRAM WAY 3 \u00b7 OPTIONAL",
    "title": "Give every character their own voice",
    "bullets": [
@@ -178,7 +196,7 @@
    "image": "/slides/retro-gaming-zork/08-characters.svg"
   },
   {
-   "n": 10,
+   "n": 11,
    "kicker": "DEEPGRAM WAY 4",
    "title": "The Voice Agent: a whole conversation",
    "bullets": [
@@ -190,7 +208,7 @@
    "image": "/slides/retro-gaming-zork/09-voice-agent.svg"
   },
   {
-   "n": 11,
+   "n": 12,
    "kicker": "YOUR TURN",
    "title": "Build your own: four ways Deepgram helps",
    "bullets": [
@@ -204,7 +222,7 @@
    "image": "/slides/retro-gaming-zork/10-your-turn.svg"
   },
   {
-   "n": 12,
+   "n": 13,
    "kicker": "HOW YOU BUILD",
    "title": "Play it. Change it. Play the new version.",
    "bullets": [
@@ -217,7 +235,7 @@
    "image": "/slides/retro-gaming-zork/11-play-change-play.svg"
   },
   {
-   "n": 13,
+   "n": 14,
    "kicker": "PLOT IDEAS",
    "title": "15 favourite text adventures",
    "bullets": [
@@ -249,13 +267,13 @@
    "type": "slides",
    "title": "How Zork works",
    "from": 1,
-   "to": 6
+   "to": 7
   },
   {
    "type": "slides",
    "title": "Four ways to use Deepgram in your game",
-   "from": 7,
-   "to": 13
+   "from": 8,
+   "to": 14
   },
   {
    "type": "runner",
