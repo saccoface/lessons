@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "robot-preparty-intro",
+  "title": "Introductions",
+  "icon": "👋",
+  "owner": "Dana Sacco",
+  "summary": "Everyone introduces themselves, and how the lab works: build solo or in a team, and where the robots can go.",
+  "detail": "We go around the room and introduce ourselves. Build your own robot as funny-looking as you want, or team up on a bigger one. If we end up with a good set of robots, we can show them at a well-known art gallery, so we plan the space and the sound together.",
+  "outcome": "Everyone knows each other, and knows how they want to build.",
+  "artifact": "Everyone has met everyone.",
+  "audience": "Mixed technical and non-technical",
+  "type": "Meet and greet",
+  "difficulty": "medium",
+  "track": "community",
+  "minutes": 15,
+  "setupMinutes": null,
+  "runner": null,
+  "prereqs": [
+    "Nothing required."
+  ],
+  "links": {
+    "starterRepo": null,
+    "deck": null
+  },
+  "slides": [
+    {
+      "n": 1,
+      "kicker": "INTRODUCTIONS",
+      "title": "Let's go around the room",
+      "bullets": [
+        "Your name",
+        "What you do",
+        "What kind of robot you'd like to build, if you know yet"
+      ],
+      "note": ""
+    },
+    {
+      "n": 2,
+      "kicker": "BUILD IT YOUR WAY",
+      "title": "There's no wrong way to do this",
+      "bullets": [
+        "Build a robot just for yourself, as funny-looking as you want. That's totally fine.",
+        "Or team up with other people on a bigger build. That's fine too.",
+        "Every robot can be part of the show"
+      ],
+      "note": ""
+    },
+    {
+      "n": 3,
+      "kicker": "WHERE THIS CAN GO",
+      "title": "A real art exhibit",
+      "bullets": [
+        "If we end up with a good set of robots, we can show them at a well-known art gallery",
+        "Lots of people would get to see them and talk to them",
+        "So it's worth thinking about that from the start"
+      ],
+      "note": ""
+    },
+    {
+      "n": 4,
+      "kicker": "PLAN FOR IT NOW",
+      "title": "What to think about",
+      "bullets": [
+        "What you want to work on",
+        "How we lay out the space",
+        "How we plan the sound, so every robot can be heard",
+        "If the sound works, it's a really interactive exhibit"
+      ],
+      "note": ""
+    },
+    {
+      "n": 5,
+      "kicker": "WHY IT MATTERS",
+      "title": "Doing this again and again",
+      "bullets": [
+        "A great exhibit shows what this lab can make",
+        "That's what lets us run this workshop over and over again"
+      ],
+      "note": ""
+    }
+  ],
+  "flow": [
+    {
+      "type": "slides",
+      "title": "Introductions",
+      "from": 1,
+      "to": 5
+    }
+  ],
+  "sections": [],
+  "troubleshooting": []
+}
