@@ -12,7 +12,7 @@
   "bonus": true
  },
  "summary": "A relaxed evening before the lab starts. Dinner and drinks, meet the other builders, see the gallery space and the 3D printer, and pick what you'll build for the robot art exhibition.",
- "detail": "No building tonight. We walk through the gallery build menu (Morse Code Telephone, Benchmark the Humans, Paparazzi Bot and more), talk through the rules for interactive robots, and form teams. You leave knowing what you're building and what to bring to the first workshop.",
+ "detail": "No building tonight. We walk through the gallery build menu (Morse Code Telephone, Benchmark the Humans, Camera Face and more), talk through the rules for interactive robots, and form teams. You leave knowing what you're building and what to bring to the first workshop.",
  "outcome": "A team and a robot to build, and the supply list for Evening 1.",
  "artifact": "Your name next to a build on the board.",
  "audience": "Mixed technical and non-technical",
@@ -104,7 +104,7 @@
     "Language Tutors",
     "Robots That See",
     "Drawing Robot",
-    "Paparazzi Bot"
+    "Camera Face"
    ],
    "note": ""
   },
@@ -194,7 +194,7 @@
   {
    "n": 14,
    "kicker": "BUILD 8",
-   "title": "Paparazzi Bot",
+   "title": "Camera Face",
    "bullets": [
     "A camera-face robot that rolls around the gallery taking photos",
     "It's Intel's OpenBot idea raised to eye level: a phone on a tripod on a wide rolling base",
@@ -205,7 +205,7 @@
   },
   {
    "n": 15,
-   "kicker": "PAPARAZZI BOT · THE ROBOT",
+   "kicker": "CAMERA FACE · THE ROBOT",
    "title": "How it's built",
    "bullets": [
     "Phone face: an Android phone is the camera, mic, speaker and screen",
@@ -218,7 +218,7 @@
   },
   {
    "n": 16,
-   "kicker": "PAPARAZZI BOT · HOW IT WORKS",
+   "kicker": "CAMERA FACE · HOW IT WORKS",
    "title": "Two modes",
    "bullets": [
     "Candid: parks near the other robots and shoots when it sees smiles, laughs, or a person and a robot together",
