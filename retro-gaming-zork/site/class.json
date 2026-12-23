@@ -111,6 +111,28 @@
   },
   {
    "n": 5,
+   "kicker": "THE ORIGINAL MAP · 1",
+   "title": "Above ground: the house and the forest",
+   "bullets": [
+    "Where every game starts: West of House, by the mailbox.",
+    "Each box is a room. Each line is a way to walk."
+   ],
+   "note": "The real map from the original Zork I box. Point out West of House, the mailbox, and the window Behind House: the same rooms you just played.",
+   "image": "/slides/retro-gaming-zork/04c-map-above.svg"
+  },
+  {
+   "n": 6,
+   "kicker": "THE ORIGINAL MAP · 2",
+   "title": "Below: the Great Underground Empire",
+   "bullets": [
+    "Go down through the trap door under the rug.",
+    "Mines, a dam, a mirror room, and treasures to find."
+   ],
+   "note": "Underground half of the same map. Players drew maps like this on paper while they played; your own game is a map like this too.",
+   "image": "/slides/retro-gaming-zork/04d-map-below.svg"
+  },
+  {
+   "n": 7,
    "kicker": "HOW ZORK WORKS · 3",
    "title": "How the world branches",
    "bullets": [
@@ -128,7 +150,7 @@
    "image": "/slides/retro-gaming-zork/04b-map.svg"
   },
   {
-   "n": 6,
+   "n": 8,
    "kicker": "ZORK, OUT LOUD",
    "title": "How the voice version works",
    "bullets": [
@@ -141,7 +163,7 @@
    "image": "/slides/retro-gaming-zork/05-voice-zork.svg"
   },
   {
-   "n": 7,
+   "n": 9,
    "kicker": "DEEPGRAM WAY 1",
    "title": "Flux listens: your words, your game's words",
    "bullets": [
@@ -154,7 +176,7 @@
    "image": "/slides/retro-gaming-zork/06-listen.svg"
   },
   {
-   "n": 8,
+   "n": 10,
    "kicker": "DEEPGRAM WAY 2",
    "title": "A Flux voice narrates",
    "bullets": [
@@ -166,7 +188,7 @@
    "image": "/slides/retro-gaming-zork/07-narrate.svg"
   },
   {
-   "n": 9,
+   "n": 11,
    "kicker": "DEEPGRAM WAY 3 · OPTIONAL",
    "title": "Give every character their own voice",
    "bullets": [
@@ -179,7 +201,7 @@
    "image": "/slides/retro-gaming-zork/08-characters.svg"
   },
   {
-   "n": 10,
+   "n": 12,
    "kicker": "DEEPGRAM WAY 4",
    "title": "The Voice Agent: a whole conversation",
    "bullets": [
@@ -191,7 +213,7 @@
    "image": "/slides/retro-gaming-zork/09-voice-agent.svg"
   },
   {
-   "n": 11,
+   "n": 13,
    "kicker": "YOUR TURN",
    "title": "Build your own: four ways Deepgram helps",
    "bullets": [
@@ -205,7 +227,7 @@
    "image": "/slides/retro-gaming-zork/10-your-turn.svg"
   },
   {
-   "n": 12,
+   "n": 14,
    "kicker": "HOW YOU BUILD",
    "title": "Play it. Change it. Play the new version.",
    "bullets": [
@@ -218,7 +240,7 @@
    "image": "/slides/retro-gaming-zork/11-play-change-play.svg"
   },
   {
-   "n": 13,
+   "n": 15,
    "kicker": "PLAY THESE",
    "title": "Free text adventures you can play now",
    "bullets": [
@@ -250,13 +272,13 @@
    "type": "slides",
    "title": "How Zork works",
    "from": 1,
-   "to": 6
+   "to": 8
   },
   {
    "type": "slides",
    "title": "Four ways to use Deepgram in your game",
-   "from": 7,
-   "to": 13
+   "from": 9,
+   "to": 15
   },
   {
    "type": "runner",
