@@ -68,7 +68,11 @@
         "Throughout history, having a voice has meant having power and freedom: a say in what happens.",
         "Now we can talk to computers the same way we talk to each other."
       ],
-      "note": "Say this one in your own words."
+      "note": "Say this one in your own words.",
+      "more": {
+        "label": "Why voice agents now, ch. 0, p. 5",
+        "href": "https://deepgram.com/the-definitive-guide-to-voice-ai-agents"
+      }
     },
     {
       "n": 5,
@@ -80,7 +84,11 @@
         "Speak: text-to-speech says it out loud in a voice you pick.",
         "Deepgram's voice agent runs all three at once over one connection, fast enough to sound natural."
       ],
-      "note": ""
+      "note": "",
+      "more": {
+        "label": "How a voice agent works, ch. 1, pp. 8–15",
+        "href": "https://deepgram.com/the-definitive-guide-to-voice-ai-agents"
+      }
     },
     {
       "n": 6,
@@ -92,7 +100,11 @@
         "It has to answer fast. A long pause on a call feels broken.",
         "Everything it says is heard, not read: no bullet points, no links, short sentences."
       ],
-      "note": "This is why voice AI is its own field, not just a chatbot with a microphone."
+      "note": "This is why voice AI is its own field, not just a chatbot with a microphone.",
+      "more": {
+        "label": "Voice UX: turn-taking, interruptions, timing, ch. 2, pp. 22–28",
+        "href": "https://deepgram.com/the-definitive-guide-to-voice-ai-agents"
+      }
     },
     {
       "n": 7,
@@ -115,7 +127,11 @@
         "Mix and match, for example with Pipecat: pick your own speech-to-text, LLM and text-to-speech. Great when you need a specific part, but it can be slower and more work.",
         "Deepgram's voice AI: listen, think and speak, all made by Deepgram and built to run together, so it's fast, sounds natural, and you can still see every step."
       ],
-      "note": "Pipecat is ours now too (Deepgram acquired Daily), so this isn't either/or: use whichever fits what your agent needs to do."
+      "note": "Pipecat is ours now too (Deepgram acquired Daily), so this isn't either/or: use whichever fits what your agent needs to do.",
+      "more": {
+        "label": "Four ways to build, compared, ch. 1, pp. 16–21",
+        "href": "https://deepgram.com/the-definitive-guide-to-voice-ai-agents"
+      }
     },
     {
       "n": 9,
@@ -126,7 +142,11 @@
         "Think-Fast (tasks): follows your rules, calls tools during the call, and writes replies meant to be spoken. In early access on the Deepgram LLM API.",
         "You'll find both in tonight's lab."
       ],
-      "note": "Think-Fast is early access, so most free keys can't use it yet. Think-Live works for everyone."
+      "note": "Think-Fast is early access, so most free keys can't use it yet. Think-Live works for everyone.",
+      "more": {
+        "label": "The reasoning layer, ch. 2, pp. 29–32",
+        "href": "https://deepgram.com/the-definitive-guide-to-voice-ai-agents"
+      }
     },
     {
       "n": 10,
@@ -137,7 +157,11 @@
         "Think-Live hears more than words: it can tell your app, during the call, when a caller is getting frustrated.",
         "The Real-Time Context Standard, built by Deepgram with Pipecat, lets the LLM know how you said it, like a laugh, a sigh or a whisper, not just what you said."
       ],
-      "note": ""
+      "note": "",
+      "more": {
+        "label": "Beyond the text pipeline, ch. 7, pp. 88–92",
+        "href": "https://deepgram.com/the-definitive-guide-to-voice-ai-agents"
+      }
     },
     {
       "n": 11,
@@ -145,10 +169,30 @@
       "title": "Voice makes building creative.",
       "bullets": [
         "You can build just by talking: tonight your agent asks you who it should be, then writes its own instructions from your answers.",
-        "Your agent can look like anything: a glowing ball, a cat, a talking hand, a purple cactus with tiny glasses. Pick a picture, or design your own.",
+        "Your agent can look like anything: a sound line, a deviled egg, a furry box robot, a robot claw, a pipe cat, or a purple cactus with tiny glasses. Pick a picture, or design your own.",
         "It's just an API, so it can live anywhere: a phone line, an avatar, a video game, a robot, your desktop."
       ],
-      "note": "Say this one in your own words."
+      "note": "Say this one in your own words.",
+      "more": {
+        "label": "Where agents live: real architectures, ch. 6, pp. 67–87",
+        "href": "https://deepgram.com/the-definitive-guide-to-voice-ai-agents"
+      }
+    },
+    {
+      "n": 12,
+      "kicker": "GO DEEPER",
+      "title": "Want to go deeper? Get the full guide.",
+      "bullets": [
+        "Deepgram's Definitive Guide to Voice AI Agents: 107 pages, free to download.",
+        "It goes much further than tonight: architecture, latency, phone calls, many languages, testing, compliance and scaling.",
+        "Good places to start: the glossary (p. 98), the quick API reference (p. 101) and common failure modes (p. 103).",
+        "deepgram.com/the-definitive-guide-to-voice-ai-agents"
+      ],
+      "note": "Not needed for tonight. It's there for anyone who wants the technical details later. The slides marked Go deeper point to the right chapter.",
+      "more": {
+        "label": "Download the free guide (107 pages)",
+        "href": "https://deepgram.com/the-definitive-guide-to-voice-ai-agents"
+      }
     }
   ],
   "flow": [
@@ -156,12 +200,12 @@
       "type": "slides",
       "title": "The talk",
       "from": 1,
-      "to": 11
+      "to": 12
     },
     {
       "type": "steps",
       "title": "The lab",
-      "note": "Open the lab in Chrome and paste your free Deepgram key at the top. No key yet? Get one at console.deepgram.com ($200 credit, no card needed). The lab explains each tab as you go, and your agent can answer questions about it."
+      "note": "Open the lab in Chrome and paste your free Deepgram key at the top. No key yet? Get one at console.deepgram.com ($200 credit, no card needed). The lab explains each tab as you go, and your agent can answer questions about it. Want the technical details later? Deepgram's free Definitive Guide to Voice AI Agents goes much deeper: deepgram.com/the-definitive-guide-to-voice-ai-agents"
     }
   ],
   "sections": [],
