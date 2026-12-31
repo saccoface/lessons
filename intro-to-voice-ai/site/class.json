@@ -165,21 +165,6 @@
     },
     {
       "n": 11,
-      "kicker": "WHY I LOVE VOICE AI",
-      "title": "Voice makes building creative.",
-      "bullets": [
-        "You can build just by talking: tonight your agent asks you who it should be, then writes its own instructions from your answers.",
-        "Your agent can look like anything: a sound line, a deviled egg, a furry box robot, a robot claw, a pipe cat, or a purple cactus with tiny glasses. Pick a picture, or design your own.",
-        "It's just an API, so it can live anywhere: a phone line, an avatar, a video game, a robot, your desktop."
-      ],
-      "note": "Say this one in your own words.",
-      "more": {
-        "label": "Where agents live: real architectures, ch. 6, pp. 67–87",
-        "href": "https://deepgram.com/the-definitive-guide-to-voice-ai-agents"
-      }
-    },
-    {
-      "n": 12,
       "kicker": "GO DEEPER",
       "title": "Want to go deeper? Get the full guide.",
       "bullets": [
@@ -200,7 +185,7 @@
       "type": "slides",
       "title": "The talk",
       "from": 1,
-      "to": 12
+      "to": 11
     },
     {
       "type": "steps",
